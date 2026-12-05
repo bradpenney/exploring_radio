@@ -1,7 +1,7 @@
 ---
 date: "2026-10-09 02:45"
 title: "Radio Fundamentals: The Theory Behind Every Signal"
-description: "The Radio Fundamentals articles in reading order: frequency and wavelength, the radio spectrum, decibels, reactance, and resonance, building on the electricity from Exploring Electronics."
+description: "The Radio Fundamentals articles in reading order: frequency and wavelength, the radio spectrum, decibels, reactance, resonance, modulation, and how transmitters and receivers work, building on the electricity from Exploring Electronics."
 ---
 
 # Radio Fundamentals
@@ -26,3 +26,8 @@ It starts where [Start Here](start_here.md) leaves off. The electricity undernea
 
 - **[Reactance and Impedance: How Coils and Capacitors Treat Each Frequency](reactance_and_impedance.md)** — reactance in ohms, why a choke and a bypass capacitor stop RF but not audio, and impedance as the total opposition to AC
 - **[Resonance and Tuned Circuits: Picking One Frequency Out of Thousands](resonance.md)** — where the reactances cancel, series versus parallel, bandwidth, and antenna traps
+
+## 3. Carrying Information
+
+- **[Modulation: How CW, AM, SSB, and FM Carry a Signal](modulation.md)** — the four modes, sidebands and bandwidth, and what splatter, chirp, and overdeviation are
+- **[Transmitters and Receivers: Inside a Radio, Stage by Stage](transmitters_and_receivers.md)** — CW, SSB, and FM transmitters block by block, the superheterodyne receiver, and how receivers are measured

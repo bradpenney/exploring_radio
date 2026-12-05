@@ -6,3 +6,6 @@ site/*
 
 # Draft flashcard decks (exploring_toolkit); never deployed
 anki/out/
+
+# Course coverage maps: private study notes, never published
+coverage/

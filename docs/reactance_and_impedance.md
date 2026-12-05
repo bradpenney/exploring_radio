@@ -7,7 +7,7 @@ description: "Reactance in ohms: an inductor's rises with frequency (2πfL), a c
 # Reactance and Impedance: How Coils and Capacitors Treat Each Frequency
 
 !!! abstract "Beginner"
-    The third article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [Decibels](decibels.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-010.
+    The third article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [Decibels](decibels.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-010. Before this: [Capacitors](https://electronics.bradpenney.io/capacitors/) and [Inductors](https://electronics.bradpenney.io/inductors/).
 
 A microphone cable picks up your own transmitter and the audio starts to buzz. You clip a ferrite core around the cable and the buzz is gone, while your voice comes through exactly as before. The ferrite didn't know which signal was which. It just treats different frequencies very differently, and so does every coil and capacitor in a radio.
 

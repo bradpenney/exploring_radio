@@ -7,7 +7,7 @@ description: "A radio wave is alternating current set loose from the wire. Frequ
 # What Is a Radio Wave? Frequency, Wavelength, and the Spectrum
 
 !!! abstract "Beginner"
-    The first article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, and the next step after [Start Here](start_here.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-007, and the wavelength questions of B-006-008.
+    The first article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, and the next step after [Start Here](start_here.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-007, and the wavelength questions of B-006-008. Before this: [AC vs DC](https://electronics.bradpenney.io/ac_dc/) and [Magnetism and Electromagnetism](https://electronics.bradpenney.io/magnetism/).
 
 An operator on 7.150 MHz says they're "on 40 metres." A handheld on 146.520 MHz is "on 2 metres." Neither is slang. The megahertz and the metres are the same fact about the signal, written two ways, and converting between them takes one division you can do in your head.
 

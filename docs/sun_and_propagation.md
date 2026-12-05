@@ -1,0 +1,185 @@
+---
+date: "2026-10-12 02:00"
+title: "The Sun and Propagation: Solar Cycles, Flares, and Scatter"
+description: "How the 11-year sunspot cycle and the solar flux measured in Canada drive HF conditions, what a sudden ionospheric disturbance is, and how sporadic E, aurora, meteor scatter, and HF scatter work."
+---
+
+# The Sun and Propagation: Solar Cycles, Flares, and Scatter
+
+!!! abstract "Beginner"
+    The third article in the **[Propagation](propagation.md)** topic, after [The Ionosphere and Skip](ionosphere_and_skip.md). Covers Basic exam section B-007 (Radio Wave Propagation), topic B-007-005, the solar-disturbance question of B-007-004, and the sporadic-E, auroral, and scatter questions of B-007-007 and B-007-008. Before this: [The Ionosphere and Skip](ionosphere_and_skip.md).
+
+The number HF operators check every morning is measured in British Columbia. At the Penticton Radio Observatory, Canada has recorded the sun's radio output at 10.7 cm since 1947, first at Ottawa, according to [NOAA's Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/f107-cm-radio-emissions). When that number is high, the 10 m band opens to the whole world; when it's low, 10 m can stay quiet for years.
+
+Two ideas cover the sun's part in propagation:
+
+1. **The sun's activity sets how much the ionosphere can do.** It rises and falls over an 11-year cycle, tracked by sunspots and the solar flux, and it also changes hour by hour.
+2. **Unusual patches and trails of ionization open unusual paths.** Sporadic E, aurora, and meteor trails carry VHF signals far beyond the horizon, and scattering sends weak signals into places normal skip can't reach.
+
+---
+
+## Idea One: The Solar Cycle
+
+Solar radiation influences all radio communication beyond ground-wave and line-of-sight range, and all frequencies throughout the spectrum are affected by the sun to some degree. The ionosphere's ability to refract HF signals depends on the amount of solar radiation it receives, and that amount isn't constant.
+
+<figure markdown>
+  ![An illustrative curve of solar flux over 22 years: two solar cycles, each about 11 years from minimum to minimum, rising to a maximum where more sunspots mean more ionization and the 10 metre band and above open for long-distance contacts. NOAA reports the 10.7 centimetre solar flux ranging from below 50 to above 300 units over a cycle.](images/sun_and_propagation/cycle.svg){ width="760" }
+  <figcaption>About 11 years from one quiet sun to the next.</figcaption>
+</figure>
+
+- **Sunspots** are dark, magnetically active regions on the sun's surface. The more sunspots there are, the more extreme ultraviolet and X-ray radiation the sun emits, and the greater the ionization of the upper atmosphere. NOAA notes that this radiation varies by nearly a factor of ten over the cycle.
+- **The solar cycle** averages about **11 years** from minimum to minimum, and it's the major cause of cyclical, year-to-year changes in HF propagation.
+- **Solar flux** is the radio-frequency energy emitted by the sun. The **solar-flux index** is a measure of solar activity taken at one specific frequency: the 10.7 cm, 2,800 MHz, measurement from Penticton, reported in solar flux units. NOAA reports it ranging from below 50 to above 300 over a cycle, and it tracks the sunspot number closely.
+- **At high sunspot numbers,** frequencies up to 40 MHz or even higher become usable for long-distance communication: 10 m and 6 m open around the world. At the bottom of the cycle, the MUF often stays below them.
+
+On a daily basis, the sun's electromagnetic radiation and the streams of particles it sends out both influence the ionosphere.
+
+### Sudden Ionospheric Disturbances
+
+A **solar flare** is a sudden burst of energy from an active region, typically near a sunspot group.
+
+<figure markdown>
+  ![A solar flare sends X-rays to Earth at the speed of light. On the sunlit side they charge up the D region, which absorbs HF signals; the night side is unaffected. Flares last minutes to hours; trying a higher frequency band can help.](images/sun_and_propagation/flare.svg){ width="760" }
+  <figcaption>A flare's X-rays arrive in about eight minutes and deepen the D region's absorption.</figcaption>
+</figure>
+
+Its X-rays reach Earth at the speed of light and produce extra ionization in the D region on the sunlit side. NOAA's description of these [radio blackouts](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts): HF signals passing through "lose energy due to the more frequent collisions," and are degraded or absorbed, mainly across 3 to 30 MHz. This **sudden ionospheric disturbance (SID)** hits the lower frequencies hardest, since D-region absorption is strongest there. To keep an HF contact going during one, **try a higher frequency band**.
+
+---
+
+## Idea Two: Unusual Ionization, Unusual Paths
+
+Beyond the everyday ionosphere, several kinds of short-lived ionization open paths that normal propagation can't.
+
+<figure markdown>
+  ![Four unusual propagation modes. Sporadic E: dense patches of ionization at E-region height, most often used on 6 metres. Aurora: ionization at E-region height toward the pole, so point the beam north; CW survives the distortion. Meteor scatter: brief ionized meteor trails, effective from 30 to 100 megahertz and best on 6 metres, giving short bursts of signal. HF scatter: energy scattered into the skip zone, weak and distorted, often near the MUF.](images/sun_and_propagation/modes.svg){ width="760" }
+  <figcaption>Four ways a signal reaches places normal propagation doesn't.</figcaption>
+</figure>
+
+- **Sporadic E.** Patches of unusually dense ionization at E-region height, appearing and vanishing unpredictably. They can return signals far higher in frequency than the normal E region can. The E region is the one that most affects sky-wave propagation on the **6 m band**, and 6 m is where sporadic E's extended-distance effect is most often heard.
+- **Aurora.** The particles behind the northern lights ionize the atmosphere at E-region height near the pole. In the northern hemisphere, point a directional antenna **north** and bounce VHF signals off the auroral curtain. The motion of the aurora distorts everything that comes back, so **CW**, readable even when distorted, is the most reliable mode.
+- **Meteor scatter.** Meteors burning up leave brief trails of ionization that reflect signals for a second or so. It's most effective from **30 to 100 MHz**, best of all on **6 m**, and works in short bursts.
+- **HF scatter.** A little energy is scattered by irregularities in the ionosphere and the ground in many directions, some of it into the skip zone. Scattered signals are weak, because only a small part of the energy goes that way, and distorted, because it arrives by several paths at once. A weak, distorted HF signal from a station in your skip zone, especially near the MUF, is probably scatter.
+
+On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covered in [Ground Wave and Line of Sight](ground_and_line_of_sight.md#bending-and-ducting).
+
+---
+
+## Common Misconceptions
+
+- **"Sunspots interfere with radio."** More sunspots mean more ionization and better HF conditions; flares are the disruptive events.
+- **"A flare affects the whole planet."** The X-rays affect the sunlit side only.
+- **"During a blackout, drop to a lower band."** Go higher; the D region absorbs the low frequencies most.
+- **"Aurora is visible-light only."** It ionizes at E-region height and returns VHF signals, distorted.
+
+---
+
+## Practice
+
+??? question "1. More Sunspots"
+
+    How do more sunspots change the ionosphere?
+
+    ??? tip "Solution"
+        **More ionization.**
+
+??? question "2. The Cycle"
+
+    How long is an average sunspot cycle?
+
+    ??? tip "Solution"
+        About **11 years**.
+
+??? question "3. Solar Flux Index"
+
+    What is the solar-flux index?
+
+    ??? tip "Solution"
+        A **measure of solar activity taken at a specific frequency**: 10.7 cm, 2,800 MHz, measured in Canada.
+
+??? question "4. Blackout"
+
+    A sudden ionospheric disturbance wipes out your HF contact. What should you try?
+
+    ??? tip "Solution"
+        **A higher frequency band.**
+
+??? question "5. Aurora"
+
+    Where should a northern-hemisphere station point a beam to work auroral propagation, and in what mode?
+
+    ??? tip "Solution"
+        **North**, using **CW**.
+
+??? question "6. Meteors"
+
+    On which band is meteor scatter most effective?
+
+    ??? tip "Solution"
+        **6 m** (the 30–100 MHz range).
+
+---
+
+## Quick Recap
+
+<div class="grid cards two-col" markdown>
+
+-   **Sunspots**
+
+    ---
+
+    More sunspots, more ionization, higher MUF. At peak, frequencies up to 40 MHz and above open.
+
+-   **The cycle**
+
+    ---
+
+    About 11 years; the major cause of cyclical HF changes.
+
+-   **Solar flux**
+
+    ---
+
+    The sun's RF output; the index is measured at 10.7 cm (2,800 MHz) in Penticton, B.C.
+
+-   **SID**
+
+    ---
+
+    A flare's X-rays ionize the D region on the sunlit side and absorb HF. Try a higher band.
+
+-   **Unusual modes**
+
+    ---
+
+    Sporadic E (6 m), aurora (point north, use CW), meteor scatter (30–100 MHz, 6 m), HF scatter (weak, distorted, near the MUF).
+
+-   **On the exam**
+
+    ---
+
+    More sunspots: more ionization. Cycle: 11 years, the major cause of cyclical HF change. Solar flux: the sun's RF energy; the index is taken at a specific frequency. Solar radiation influences everything beyond ground wave and line of sight and affects all frequencies; refraction depends on it; daily effects are electromagnetic and particle radiation. High sunspots: up to 40 MHz and above. SID: try a higher band. 6 m: most affected by the E region; sporadic E: dense patches at E height, most on 6 m. Aurora: E height, point north, CW. Scatter: lets the skip zone hear weak signals; weak because little energy is scattered, distorted by multiple paths; near the MUF; redirects waves in many directions. Meteor scatter: 6 m, 30–100 MHz.
+
+</div>
+
+---
+
+## What's Next
+
+That completes Propagation: [the landing page](propagation.md) lists all three articles. Knowing where a signal can go is half of operating; the other half is what to say when it gets there, the subject of the exam's B-002 section and [The Amateur's Code](amateurs_code.md).
+
+---
+
+## Further Reading
+
+**Deep Dives**
+
+- [F10.7 cm Radio Emissions: NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/f107-cm-radio-emissions) — the solar flux index and its Canadian measurement
+- [Solar Flares (Radio Blackouts): NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts) — how flares absorb HF signals
+- [The Ionosphere: NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/ionosphere) — the solar cycle's effect on ionizing radiation
+
+**Related Articles**
+
+- [The Ionosphere and Skip](ionosphere_and_skip.md) — the regions and the MUF the sun controls
+- [Ground Wave and Line of Sight](ground_and_line_of_sight.md) — tropospheric bending, ducting, and scatter
+- [Beam Antennas](beam_antennas.md) — the directional antennas aurora and meteor-scatter work needs

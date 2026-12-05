@@ -49,10 +49,10 @@ Articles are grouped into **topics**, each of which maps to sections of the Basi
 The seven topics below are being written. Each one will appear here as its first article is published.
 
 - **Getting Licensed**: the certificate, the exam, call signs, and what each qualification lets you do. [Explore Getting Licensed](getting_licensed.md): how to get your certificate and what it lets you transmit
-- **Radio Fundamentals**: frequency, wavelength, resonance, decibels, and modulation. [Explore Radio Fundamentals](radio_fundamentals.md): radio waves, the spectrum, and decibels
-- **Antennas & Feedlines**: dipoles, verticals, coax, and standing wave ratio
-- **Propagation**: how signals travel, from line of sight to bouncing off the ionosphere
-- **On the Air**: repeaters, simplex, phonetics, and making your first contact. Start with [The Amateur's Code](amateurs_code.md), the two short codes of conduct every operator is expected to follow
+- **Radio Fundamentals**: frequency, wavelength, resonance, decibels, and modulation. [Explore Radio Fundamentals](radio_fundamentals.md): radio waves, decibels, reactance, resonance, modulation, and how transmitters and receivers work
+- **Antennas & Feedlines**: dipoles, verticals, coax, and standing wave ratio. [Explore Antennas & Feedlines](antennas_and_feedlines.md): coax, loss, baluns, SWR, matching, dipoles, verticals, and beams
+- **Propagation**: how signals travel, from line of sight to bouncing off the ionosphere. [Explore Propagation](propagation.md): ground wave, line of sight, the ionosphere, skip, and the sun
+- **On the Air**: repeaters, simplex, phonetics, and making your first contact. [Explore On the Air](on_the_air.md): conduct, repeaters, voice and CW procedure, emergencies, and logging
 - **Station & Safety**: power, grounding, lightning, RF exposure, and interference
 - **Digital Modes & SDR**: FT8, APRS, and software-defined radio receivers
 

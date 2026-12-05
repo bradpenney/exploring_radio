@@ -1,0 +1,240 @@
+---
+date: "2026-10-11 12:00"
+title: "Transmitters and Receivers: Inside a Radio, Stage by Stage"
+description: "What each stage of a CW, SSB, and FM transmitter does, how a superheterodyne receiver moves every station to one intermediate frequency, and what sensitivity, selectivity, and AGC mean."
+---
+
+# Transmitters and Receivers: Inside a Radio, Stage by Stage
+
+!!! abstract "Beginner"
+    The sixth article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [Modulation](modulation.md). Covers Basic exam section B-003 (Station Assembly, Practice and Safety), topics B-003-002 to B-003-006, and the receiver and oscillator questions of B-003-010, B-003-011, and B-003-013. Before this: [Transistors](https://electronics.bradpenney.io/transistors/), [Resonance and Tuned Circuits](resonance.md), and [Modulation](modulation.md).
+
+Every amateur transceiver, from a pocket handheld to a desktop HF rig, is a chain of a few kinds of stage: oscillators that make a frequency, mixers that move signals from one frequency to another, filters that pick one signal out, and amplifiers that make it bigger. A transmitter strings them together to build a signal; a receiver strings them together to take one apart. Learn the stages once and every block diagram reads the same way.
+
+Two ideas carry the article:
+
+1. **A transmitter builds its signal in steps:** generate a frequency, put the information on it, move it to where it belongs, and amplify it. CW, SSB, and FM differ mainly in where the information goes in.
+2. **A receiver runs the process backwards, with one trick.** The superheterodyne converts whatever station you tune to a single fixed *intermediate frequency*, so the hard work of filtering and amplifying is done once, at one frequency, for every station.
+
+---
+
+## Idea One: Building a Signal
+
+Each transmitter stage is an [amplifier](https://electronics.bradpenney.io/transistors/), an oscillator, a modulator, a mixer, or a filter, and each one runs on direct current from the power supply. The figure shows three transmitters side by side.
+
+<figure markdown>
+  ![Three transmitter block diagrams. CW: an oscillator, a VFO or crystal, sets the frequency; a buffer or driver isolates it; a power amplifier raises the power to the antenna; the key switches the carrier on and off. SSB: a speech amplifier boosts the weak microphone signal; a balanced modulator, fed by a fixed RF oscillator, moves the audio to RF with no carrier; a sideband filter removes one sideband; a mixer, fed by a VFO that sets the frequency, moves the signal to the operating frequency; a final amplifier with SWR protection drives the antenna. FM: a speech amplifier feeds a modulator that shifts an oscillator, for example at 12.2 megahertz; a frequency multiplier times 12 brings it to 146.4 megahertz; the power amplifier draws the most power.](images/transmitters_and_receivers/transmitters.svg){ width="760" }
+  <figcaption>The same building blocks, arranged three ways.</figcaption>
+</figure>
+
+### The CW Transmitter
+
+The simplest transmitter has three stages:
+
+- **Oscillator.** Generates the carrier, at the frequency that will be transmitted. A **variable frequency oscillator (VFO)** can be tuned anywhere in the band; a crystal oscillator is very stable but fixed to the crystals you own. Either way, an oscillator must be electrically and mechanically stable, or its frequency **drifts** over time.
+- **Buffer or driver.** Sits between the oscillator and the power amplifier so that changes in the load further down the chain can't pull the oscillator off frequency.
+- **Power amplifier.** Raises the signal to the transmitter's output power.
+
+The **key** switches the carrier on and off, which is to say it controls the carrier's amplitude, from full to zero.
+
+### The SSB Transmitter
+
+Single sideband needs more stages, because the signal is built at one fixed frequency and then moved to the operating frequency:
+
+- **Speech amplifier.** Microphones produce very little power, so the audio is amplified first.
+- **Fixed RF oscillator and balanced modulator.** The oscillator produces an RF carrier at a fixed frequency; the balanced modulator combines it with the audio, moving the voice from the audio spectrum to the radio spectrum while suppressing the carrier, as [Modulation](modulation.md#ssb-one-sideband-no-carrier) explains.
+- **Sideband filter.** Removes the unwanted sideband. Because the signal is still at the fixed frequency, this filter can be built once, tuned near the fixed oscillator's frequency, rather than having to follow you around the band.
+- **Mixer and VFO.** The mixer combines the finished sideband with the VFO's output and transposes it to the operating frequency. The VFO is where you set the frequency you transmit on.
+- **Final amplifier.** Raises the power, and usually includes a circuit that protects it from an excessive standing wave ratio (SWR), the reflected power from a badly matched antenna.
+
+### The FM Transmitter
+
+In FM the information goes in at the very start, into the oscillator itself:
+
+- **Microphone and speech amplifier.** The microphone turns air-pressure changes into an electrical signal, which drives the speech amplifier.
+- **Modulator and oscillator.** Here's the difference from every other mode: the modulator alters the *oscillator's* frequency directly. In CW, AM, and SSB, the oscillator stays put and the information is added later.
+- **Frequency multiplier.** Oscillators are easier to keep stable at lower frequencies, so many FM transmitters run the oscillator low and use a multiplier, a stage that produces a useful [harmonic](what_is_a_radio_wave.md#two-words-for-comparing-waves), to reach the output frequency. A 12.2 MHz oscillator multiplied by 12 lands on 146.4 MHz, and the deviation is multiplied along with it.
+- **Power amplifier.** The last stage, and the one that draws the most power from the supply.
+
+### Where the Power Goes
+
+No amplifier converts all the DC it draws into RF. Its **efficiency** is the ratio of RF output to DC input, and the rest leaves as heat.
+
+<figure markdown>
+  ![A final amplifier takes 200 watts of DC in and delivers 125 watts of RF out; the remaining 75 watts become heat. Efficiency is RF out divided by DC in: 125 divided by 200, 62.5 percent.](images/transmitters_and_receivers/efficiency.svg){ width="700" }
+  <figcaption>The difference between DC in and RF out is heat.</figcaption>
+</figure>
+
+A final stage drawing 200 W of DC and delivering 125 W of RF is 62.5% efficient; the other 75 W warms its heat sink. That's why transmitters have fans, and why RBR-4 can state a power limit either way, as DC input or as RF output, as [What You May Transmit](what_you_may_transmit.md#how-strong-power) shows.
+
+---
+
+## Idea Two: The Superheterodyne Receiver
+
+A receiver's first job is to pick one weak signal out of everything the antenna delivers. Building a sharp filter that can be tuned across a whole band is hard. The **superheterodyne** receiver avoids the problem: it moves every station to one fixed **intermediate frequency (IF)**, where a fixed, sharp filter and a high-gain amplifier wait.
+
+<figure markdown>
+  ![A superheterodyne receiver tuned to 3.540 megahertz. The antenna feeds the RF amplifier, the front end, which must be low-noise. The mixer combines the 3.540 megahertz signal with a 3.995 megahertz local oscillator, which sets the received frequency, and converts it to the 455 kilohertz intermediate frequency. The IF filter provides the selectivity and the IF amplifier most of the gain. The detector, a product detector fed by the beat frequency oscillator for SSB and CW, or an FM detector, recovers the audio, and the AF amplifier, which carries the volume control, squelch and any audio filter, drives the speaker.](images/transmitters_and_receivers/superhet.svg){ width="760" }
+  <figcaption>Every station is moved to the same 455 kHz, so one filter and one amplifier serve them all.</figcaption>
+</figure>
+
+Following a signal on 3.540 MHz through the receiver:
+
+- **Antenna.** Converts the passing electromagnetic wave into a tiny electrical current.
+- **RF amplifier, the front end.** Increases the receiver's sensitivity. It has to add as little noise of its own as possible, which matters most on VHF and above, where there's little natural noise to hide it.
+- **Mixer and local oscillator.** The mixer combines the signal with the **local oscillator**, and the oscillator's frequency is what decides which station you receive. Turning the tuning knob moves the oscillator.
+- **IF filter.** Provides most of the receiver's **selectivity**, rejecting signals on adjacent channels.
+- **IF amplifier.** Provides most of the receiver's gain, delivering the final signal power to drive the detector.
+- **Detector.** Recovers the original information from the IF. For SSB and CW it's a **product detector**, which mixes the IF with a **beat frequency oscillator (BFO)** to replace the missing carrier. For FM, a **limiter** first removes amplitude variations, and a **discriminator** turns the frequency swings back into audio.
+- **AF amplifier.** Raises the recovered audio to drive the speaker. The volume control is here, and so is the FM squelch and any audio band-pass filter.
+
+### The Mixer's Arithmetic
+
+A mixer's output contains the sum and the difference of the two frequencies fed into it. The IF filter keeps one and discards the rest.
+
+<figure markdown>
+  ![A frequency axis from 0 to 8 megahertz. A 3.540 megahertz signal and a 3.995 megahertz oscillator go into the mixer. Out come their difference, 0.455 megahertz, kept as the intermediate frequency, and their sum, 7.535 megahertz, which is filtered out.](images/transmitters_and_receivers/mixer.svg){ width="760" }
+  <figcaption>The oscillator chooses which station lands on the IF.</figcaption>
+</figure>
+
+With a 455 kHz IF and the local oscillator running above the received frequency, the oscillator must sit 455 kHz higher:
+
+$$
+f_{\text{LO}} = 3.540 + 0.455 = 3.995 \text{ MHz}
+$$
+
+The difference, 3.995 − 3.540, is 0.455 MHz: the IF. Retune the oscillator to 4.455 MHz and a station on 4.000 MHz lands on the same IF instead. The mixer is also what allows detection to work at a single frequency, whatever frequency you're receiving.
+
+### The Noise Between FM Signals
+
+Tune an FM receiver to an empty channel and it roars. With no signal to work on, the very large gain of the stages ahead of the discriminator amplifies their own noise, and the discriminator turns it into a rush of sound. The **squelch** circuit in the AF amplifier mutes the audio until a real signal arrives.
+
+### Measuring a Receiver
+
+Three numbers describe how good a communications receiver is:
+
+- **Sensitivity:** the weakest RF input that still gives a stated signal-to-noise ratio. Lower is better.
+- **Selectivity:** how well it rejects signals close to the one you want, set mainly by the IF filter.
+- **Dynamic range:** how well it copes with very strong and very weak signals at the same time, without being overloaded by the strong ones.
+
+Two features help the operator. **Automatic gain control (AGC)** turns the gain down for strong signals and up for weak ones, limiting the change in volume as signals vary. And the **waterfall** display on a modern receiver plots signals across the band: frequency left to right, amplitude as brightness, scrolling down over time.
+
+---
+
+## Common Misconceptions
+
+- **"The tuning knob tunes a filter to the station."** In a superheterodyne it moves the local oscillator; the filter stays put at the IF.
+- **"The IF filter and the sideband filter follow your frequency."** Both sit at fixed frequencies; that's the point of the design.
+- **"Every transmitter modulates the oscillator."** Only FM does; CW, AM, and SSB add the information after the oscillator.
+- **"A 100 W transmitter draws 100 W."** Its final stage alone draws considerably more; the difference is heat.
+
+---
+
+## Practice
+
+??? question "1. The Oscillator Above"
+
+    A superheterodyne receiver has a 455 kHz IF, with the local oscillator above the signal. Where must the oscillator be to receive 3.540 MHz?
+
+    ??? tip "Solution"
+        3.540 + 0.455 = **3.995 MHz**.
+
+??? question "2. Where the Gain Is"
+
+    Which stage of a superheterodyne provides most of the gain, and which most of the selectivity?
+
+    ??? tip "Solution"
+        **The IF amplifier** provides most of the gain; **the IF filter** most of the selectivity.
+
+??? question "3. The Missing Carrier"
+
+    In an SSB receiver, what does the beat frequency oscillator do?
+
+    ??? tip "Solution"
+        Its signal is **mixed with the IF to recover the modulation**, replacing the carrier that SSB suppressed.
+
+??? question "4. The Buffer"
+
+    Why does a CW transmitter put a buffer stage after its oscillator?
+
+    ??? tip "Solution"
+        To **stop changes in the load from shifting the oscillator's frequency**.
+
+??? question "5. The FM Difference"
+
+    How is an FM transmitter's oscillator different from those in CW, AM, and SSB transmitters?
+
+    ??? tip "Solution"
+        **The modulator alters its frequency.**
+
+??? question "6. Heat"
+
+    A final stage draws 200 W of DC and delivers 125 W of RF. What happened to the other 75 W?
+
+    ??? tip "Solution"
+        It was **dissipated as heat**. The stage is 62.5% efficient.
+
+---
+
+## Quick Recap
+
+<div class="grid cards two-col" markdown>
+
+-   **CW transmitter**
+
+    ---
+
+    Oscillator (at the transmitted frequency), buffer, power amplifier. The key switches the carrier. VFOs aren't limited to crystals; oscillators must not drift.
+
+-   **SSB transmitter**
+
+    ---
+
+    Speech amplifier, fixed oscillator and balanced modulator, sideband filter, mixer and VFO, final amplifier with SWR protection.
+
+-   **FM transmitter**
+
+    ---
+
+    The modulator shifts the oscillator. A frequency multiplier uses a harmonic to reach the output frequency. The power amplifier draws the most power.
+
+-   **Superheterodyne**
+
+    ---
+
+    RF amplifier, mixer and local oscillator, IF filter, IF amplifier, detector, AF amplifier. Every station moved to one fixed IF.
+
+-   **Detectors**
+
+    ---
+
+    SSB/CW: product detector with a BFO. FM: limiter, then discriminator. Squelch silences FM noise.
+
+-   **On the exam**
+
+    ---
+
+    CW: oscillator at the transmitted frequency, buffer to stop load changes shifting it, the key switches the carrier, DC powers each stage. SSB: speech amp because mics are weak; balanced modulator moves audio to RF; sideband filter near the fixed oscillator; mixer moves it to the operating frequency; VFO sets it; final amp has SWR protection. FM: mic converts air pressure to a signal; modulator alters the oscillator; multiplier produces a useful harmonic; PA draws the most power. Receiver: RF amp is the low-noise front end and increases sensitivity; mixer converts to the IF; local oscillator sets the frequency; IF filter gives selectivity; IF amp gives the gain; product detector and BFO recover SSB/CW; limiter and discriminator for FM; volume, squelch, and audio filter in the AF amp. 455 kHz IF, LO above, 3.54 MHz: 3.995 MHz. Sensitivity, selectivity, dynamic range; AGC limits volume changes; waterfall shows amplitude and frequency. DC in minus RF out is heat.
+
+</div>
+
+---
+
+## What's Next
+
+That completes Radio Fundamentals: [the landing page](radio_fundamentals.md) lists all six articles in order. The signal a transmitter builds has to leave through an antenna and a feedline, the subject of the exam's B-006 section.
+
+---
+
+## Further Reading
+
+**Related Articles**
+
+- [Modulation: How CW, AM, SSB, and FM Carry a Signal](modulation.md) — what each transmitter puts on the carrier
+- [Resonance and Tuned Circuits](resonance.md) — the tuned circuits inside every filter and oscillator
+- [What Is a Radio Wave?](what_is_a_radio_wave.md) — harmonics, which a frequency multiplier puts to use
+
+**On Exploring Electronics**
+
+- [Transistors](https://electronics.bradpenney.io/transistors/) — the amplifying device in almost every stage
+- [Voltage Regulators](https://electronics.bradpenney.io/voltage_regulators/) — the steady DC every stage runs on

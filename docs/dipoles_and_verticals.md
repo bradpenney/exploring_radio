@@ -1,0 +1,233 @@
+---
+date: "2026-10-11 19:00"
+title: "Dipoles and Verticals: Length, Pattern, and Polarization"
+description: "The two basic amateur antennas: half-wave dipoles (143 ÷ MHz) and quarter-wave verticals (71.3 ÷ MHz), their radiation patterns and feed impedances, polarization, radials, loading coils, and traps."
+---
+
+# Dipoles and Verticals: Length, Pattern, and Polarization
+
+!!! abstract "Beginner"
+    The third article in the **[Antennas & Feedlines](antennas_and_feedlines.md)** topic, after [SWR and Matching](swr_and_matching.md). Covers Basic exam section B-006 (Feedlines and Antenna Systems), topics B-006-007, B-006-008, B-006-010, and B-006-012. Before this: [What Is a Radio Wave?](what_is_a_radio_wave.md), [Resonance and Tuned Circuits](resonance.md), and [SWR and Matching](swr_and_matching.md).
+
+A length of wire cut to the right size, hung between two trees and fed in the middle, is one of the best antennas an amateur can own. Stand a rod upright over a few more wires and you have the other. Almost every antenna on the air is one of these two, or a refinement of them, and both start from one number: the wavelength.
+
+Two ideas cover them:
+
+1. **An antenna is a resonant circuit you can see.** Its length sets its resonant frequency: a half-wave dipole is about 143 ÷ f metres long, a quarter-wave vertical about 71.3 ÷ f. Longer means lower, and a coil adds electrical length.
+2. **Shape sets the pattern and the polarization.** A dipole radiates a donut around the wire, strongest broadside; a vertical radiates equally all the way around. The direction of the wire is the direction of the wave's electric field.
+
+Putting up and transmitting through an antenna needs an Amateur Radio Operator Certificate for the band you transmit on; building one and listening with it doesn't.
+
+!!! danger "Keep Every Antenna Clear of Power Lines"
+    Contact with overhead power lines is the leading cause of death in this hobby. Site every antenna, mast, and support so that if it falls, in any direction, it **cannot reach a power line**: the distance to the nearest line must be greater than the antenna's full height, plus a margin. Never throw a support line, raise a mast, or string a wire anywhere a line could be touched, and treat every overhead line as live.
+
+---
+
+## Idea One: Length Sets the Frequency
+
+A wire antenna has inductance and capacitance spread along its length, so like any [tuned circuit](resonance.md) it resonates at one frequency. The simplest resonant antenna is a **half-wave dipole**: a wire half a wavelength long, cut in the middle and fed there.
+
+In free space, half a wavelength is 150 ÷ f metres, from the [300 ÷ f rule](what_is_a_radio_wave.md). A real wire resonates a little shorter, because of its thickness and the insulators at its ends, so the working formula shortens it about 5%:
+
+$$
+\text{half-wave dipole (m)} \approx \frac{143}{f\ (\text{MHz})} \qquad\qquad \text{quarter-wave (m)} \approx \frac{71.3}{f\ (\text{MHz})}
+$$
+
+<figure markdown>
+  ![Bars on a logarithmic scale of half-wave dipole length, 143 divided by frequency in megahertz: 3.75 megahertz in the 80 metre band, 38.1 metres; 7.15 megahertz in the 40 metre band, 20.0 metres; 14.2 megahertz in the 20 metre band, 10.1 metres; 28.15 megahertz in the 10 metre band, 5.08 metres; 146 megahertz in the 2 metre band, 0.98 metres.](images/dipoles_and_verticals/lengths.svg){ width="760" }
+  <figcaption>From a backyard-spanning wire on 80 m to a metre-long rod on 2 m.</figcaption>
+</figure>
+
+| Antenna | Frequency | Calculation | Length |
+|---|---|---|---|
+| Half-wave dipole | 3.75 MHz | 143 ÷ 3.75 | 38.13 m |
+| Half-wave dipole | 28.150 MHz | 143 ÷ 28.15 | 5.08 m |
+| Quarter-wave vertical | 21.125 MHz | 71.3 ÷ 21.125 | 3.37 m |
+
+These lengths are starting points. Cut a little long, measure with an [antenna analyzer](swr_and_matching.md#reading-the-meter), and trim. The rules for trimming are the rules of any resonant circuit:
+
+- **Longer resonates lower.** A dipole resonant on 3,900 kHz must be made longer to move it to 3,600 kHz.
+- **Shorter resonates higher.** Shortening the radiating element raises the resonant frequency.
+- **A series inductor lowers it too.** Adding inductance in series makes the antenna behave as if it were longer.
+- **Insulators set where it ends.** The insulators at the ends of a suspended wire limit its electrical length to the wire you measured, instead of continuing into the supports.
+
+!!! tip "On the exam: the 223 MHz half-wave"
+    For a half-wave antenna on 223 MHz, the question bank's answer is 67 cm, which is the free-space half wavelength, 150 ÷ 223. The 143 rule gives 64 cm. The other choices are far off (32, 105, 135 cm), so pick 67 cm, and remember that real antennas come out a little shorter.
+
+---
+
+## Idea Two: Shape Sets the Pattern and Polarization
+
+No real antenna radiates equally in every direction. The reference for comparing them is the **isotropic radiator**, a hypothetical point source that does, with a radiation pattern that's a perfect sphere. It's the "i" in the [dBi](decibels.md#antenna-gain-dbi-and-dbd) gain figures on antenna specifications.
+
+<figure markdown>
+  ![Three panels. An isotropic radiator, a hypothetical point source, radiates equally in every direction: a sphere. A half-wave dipole radiates in a torus, a donut, around the wire, with nothing off its ends. Seen from above, a horizontal dipole with its ends pointing north and south radiates mostly east and west, broadside to the wire.](images/dipoles_and_verticals/patterns.svg){ width="760" }
+  <figcaption>A dipole is strongest broadside and silent off its ends.</figcaption>
+</figure>
+
+### The Half-Wave Dipole
+
+- **Pattern:** in free space, a **torus**, a donut shape around the wire. It radiates most broadside to the wire and almost nothing off its ends. A horizontal dipole with its ends pointing north and south radiates mostly **east and west**, ignoring the effect of the ground.
+- **Feed impedance:** about **73 Ω** in free space, close enough to 50 Ω coax for a usable match, and closer still once the ground and the height of the wire come into play.
+- **Gain:** about 2.15 dB over isotropic, the reference for dBd.
+
+### Polarization
+
+An antenna's **polarization** is the orientation of its electric field relative to the Earth's surface, and the electric field lies along the radiating element.
+
+<figure markdown>
+  ![Two panels. Horizontal polarization: an antenna with its elements parallel to the ground sends out a wave whose electric field lies parallel to the Earth's surface. Vertical polarization: an antenna perpendicular to the ground sends out a wave whose electric field is perpendicular to the Earth's surface.](images/dipoles_and_verticals/polarization.svg){ width="760" }
+  <figcaption>The wave's electric field lies the same way as the antenna.</figcaption>
+</figure>
+
+- **Horizontal polarization:** the electric lines of force are parallel to the Earth's surface. A dipole, or a Yagi with its elements, parallel to the ground is horizontally polarized.
+- **Vertical polarization:** the electric lines of force are perpendicular to the Earth's surface. A half-wave antenna mounted vertically, a dipole stood on end, and a whip are all vertically polarized.
+
+On VHF and UHF, where signals travel in straight lines or along the ground, the polarization arrives as it left: a vertically polarized wave arriving by ground wave is still vertical. So the receiving antenna should match. A vertical antenna receives a vertically polarized wave at higher strength than a horizontal one, and a mobile station's vertical whip is best received on a vertical antenna, such as a ground plane.
+
+---
+
+## The Vertical
+
+Half a dipole, stood on end over a reflecting surface, makes a **quarter-wave vertical**. The other half is supplied by the surface beneath it: a car roof, the earth, or a set of wires called **radials**.
+
+<figure markdown>
+  ![Three panels. An elevated quarter-wave ground plane with horizontal radials has a feed impedance of about 36 ohms, half a dipole's 73 ohms. Drooping the radials downward brings it close to 50 ohms, a good match to 50 ohm coax. A short whip on a vehicle roof is too short for its band, so it shows capacitive reactance; a loading coil in series adds inductance that cancels it and lowers the resonant frequency.](images/dipoles_and_verticals/verticals.svg){ width="760" }
+  <figcaption>Radials complete the antenna; a coil makes a short one resonant.</figcaption>
+</figure>
+
+- **Pattern:** a vertical radiates equally well in all horizontal directions. A quarter-wave whip on a car roof sends its energy out all the way around.
+- **Radials and impedance:** a quarter-wave vertical with horizontal radials has a feed impedance of about 36 Ω, half a dipole's. Bending the radials **downward** brings the feed point impedance closer to 50 Ω, so downward-sloping quarter-wave radials match an elevated ground plane to 50 Ω coax, which is the line that matches its base best.
+- **Ground losses:** a vertical mounted at ground level returns its current through the soil, which wastes power. A wire ground system, radials laid on or just under the ground at the base, reduces those losses.
+- **Five-eighths wave:** a 5/8-wavelength vertical has more gain than a quarter-wave, concentrating its energy toward the horizon, which is why it's popular for VHF and UHF mobile antennas.
+
+### Loading Coils
+
+An HF mobile antenna can't be a quarter wave long on 80 m, which would be nearly 20 m. A whip much shorter than a quarter wave behaves like a capacitor at its operating frequency: it has **capacitive reactance**. A **loading coil** in series adds inductive reactance to tune it out, making a 2 m whip resonate on the 80 m band, exactly as [Reactance and Impedance](reactance_and_impedance.md) predicts. The price is a narrow bandwidth and some loss in the coil.
+
+---
+
+## More Than One Band
+
+Three common designs get several bands from one antenna:
+
+- **Trap dipoles.** A trap is a coil and capacitor in parallel, placed partway along each side; at its resonant frequency it cuts off the wire beyond, as [Resonance and Tuned Circuits](resonance.md#where-tuned-circuits-work) explains. The advantage is multi-band operation; the disadvantage is that a trap antenna may radiate harmonics more readily, since it's resonant on more than one frequency.
+- **End-fed half-wave (EFHW).** A half-wave wire fed at one end, through a [transformer](swr_and_matching.md#transformers), works on the bands where it's a whole number of half waves long: it's capable of multi-band operation from a single feed point.
+- **Random wire.** A wire of no particular length, fed through a tuner. It's easy to put up, but much of the station's wiring becomes part of the antenna, and you may experience RF feedback in the station: hot equipment cases, distorted audio, or a tingle from the microphone.
+
+---
+
+## Common Misconceptions
+
+- **"A dipole radiates equally all round."** It's strongest broadside and nearly silent off its ends.
+- **"To lower the frequency, shorten it."** Lengthen it, or add a series coil.
+- **"143 ÷ f gives the exact length."** It's a starting point; trim with an analyzer.
+- **"Polarization doesn't matter."** On VHF and UHF a mismatch costs a lot of signal.
+- **"A loading coil makes a short whip as good as a full-size one."** It makes it resonant, not efficient.
+
+---
+
+## Practice
+
+??? question "1. A 10 m Dipole"
+
+    About how long is a half-wave dipole for 28.150 MHz?
+
+    ??? tip "Solution"
+        143 ÷ 28.15 ≈ **5.08 m**.
+
+??? question "2. A 15 m Vertical"
+
+    About how long is a quarter-wave vertical for 21.125 MHz?
+
+    ??? tip "Solution"
+        71.3 ÷ 21.125 ≈ **3.37 m**.
+
+??? question "3. Moving Down the Band"
+
+    Your dipole resonates at 3,900 kHz. How do you move it to 3,600 kHz?
+
+    ??? tip "Solution"
+        **Make it longer.**
+
+??? question "4. Which Way?"
+
+    A horizontal dipole runs north to south. Ignoring ground effects, where does it radiate most?
+
+    ??? tip "Solution"
+        **East and west**, broadside to the wire.
+
+??? question "5. Drooping Radials"
+
+    Why slope a ground plane's radials downward?
+
+    ??? tip "Solution"
+        It brings the **feed point impedance closer to 50 Ω**.
+
+??? question "6. The Mobile Whip"
+
+    Why does an HF mobile whip need a loading coil?
+
+    ??? tip "Solution"
+        To **tune out its capacitive reactance**, since it's much shorter than a quarter wave.
+
+---
+
+## Quick Recap
+
+<div class="grid cards two-col" markdown>
+
+-   **Lengths**
+
+    ---
+
+    Half-wave dipole ≈ 143 ÷ f m; quarter-wave ≈ 71.3 ÷ f m. Longer or a series coil: lower frequency.
+
+-   **Dipole**
+
+    ---
+
+    Torus pattern, broadside; about 73 Ω in free space; 2.15 dBi.
+
+-   **Polarization**
+
+    ---
+
+    The electric field's orientation to the ground; it lies along the element. Match transmit and receive on VHF/UHF.
+
+-   **Vertical**
+
+    ---
+
+    Omnidirectional; radials complete it. Horizontal radials ≈ 36 Ω, drooping ≈ 50 Ω. Ground radials cut losses; 5/8 wave has more gain.
+
+-   **Multi-band**
+
+    ---
+
+    Traps (may radiate harmonics), EFHW, random wire (RF in the shack).
+
+-   **On the exam**
+
+    ---
+
+    Horizontal polarization: E field parallel to the Earth; vertical: perpendicular; set by the E field's orientation. Isotropic: hypothetical point source, a sphere. Longer or series inductance: lower frequency; shorter: higher. End insulators limit electrical length. Trap: L and C in parallel. Quarter wave: 71.3 ÷ f (21.125 MHz: 3.37 m). Half wave: 143 ÷ f (28.150: 5.08 m; 3.75: 38.13 m); 223 MHz half wave: 67 cm. 5/8 wave: more gain. Roof whip: all horizontal directions. Drooping radials: closer to 50 Ω; 50 Ω coax at the base. Loading coil: tunes out capacitive reactance. Ground radials reduce losses. Dipole: torus, 73 Ω, N–S ends radiate E–W. EFHW: multi-band. Random wire: RF feedback. Traps: multi-band, may radiate harmonics.
+
+</div>
+
+---
+
+## What's Next
+
+A dipole radiates equally to both sides. Add a few more rods beside it and it can be made to favour one direction: [Beam Antennas](beam_antennas.md) covers Yagis, quads, and what antenna gain really means.
+
+---
+
+## Further Reading
+
+**Related Articles**
+
+- [What Is a Radio Wave?](what_is_a_radio_wave.md) — wavelength, the starting point for every length here
+- [Resonance and Tuned Circuits](resonance.md) — why length sets frequency, and how traps work
+- [SWR and Matching](swr_and_matching.md) — matching the feed point to the line
+- [Antennas and Neighbours](antennas_and_neighbours.md) — consultation, Safety Code 6, and interference

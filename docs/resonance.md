@@ -7,7 +7,7 @@ description: "Resonance is where a coil's reactance equals a capacitor's. The re
 # Resonance and Tuned Circuits: Picking One Frequency Out of Thousands
 
 !!! abstract "Beginner"
-    The fourth article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [Reactance and Impedance](reactance_and_impedance.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-012, and the trap question in B-006-008.
+    The fourth article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [Reactance and Impedance](reactance_and_impedance.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-012, and the trap question in B-006-008. Before this: [Capacitors](https://electronics.bradpenney.io/capacitors/), [Inductors](https://electronics.bradpenney.io/inductors/), and [Reactance and Impedance](reactance_and_impedance.md).
 
 An antenna delivers every signal it can catch to the receiver at once: broadcast stations, amateurs on every band, lightning crashes from three provinces away. Turning the tuning knob picks one of them and makes the rest disappear. The part doing the picking is usually just a coil and a capacitor.
 
@@ -190,7 +190,7 @@ Resistance sets the width. The sharpness is called the circuit's **Q**, its qual
 
 ## What's Next
 
-With resonance, every radio-specific topic in the exam's B-005 section is covered: frequency, decibels, reactance, and tuned circuits. [Radio Fundamentals](radio_fundamentals.md) lists every article in this topic, and [Start Here](start_here.md) maps the electricity they build on.
+With resonance, every radio-specific topic in the exam's B-005 section is covered. The next step is what a transmitter does to the carrier it tunes: [Modulation](modulation.md) covers CW, AM, single sideband, and FM, and why each takes the bandwidth it does.
 
 ---
 

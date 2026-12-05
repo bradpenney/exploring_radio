@@ -164,12 +164,27 @@ nav:
       - Decibels: decibels.md
       - Reactance and Impedance: reactance_and_impedance.md
       - Resonance and Tuned Circuits: resonance.md
-# - Antennas & Feedlines:
-#     - Overview: antennas_overview.md
-# - Propagation:
-#     - Overview: propagation_overview.md
+      - Modulation: modulation.md
+      - Transmitters and Receivers: transmitters_and_receivers.md
+  - Antennas & Feedlines:
+      - Overview: antennas_and_feedlines.md
+      - Feedlines: feedlines.md
+      - SWR and Matching: swr_and_matching.md
+      - Dipoles and Verticals: dipoles_and_verticals.md
+      - Beam Antennas: beam_antennas.md
+  - Propagation:
+      - Overview: propagation.md
+      - Ground Wave and Line of Sight: ground_and_line_of_sight.md
+      - The Ionosphere and Skip: ionosphere_and_skip.md
+      - The Sun and Propagation: sun_and_propagation.md
   - On the Air:
+      - Overview: on_the_air.md
       - "The Amateur's Code: Ethics on the Air": amateurs_code.md
+      - Repeaters and Simplex: repeaters_and_simplex.md
+      - Making a Voice Contact: making_a_voice_contact.md
+      - Morse Code and Q-Codes: morse_and_q_codes.md
+      - Emergencies on the Air: emergencies_on_the_air.md
+      - Logs, Maps, and Time: logs_maps_and_time.md
 # - Station & Safety:
 #     - Overview: station_safety_overview.md
 # - Digital Modes & SDR:

@@ -1,0 +1,216 @@
+---
+date: "2026-10-12 14:00"
+title: "Morse Code and Q-Codes: CW Procedure on the Air"
+description: "How a Morse code (CW) contact works: dot-and-dash timing from ITU-R M.1677-1, calling and answering CQ, DE, K, R, 73, full break-in, and the Q-codes on the Basic exam."
+---
+
+# Morse Code and Q-Codes: CW Procedure on the Air
+
+!!! abstract "Beginner"
+    The fourth article in the **[On the Air](on_the_air.md)** topic, after [Making a Voice Contact](making_a_voice_contact.md). Covers Basic exam section B-002 (Operating and Procedures), topics B-002-005 and B-002-007. Before this: [Making a Voice Contact](making_a_voice_contact.md) and [Modulation](modulation.md).
+
+Morse code is the narrowest, simplest, and most stubborn mode on the air. A CW signal, the carrier switched on and off, fits in a few hundred hertz and can be copied by ear when a voice signal at the same strength would be lost in the noise. Its procedures are compressed into letters and three-letter codes, and many of them, Q-codes especially, have spread into voice operating too.
+
+Two ideas cover it:
+
+1. **Morse is a code of timing.** Everything is measured in the length of a dot, so a call sign sent by hand at any speed has the same rhythm.
+2. **CW procedure is shorthand.** A handful of abbreviations and Q-codes carry whole sentences: "calling any station," "from," "go ahead," "received," "send more slowly."
+
+The Basic exam doesn't test sending or receiving Morse, but the separate Morse code qualification, at 5 words per minute, combined with Basic, opens the bands below 30 MHz, as [Getting Your Certificate](getting_your_certificate.md) explains. Transmitting CW requires a certificate; learning to copy it by listening doesn't.
+
+---
+
+## Idea One: A Code of Timing
+
+International Morse code is defined by the International Telecommunication Union in [Recommendation ITU-R M.1677-1](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en). Its section 2 sets every length in terms of the dot:
+
+- "A dash is equal to three dots."
+- The space between the dots and dashes of one letter is equal to one dot.
+- The space between two letters is equal to three dots.
+- The space between two words is equal to seven dots.
+
+<figure markdown>
+  ![The letters CQ and DE in Morse code, drawn to time. C is dash dot dash dot, Q dash dash dot dash, D dash dot dot, E dot. A dot is one unit, a dash three; the space between the parts of one letter is one unit, between letters three, and between words seven.](images/morse_and_q_codes/timing.svg){ width="760" }
+  <figcaption>"CQ DE" drawn to time: C, Q, a word space, D, E.</figcaption>
+</figure>
+
+Those ratios are what make Morse readable by ear. Experienced operators don't count dots and dashes; they hear each letter as a single sound, a rhythm, which is why learning by sound rather than from a chart is the usual advice.
+
+### Sending and Listening at Once
+
+On CW, a transmitter can switch to receive in the gaps between its own dots and dashes. **Full break-in**, called **QSK**, means incoming signals are received between transmitted dots and dashes, so the other station can interrupt you mid-word, much like a conversation in person.
+
+<figure markdown>
+  ![Full break-in CW, also called QSK. While sending, the transmitter keys each dot and dash, and the radio switches back to receive in every gap between them, so another station can break in mid-sentence.](images/morse_and_q_codes/qsk.svg){ width="760" }
+  <figcaption>Every gap in your own sending is a moment of listening.</figcaption>
+</figure>
+
+---
+
+## Idea Two: CW Procedure
+
+A CW contact uses the same order as voice, compressed. (The call signs below are format examples, not real stations.)
+
+<figure markdown>
+  ![A CW contact with format-example call signs. You send CQ three times, DE, your call sign three times, and K, meaning go ahead. The other station answers with your call twice, DE, their call twice, and K. You reply with their call, DE, yours, R for all received, thanks and an RST report of 579, then K. They close with 73, best regards.](images/morse_and_q_codes/cw_contact.svg){ width="760" }
+  <figcaption>CQ, DE, K: the skeleton of every CW contact.</figcaption>
+</figure>
+
+- **Calling CQ:** send "CQ" three times, then "DE," then your call sign three times, ending with K.
+- **Answering a CQ:** send the other station's call sign twice, then "DE," then your call sign twice.
+- **Speed:** send CQ at a speed you can reliably receive, because whoever answers will usually match your speed.
+- **Spacing:** leave 150 to 500 Hz between your signal and a CW contact already in progress.
+- **Reports:** CW reports use all three RST digits, so 599 means perfectly readable, extremely strong, and a perfect tone, as [Making a Voice Contact](making_a_voice_contact.md#signal-reports) explains.
+
+The abbreviations that hold it together:
+
+| Signal | Meaning |
+|---|---|
+| CQ | Calling any station |
+| DE | From |
+| K | Any station, please reply: the invitation to transmit, in M.1677-1 |
+| R | All received |
+| DX | A distant station |
+| 73 | Best regards |
+
+### Q-Codes
+
+**Q-codes** are three-letter codes beginning with Q, each standing for a whole question or statement. Add a question mark and the code asks; leave it off and the code states: "QRS?" asks "Shall I send more slowly?", while "QRS" means "Send more slowly."
+
+<figure markdown>
+  ![Fifteen codes from the Basic exam. Q-codes: QRL?, is the frequency in use; QRM, I'm being interfered with; QRN, I'm troubled by static; QRS, send more slowly; QRX, I will call you again; QRZ?, who is calling me; QSB, your signal is fading; QSY, change frequency; QTH, my location is. Abbreviations: CQ, DE, K, R, DX, and 73.](images/morse_and_q_codes/qcodes.svg){ width="760" }
+  <figcaption>The codes the exam asks about.</figcaption>
+</figure>
+
+| Q-code | Meaning |
+|---|---|
+| QRL? | Is this frequency in use? Send it before transmitting on CW. |
+| QRM | I am being interfered with (by other stations). |
+| QRN | I am troubled by static (natural noise). |
+| QRS | Send more slowly. |
+| QRX | I will call you again. |
+| QRZ? | Who is calling me? |
+| QSB | Your signal is fading. |
+| QSY | Change frequency. |
+| QTH | My location is ... |
+
+QRM and QRN are worth keeping apart: QRM is man-made interference, other stations; QRN is natural noise, static from lightning. On voice, plain language is clearer, which is why the repeater convention is to ask "Where are you?" rather than "What's your QTH?"
+
+---
+
+## Common Misconceptions
+
+- **"You must learn Morse to get on the air."** Basic covers everything above 30 MHz without it; Morse is one route to HF.
+- **"Send as fast as you can."** Send CQ at the speed you can receive.
+- **"QRM and QRN are the same."** QRM is other stations; QRN is static.
+- **"K means OK."** It means "go ahead": any station, please reply.
+
+---
+
+## Practice
+
+??? question "1. The Dash"
+
+    In ITU Morse, how long is a dash?
+
+    ??? tip "Solution"
+        **Three dots.**
+
+??? question "2. Calling CQ"
+
+    How do you call CQ in Morse?
+
+    ??? tip "Solution"
+        **"CQ" three times, "DE," then your call sign three times** (then K).
+
+??? question "3. Answering"
+
+    How do you answer a routine CW CQ?
+
+    ??? tip "Solution"
+        **Their call sign twice, "DE," then yours twice.**
+
+??? question "4. Before Transmitting"
+
+    What Q-code checks whether a frequency is in use on CW?
+
+    ??? tip "Solution"
+        **QRL?**
+
+??? question "5. Too Fast"
+
+    The other station is sending faster than you can copy. What do you send?
+
+    ??? tip "Solution"
+        **QRS**: send more slowly.
+
+??? question "6. QSK"
+
+    What is full break-in CW?
+
+    ??? tip "Solution"
+        **Incoming signals are received between your transmitted dots and dashes.**
+
+---
+
+## Quick Recap
+
+<div class="grid cards two-col" markdown>
+
+-   **Timing**
+
+    ---
+
+    Dash = 3 dots; 1 dot within a letter, 3 between letters, 7 between words (ITU-R M.1677-1).
+
+-   **Procedure**
+
+    ---
+
+    CQ ×3, DE, call ×3, K. Answer: their call ×2, DE, yours ×2. Send at a speed you can receive.
+
+-   **Abbreviations**
+
+    ---
+
+    CQ calling any station; DE from; K go ahead; R received; DX distant station; 73 best regards.
+
+-   **Q-codes**
+
+    ---
+
+    QRL? QRM QRN QRS QRX QRZ? QSB QSY QTH. A question mark turns a statement into a question.
+
+-   **Operating**
+
+    ---
+
+    QSK hears between your dots and dashes. 150–500 Hz between CW signals.
+
+-   **On the exam**
+
+    ---
+
+    CW CQ: CQ three times, DE, call three times. Answer: their call twice, DE, yours twice. Send at a speed you can receive. CQ: calling any station; DE: from; K: any station please reply; DX: distant station; 73: best regards; R: all received. QSK: receiving between dots and dashes. CW spacing: 150–500 Hz. QRS: send more slowly; QTH: my location; QRL?: frequency in use?; QSY: change frequency; QSB: fading; QRZ?: who is calling me; QRM: interference; QRN: static; QRX: I will call you again.
+
+</div>
+
+---
+
+## What's Next
+
+Morse has one more famous use: SOS, the distress signal. [Emergencies on the Air](emergencies_on_the_air.md) covers distress and urgent traffic, what to do when you hear a call for help, and how to be ready when the power goes out.
+
+---
+
+## Further Reading
+
+**Standards**
+
+- [Recommendation ITU-R M.1677-1: International Morse code](https://www.itu.int/rec/R-REC-M.1677-1-200910-I/en) — the characters, timing, and procedure signals
+
+**Related Articles**
+
+- [Making a Voice Contact](making_a_voice_contact.md) — the same procedure on voice, and RST reports
+- [Modulation](modulation.md) — CW as an interrupted carrier, and receiver filters for it
+- [Getting Your Amateur Radio Certificate](getting_your_certificate.md) — the Morse code qualification
