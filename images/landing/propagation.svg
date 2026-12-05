@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" style="max-width:100%;height:auto" role="group" aria-labelledby="pr-title pr-desc" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title id="pr-title">Propagation reading order, as a transit map</title>
+<desc id="pr-desc">One line through three stops. Near the ground: Ground Wave and Line of Sight; Off the sky: The Ionosphere and Skip, The Sun and Propagation. Every stop is a link to its article.</desc>
+<style>.tm-stop .tm-ring{stroke:#1a202c;stroke-width:3;transition:stroke .15s}.tm-stop:hover .tm-ring,.tm-stop:focus-visible .tm-ring{stroke:#ffffff;stroke-width:4}.tm-stop:hover .tm-lbl,.tm-stop:focus-visible .tm-lbl{fill:#ffffff;text-decoration:underline}.tm-stop:focus{outline:none}</style>
+<defs>
+<linearGradient id="pr-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3748" stop-opacity="0.45"/><stop offset="1" stop-color="#1a202c" stop-opacity="0.15"/></linearGradient>
+<radialGradient id="pr-ball-4299e1" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#b3d6f3"/><stop offset="0.45" stop-color="#4299e1"/><stop offset="1" stop-color="#1d4465"/></radialGradient>
+<radialGradient id="pr-ball-48bb78" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#b5e3c9"/><stop offset="0.45" stop-color="#48bb78"/><stop offset="1" stop-color="#205435"/></radialGradient>
+</defs>
+<rect x="15" y="15" width="970" height="180" rx="14" fill="url(#pr-panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="500.0" y="46.0" font-size="13" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">Click any stop to open its article</text>
+<path d="M112.0,120 L272.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-opacity="0.45" stroke-width="12" transform="translate(2,4)"/>
+<path d="M112.0,120 L272.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#48bb78" stroke-width="10"/>
+<path d="M112.0,120 L272.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#a3ddbb" stroke-opacity="0.55" stroke-width="3" transform="translate(-1,-2)"/>
+<path d="M272.0,120 L432.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-opacity="0.45" stroke-width="12" transform="translate(2,4)"/>
+<path d="M272.0,120 L432.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#4299e1" stroke-width="10"/>
+<path d="M272.0,120 L432.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#a0ccf0" stroke-opacity="0.55" stroke-width="3" transform="translate(-1,-2)"/>
+<text x="112.0" y="88.0" font-size="13" fill="#75cc99" text-anchor="middle" font-weight="bold">Near the ground</text>
+<text x="352.0" y="88.0" font-size="13" fill="#71b2e8" text-anchor="middle" font-weight="bold">Off the sky</text>
+<a class="tm-stop" href="../ground_and_line_of_sight/" aria-label="1. Ground Wave and Line of Sight">
+<title>1. Ground Wave and Line of Sight</title>
+<circle cx="114.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="112.0" cy="120" r="15" fill="url(#pr-ball-48bb78)"/>
+<text x="112.0" y="125" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text class="tm-lbl" x="112.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Ground Wave and</text>
+<text class="tm-lbl" x="112.0" y="176" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Line of Sight</text>
+</a>
+<a class="tm-stop" href="../ionosphere_and_skip/" aria-label="2. The Ionosphere and Skip">
+<title>2. The Ionosphere and Skip</title>
+<circle cx="274.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="272.0" cy="120" r="15" fill="url(#pr-ball-4299e1)"/>
+<text x="272.0" y="125" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text class="tm-lbl" x="272.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">The Ionosphere</text>
+<text class="tm-lbl" x="272.0" y="176" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">and Skip</text>
+</a>
+<a class="tm-stop" href="../sun_and_propagation/" aria-label="3. The Sun and Propagation">
+<title>3. The Sun and Propagation</title>
+<circle cx="434.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="432.0" cy="120" r="15" fill="url(#pr-ball-4299e1)"/>
+<text x="432.0" y="125" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text class="tm-lbl" x="432.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">The Sun and</text>
+<text class="tm-lbl" x="432.0" y="176" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Propagation</text>
+</a>
+</svg>

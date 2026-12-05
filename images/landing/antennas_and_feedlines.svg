@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210" style="max-width:100%;height:auto" role="group" aria-labelledby="af-title af-desc" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title id="af-title">Antennas and Feedlines reading order, as a transit map</title>
+<desc id="af-desc">One line through four stops. Feedlines: Feedlines, SWR and Matching; Antennas: Dipoles and Verticals, Beam Antennas. Every stop is a link to its article.</desc>
+<style>.tm-stop .tm-ring{stroke:#1a202c;stroke-width:3;transition:stroke .15s}.tm-stop:hover .tm-ring,.tm-stop:focus-visible .tm-ring{stroke:#ffffff;stroke-width:4}.tm-stop:hover .tm-lbl,.tm-stop:focus-visible .tm-lbl{fill:#ffffff;text-decoration:underline}.tm-stop:focus{outline:none}</style>
+<defs>
+<linearGradient id="af-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3748" stop-opacity="0.45"/><stop offset="1" stop-color="#1a202c" stop-opacity="0.15"/></linearGradient>
+<radialGradient id="af-ball-48bb78" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#b5e3c9"/><stop offset="0.45" stop-color="#48bb78"/><stop offset="1" stop-color="#205435"/></radialGradient>
+<radialGradient id="af-ball-f59e0b" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fbd89d"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#6e4704"/></radialGradient>
+</defs>
+<rect x="15" y="15" width="970" height="180" rx="14" fill="url(#af-panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="500.0" y="46.0" font-size="13" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">Click any stop to open its article</text>
+<path d="M112.0,120 L272.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-opacity="0.45" stroke-width="12" transform="translate(2,4)"/>
+<path d="M112.0,120 L272.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#f59e0b" stroke-width="10"/>
+<path d="M112.0,120 L272.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#face85" stroke-opacity="0.55" stroke-width="3" transform="translate(-1,-2)"/>
+<path d="M272.0,120 L432.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-opacity="0.45" stroke-width="12" transform="translate(2,4)"/>
+<path d="M272.0,120 L432.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#f59e0b" stroke-width="10"/>
+<path d="M272.0,120 L432.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#face85" stroke-opacity="0.55" stroke-width="3" transform="translate(-1,-2)"/>
+<path d="M432.0,120 L592.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-opacity="0.45" stroke-width="12" transform="translate(2,4)"/>
+<path d="M432.0,120 L592.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#48bb78" stroke-width="10"/>
+<path d="M432.0,120 L592.0,120" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#a3ddbb" stroke-opacity="0.55" stroke-width="3" transform="translate(-1,-2)"/>
+<text x="192.0" y="88.0" font-size="13" fill="#f7b648" text-anchor="middle" font-weight="bold">Feedlines</text>
+<text x="512.0" y="88.0" font-size="13" fill="#75cc99" text-anchor="middle" font-weight="bold">Antennas</text>
+<a class="tm-stop" href="../feedlines/" aria-label="1. Feedlines">
+<title>1. Feedlines</title>
+<circle cx="114.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="112.0" cy="120" r="15" fill="url(#af-ball-f59e0b)"/>
+<text x="112.0" y="125" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold">1</text>
+<text class="tm-lbl" x="112.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Feedlines</text>
+</a>
+<a class="tm-stop" href="../swr_and_matching/" aria-label="2. SWR and Matching">
+<title>2. SWR and Matching</title>
+<circle cx="274.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="272.0" cy="120" r="15" fill="url(#af-ball-f59e0b)"/>
+<text x="272.0" y="125" font-size="13" fill="#1a1a1a" text-anchor="middle" font-weight="bold">2</text>
+<text class="tm-lbl" x="272.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">SWR and</text>
+<text class="tm-lbl" x="272.0" y="176" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Matching</text>
+</a>
+<a class="tm-stop" href="../dipoles_and_verticals/" aria-label="3. Dipoles and Verticals">
+<title>3. Dipoles and Verticals</title>
+<circle cx="434.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="432.0" cy="120" r="15" fill="url(#af-ball-48bb78)"/>
+<text x="432.0" y="125" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text class="tm-lbl" x="432.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Dipoles and</text>
+<text class="tm-lbl" x="432.0" y="176" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Verticals</text>
+</a>
+<a class="tm-stop" href="../beam_antennas/" aria-label="4. Beam Antennas">
+<title>4. Beam Antennas</title>
+<circle cx="594.0" cy="124" r="15" fill="#000000" fill-opacity="0.4"/>
+<circle class="tm-ring" cx="592.0" cy="120" r="15" fill="url(#af-ball-48bb78)"/>
+<text x="592.0" y="125" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<text class="tm-lbl" x="592.0" y="158" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Beam</text>
+<text class="tm-lbl" x="592.0" y="176" font-size="15" fill="#e6e6e6" text-anchor="middle" font-weight="bold">Antennas</text>
+</a>
+</svg>
