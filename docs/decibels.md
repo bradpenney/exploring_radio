@@ -7,7 +7,7 @@ description: "Why radio measures gain and loss in decibels: 3 dB doubles power, 
 # Decibels: Ratios You Can Add
 
 !!! abstract "Beginner"
-    The second article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [What Is a Radio Wave?](what_is_a_radio_wave.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-008, plus the S-meter questions in B-002-006 and the dBi questions in B-006.
+    The second article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [What Is a Radio Wave?](what_is_a_radio_wave.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-008, plus the S-meter questions in B-002-006 and the dBi questions in B-006. Before this: [Ohm's Law and Power](https://electronics.bradpenney.io/ohms_law/).
 
 A transmitter makes 100 watts. The coax loses some of it, an amplifier adds some, the antenna focuses it, the path to a distant station loses almost all of it, and that station's receiver picks up a few hundred-billionths of a milliwatt. Writing that chain in watts means multiplying and dividing numbers that span twelve powers of ten. Writing it in decibels means adding and subtracting small numbers.
 
@@ -202,6 +202,10 @@ An antenna can't create power, but it can concentrate it in some directions at t
     The decibel measures the ratio of two signals. ×2 = 3 dB; ÷2 = −3 dB; ×4 = 6 dB; 5 W to 50 W = 10 dB. 2 W + 9 dB = 16 W. 100 W − 6 dB = 25 W. 200 W at S9+10 dropped to 20 W reads S9; 100 W at S9+30 needs only 0.1 W for S9. S9 at 100 W reads S8 at 25 W. dBi's "i" is isotropic; 4.1 dBi ≈ 2.0 dBd; two stacked 10 dBi Yagis ≈ 13 dBi.
 
 </div>
+
+---
+
+--8<-- "snippets/anki/decibels.md"
 
 ---
 

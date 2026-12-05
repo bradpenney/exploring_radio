@@ -175,4 +175,5 @@ nav:
 # - Digital Modes & SDR:
 #     - Overview: digital_modes_overview.md
   - Practical Tools:
-      - ISED Basic Anki Deck: tools/ised_basic_anki_deck.md
+      - Flashcards: tools/flashcards.md
+      - "Exam Prep: The ISED Question Bank": tools/ised_basic_anki_deck.md

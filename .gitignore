@@ -3,3 +3,6 @@
 site/*
 .cache/
 .venv/
+
+# Draft flashcard decks (exploring_toolkit); never deployed
+anki/out/

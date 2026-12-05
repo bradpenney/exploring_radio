@@ -13,6 +13,8 @@ Every question on the Canadian Basic Qualification exam comes from one public qu
 
 This deck puts the whole bank into [Anki](https://apps.ankiweb.net/), the free, open-source spaced-repetition app. It's a drill for recall, and it works best alongside real understanding (see [How to Use It Well](#how-to-use-it-well) below).
 
+This is the site's **exam-prep** deck, and it's deliberately separate from the small [flashcard decks at the end of each article](flashcards.md). Those teach the ideas in this site's words and grow as you read; this one is the bank itself, worded exactly as the exam words it, and it's only useful whole. The two sit under different top-level decks in Anki and never share a card.
+
 <div class="grid cards" markdown>
 
 -   :material-download: **Download the deck**

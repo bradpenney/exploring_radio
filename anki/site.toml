@@ -1,0 +1,24 @@
+# Exploring Radio per-article flashcard settings, read by the shared builder
+# (source_code/exploring_toolkit: `poetry run exploring-toolkit anki build ../exploring_radio`).
+# FROZEN once a deck ships: model_id, guid_namespace, every topic name, and each
+# published article's title in its card source.
+#
+# Separate on purpose from the exam-prep deck (anki/build_deck.py, the whole ISED
+# question bank): different note type, GUID namespace and top-level deck, and no
+# per-article deck ever contains a bank question (Brad, 2026-12-05).
+name = "Exploring Radio"
+url = "https://radio.bradpenney.io"
+model_id = 1765000201
+guid_namespace = "exploring-radio"
+tag_prefix = "ExploringRadio"
+guide_page = "tools/flashcards.md"
+# Nav topics, in nav order (including those not yet in the nav).
+topics = [
+    "Getting Licensed",
+    "Radio Fundamentals",
+    "Antennas & Feedlines",
+    "Propagation",
+    "On the Air",
+    "Station & Safety",
+    "Digital Modes & SDR",
+]
