@@ -2,6 +2,17 @@
 
 This file provides guidance to Claude Code when working with this repository.
 
+## Shared standards (read first)
+
+@../exploring_standards/core.md
+@../exploring_standards/sites/radio.md
+
+These imports load the estate standards from the private `exploring_standards`
+repo, cloned beside this one. If they didn't load (not cloned on this machine),
+run `gh repo clone bradpenney/exploring_standards ../exploring_standards` before
+writing anything. The standards win over older wording in this file; `core.md`
+says which detail file to read for each kind of work (figures: `figures.md`).
+
 ## Repository Overview
 
 **Exploring Radio** teaches amateur radio to any curious adult, from studying for the Canadian Amateur Radio Operator Certificate to building antennas, understanding propagation, and making real contacts. It follows the same editorial standards as the other exploring_* sites.
@@ -17,18 +28,6 @@ This is a **hobby site**, like exploring_electronics and exploring_cnc. It isn't
 **Status (2026-10-08):** four pages (Start Here, Getting Your Certificate, The Amateur's Code, the Anki deck). Not yet a git repo, and Brad is holding it back until there's enough content to launch; DNS, GitHub Pages, and hub links are his steps. Electronics is live (pushed 2026-10-01), so Start Here's links all resolve. First article planned: "Getting Your Amateur Radio Certificate in Canada" (Getting Licensed, B-001).
 
 **Author's journey:** Brad is studying for the Basic Qualification right now (started 2026-09-30) and doesn't have a call sign or any gear yet. Like the CNC site's X-Carve, Brad's own station becomes the worked example **as he actually acquires it**. Never invent equipment, a call sign, or on-air experience for him. Until he owns something, examples use generic, clearly representative gear ("a typical 5 W dual-band handheld").
-
-## Diagrams: 3D Figures, Not Mermaid (estate-wide, 2026-09-30)
-
-**This overrides every mermaid instruction elsewhere in this file.** Brad, 2026-09-30: mermaid "loses its value as declarative diagrams once you're available to improve/tweak", and it looks poor next to hand-built figures. He also asked for "AS MANY DIAGRAMS as possible".
-
-- **No new mermaid.** Every diagram is a hand-built, 3D-lit SVG emitted by a standard-library Python generator in this repo's `illustrations/<article>.py` (one script per article, output under `docs/images/<article>/`). Mermaid already in published articles is legacy debt: replace it when the article is touched.
-- **House style** (copy `illustrations/style3d.py` from exploring_electronics or exploring_radio): radial-gradient lit spheres, glassy translucent shells and panels, gloss overlays, drop-shadow ellipses, depth-sorted perspective, glow via radial gradients, the shared amber/slate palette, transparent background. The reference figures are `exploring_electronics/illustrations/conductors_and_insulators.py`.
-- **Numbers come from sources.** Anything plotted cites its source in the generator's docstring, and the generator computes it rather than hard-coding a drawn shape.
-- **Look before shipping.** Render every figure to PNG (`magick -background '#1e1e1e' -density 96 fig.svg -flatten fig.png`) and read it: fix overlaps, clipped labels, and anything that teaches something false.
-- **Gotchas:** escape text for XML (`&` vanishes otherwise); an SVG blur filter on a perfectly horizontal or vertical line has a zero-height box and disappears, so fake that glow with a soft rect.
-- **Never replace schematics.** Real circuit schematics in standard notation (schemdraw) stay exactly as they are: Brad, 2026-09-30, "readers need to be comfortable with these." They are a 2D language the reader is learning to read, so they are never converted to 3D, and articles that show a circuit should keep (or add) its schematic alongside any 3D figure. Photos stay too. The 3D rule replaces mermaid and decorative flat illustrations only.
-- Reference each figure with `<figure markdown>` + `![alt](...){ width="..." }` + `<figcaption>`, with alt text that describes what the figure shows.
 
 ## Regulatory Frame: Canada Only
 
@@ -179,7 +178,6 @@ The exclude plugin is **commented out in `mkdocs.yaml`** because no draft articl
 3. `poetry install --with anki && poetry run python anki/build_deck.py` — the delimited TXT is authoritative; PDF order is used only where the two agree.
 4. Update `BANK_DATE`, the disputed-question list on the deck page, and the counts; re-run `python3 illustrations/anki_deck.py`.
 5. The 2025-07-15 files disagree on 11 questions (listed on the deck page): the PDF misfiles the OCF-antenna question under B-003-019-008, omits "chassis ground", and adds "stereo amplifiers". Worth reporting to ISED's Amateur Radio Service Centre if Brad wants.
-
 
 ### How to Publish an Article
 
