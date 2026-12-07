@@ -234,6 +234,7 @@ Every mode here is built by a chain of oscillators, mixers, filters, and amplifi
 - [What Is a Radio Wave?](what_is_a_radio_wave.md) — the carrier, and the frequencies sidebands occupy
 - [Resonance and Tuned Circuits](resonance.md) — the filters that pick a signal out by frequency
 - [What You May Transmit: Bands, Power, and Identification](what_you_may_transmit.md) — bandwidth and power limits, including PEP
+- [Why Interference Happens](why_interference_happens.md) — splatter and key clicks as out-of-band emissions, beside harmonics and overload
 
 **On Exploring Electronics**
 

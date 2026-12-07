@@ -107,7 +107,20 @@ def antennas_and_feedlines():
                        f"One line through four stops. {stops}. Every stop is a link to its article.", ANTENNAS, [4])
 
 
-FIGURES = {"on_the_air.svg": on_the_air, "propagation.svg": propagation, "antennas_and_feedlines.svg": antennas_and_feedlines, "getting_licensed.svg": getting_licensed, "radio_fundamentals.svg": radio_fundamentals}
+STATION = [
+    ("Interference", RED, [
+        (["Why Interference", "Happens"], "../why_interference_happens/"),
+        (["Curing", "Interference"], "../curing_interference/")]),
+]
+
+
+def station_and_safety():
+    stops = "; ".join(f"{name}: " + ", ".join(" ".join(l) for l, _ in s) for name, _, s in STATION)
+    return transit_map("ss", "Station and Safety reading order, as a transit map",
+                       f"One line through two stops. {stops}. Every stop is a link to its article.", STATION, [2])
+
+
+FIGURES = {"on_the_air.svg": on_the_air, "propagation.svg": propagation, "antennas_and_feedlines.svg": antennas_and_feedlines, "getting_licensed.svg": getting_licensed, "radio_fundamentals.svg": radio_fundamentals, "station_and_safety.svg": station_and_safety}
 
 if __name__ == "__main__":
     render_all(FIGURES, OUT)

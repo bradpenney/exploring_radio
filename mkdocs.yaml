@@ -185,8 +185,10 @@ nav:
       - Morse Code and Q-Codes: morse_and_q_codes.md
       - Emergencies on the Air: emergencies_on_the_air.md
       - Logs, Maps, and Time: logs_maps_and_time.md
-# - Station & Safety:
-#     - Overview: station_safety_overview.md
+  - Station & Safety:
+      - Overview: station_and_safety.md
+      - Why Interference Happens: why_interference_happens.md
+      - Curing Interference: curing_interference.md
 # - Digital Modes & SDR:
 #     - Overview: digital_modes_overview.md
   - Practical Tools:

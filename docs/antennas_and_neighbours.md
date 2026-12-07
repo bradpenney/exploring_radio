@@ -105,7 +105,7 @@ EMCAB-2 sorts equipment into three categories:
 
 The rule is one sentence each way: "If the level of the transmitted signal exceeds the applicable field strength value on the premises of the affected equipment, it will be deemed that the transmission is the cause of the problem. If the field strength is less than the applicable value, the affected equipment's lack of immunity will be judged the cause." The criteria don't apply to AM, FM, or TV broadcasting transmitters, which have rules of their own.
 
-In practice, the fix is usually filtering. EMCAB-2 notes that RF most often gets in "through conduction along the signal, control and power leads which act as antennas," and that "the most effective means to resolve immunity problems is often the introduction of filtering at the input ports of the affected device."
+In practice, the fix is usually filtering. EMCAB-2 notes that RF most often gets in "through conduction along the signal, control and power leads which act as antennas," and that "the most effective means to resolve immunity problems is often the introduction of filtering at the input ports of the affected device." [Curing Interference](curing_interference.md) covers those filters and the steps for working a complaint through.
 
 ---
 

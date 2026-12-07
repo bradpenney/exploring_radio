@@ -262,3 +262,4 @@ A feedline delivers its power cleanly only when the antenna matches its impedanc
 - [Reactance and Impedance](reactance_and_impedance.md) — impedance, and the ferrite chokes a choke balun uses
 - [Decibels: Ratios You Can Add](decibels.md) — turning dB of loss into watts
 - [What Is a Radio Wave?](what_is_a_radio_wave.md) — the speed a velocity factor is a fraction of
+- [Curing Interference](curing_interference.md) — a quarter-wave stub cut with the velocity factor, and ferrite chokes on station cables

@@ -210,3 +210,4 @@ The two lines on the graph cross: at one frequency, the coil's reactance exactly
 
 - [Decibels: Ratios You Can Add](decibels.md) — the previous article in Radio Fundamentals
 - [What Is a Radio Wave?](what_is_a_radio_wave.md) — frequency, the variable everything here depends on
+- [Curing Interference](curing_interference.md) — chokes, bypass capacitors, and full filters at work on interference
