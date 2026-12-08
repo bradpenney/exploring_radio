@@ -8,6 +8,14 @@ taking 200 W of DC and delivering 125 W of RF is 62.5% efficient; 75 W is heat.
 The FM example multiplies a 12.2 MHz oscillator by 12 to 146.4 MHz (an
 illustrative chain, not a specific radio).
 
+Image frequency (added 2026-12-07): with the 455 kHz IF and the oscillator at
+3.995 MHz, 4.450 MHz also mixes to 0.455 MHz (4.450 - 3.995); the image is 2 x IF
+= 910 kHz above the signal. One tuned circuit at 3.54 MHz with a loaded Q of 20
+(illustrative) rejects 4.450 MHz by only 19.4 dB: |H|^2 = 1/(1 + Q^2 (f/f0 - f0/f)^2).
+With an illustrative 45 MHz first IF the oscillator is at 48.54 MHz and the image at
+93.54 MHz, in the FM broadcast band; a 5th-order Butterworth low-pass at 30 MHz
+rejects it by 49.4 dB and passes 3.54 MHz untouched.
+
 Usage:
     python3 illustrations/transmitters_and_receivers.py
 """
@@ -169,7 +177,77 @@ def efficiency():
     return svg(w, h, "\n".join(parts), "A final amplifier takes 200 watts of DC in and delivers 125 watts of RF out; the remaining 75 watts become heat. Efficiency is RF out divided by DC in: 125 divided by 200, 62.5 percent. The rest warms the heat sink.")
 
 
-FIGURES = {"superhet.svg": superhet, "mixer.svg": mixer, "transmitters.svg": transmitters, "efficiency.svg": efficiency}
+def image():
+    import math
+    w, h = 900, 560
+    parts = [common_defs(), panel(15, 15, w - 30, h - 30)]
+    parts.append(text(w / 2, 48, "The image: a second frequency that lands on the same IF", 16, AMBER_LIGHT, weight="bold"))
+
+    def axis_panel(y0, title, f_lo, f_hi, ticks, unit_fmt, marks, resp, resp_label, verdict, vcol, db_at=(12, -10, "start")):
+        L, R, base, top = 90, 840, y0 + 180, y0 + 50
+        parts.append(text(L - 40, y0 + 18, title, 13, TEXT, "start", weight="bold"))
+
+        def X(f):
+            return L + (f - f_lo) / (f_hi - f_lo) * (R - L)
+
+        parts.append(f'<line x1="{L}" y1="{base}" x2="{R}" y2="{base}" stroke="{MUTED}" stroke-width="2"/>')
+        for t in ticks:
+            parts.append(text(X(t), base + 18, unit_fmt(t), 10, MUTED))
+        pts = []
+        for i in range(401):
+            f = f_lo + (f_hi - f_lo) * i / 400
+            db = max(resp(f), -60)
+            pts.append(f"{X(f):.1f},{top + (-db) / 60 * (base - top):.1f}")
+        parts.append(f'<polyline points="{' '.join(pts)}" fill="none" stroke="{TEAL}" stroke-width="2.5" stroke-dasharray="7 4"/>')
+        parts.append(text(resp_label[0], resp_label[1], resp_label[2], 10, TEAL, "end", italic=True))
+        parts.append(text(R + 6, top + 4, "0 dB", 9, TEAL, "start"))
+        parts.append(text(R + 6, base, "−60", 9, TEAL, "start"))
+        for f, lab, col, hh, anchor, dx in marks:
+            parts.extend(box3d(X(f) - 8, base, 16, 10, hh, col, shadow=False))
+            parts.append(text(X(f) + dx, base - hh - 10, lab, 11, col, anchor, weight="bold"))
+        fi = marks[-1][0]
+        yi = top + (-max(resp(fi), -60)) / 60 * (base - top)
+        parts.append(f'<circle cx="{X(fi):.1f}" cy="{yi:.1f}" r="5" fill="{TEAL}"/>')
+        parts.append(text(X(fi) + db_at[0], yi + db_at[1], f"−{-resp(fi):.0f} dB", 11, TEAL, db_at[2], weight="bold"))
+        parts.append(text(w / 2, base + 44, verdict, 12, vcol, weight="bold"))
+        return X, base
+
+    def front(f):
+        r = f / 3.54
+        return -10 * math.log10(1 + (20 * (r - 1 / r)) ** 2)
+
+    X, base = axis_panel(70, "455 kHz IF: the image is only 910 kHz away", 3.0, 5.0, [3.0, 3.5, 4.0, 4.5, 5.0],
+                         lambda t: f"{t:.1f} MHz",
+                         [(3.540, "signal 3.540", BLUE, 100, "end", -10), (3.995, "oscillator 3.995", AMBER, 100, "middle", 0),
+                          (4.450, "image 4.450", RED, 70, "end", -12)],
+                         front, (835, 112, "front-end tuned circuit (Q 20), response in dB"),
+                         "Both are 455 kHz from the oscillator. The front end knocks the image down only 19 dB.", RED)
+    for f in (3.540, 4.450):
+        y = base - 140
+        parts.append(f'<line x1="{X(3.995):.1f}" y1="{y}" x2="{X(f):.1f}" y2="{y}" stroke="{MUTED}" stroke-width="1.5"/>')
+    parts.append(text((X(3.540) + X(3.995)) / 2, base - 146, "455 kHz", 10, MUTED))
+    parts.append(text((X(4.450) + X(3.995)) / 2, base - 146, "455 kHz", 10, MUTED))
+
+    def lpf(f):
+        return -10 * math.log10(1 + (f / 30) ** 10)
+
+    axis_panel(320, "45 MHz first IF: the image moves to 93.54 MHz", 0, 100, [0, 20, 40, 60, 80, 100],
+               lambda t: f"{t:.0f} MHz",
+               [(3.54, "signal 3.54", BLUE, 100, "start", 10), (48.54, "oscillator 48.54", AMBER, 100, "middle", 0),
+                (93.54, "image 93.54 (FM broadcast)", RED, 40, "end", -14)],
+               lpf, (835, 362, "front-end low-pass filter, 30 MHz, response in dB"),
+               "Now a low-pass filter ahead of the mixer stops the image 49 dB down, and the signal passes.", GREEN,
+               db_at=(-16, 22, "end"))
+    return svg(w, h, "\n".join(parts),
+               "The image: a second frequency that lands on the same IF. Top: with a 455 kilohertz IF and the oscillator "
+               "at 3.995 megahertz, both the 3.540 megahertz signal and an image at 4.450 megahertz are 455 kilohertz from "
+               "the oscillator, so both mix to the IF. A front-end tuned circuit centred on 3.54 megahertz with a Q of 20 "
+               "reduces the image by only 19 decibels. Bottom: with a 45 megahertz first IF the oscillator moves to 48.54 "
+               "megahertz and the image to 93.54 megahertz, in the FM broadcast band. A 30 megahertz low-pass filter ahead "
+               "of the mixer stops it 49 decibels down while the signal passes.")
+
+
+FIGURES = {"superhet.svg": superhet, "mixer.svg": mixer, "transmitters.svg": transmitters, "efficiency.svg": efficiency, "image.svg": image}
 
 if __name__ == "__main__":
     render_all(FIGURES, OUT)

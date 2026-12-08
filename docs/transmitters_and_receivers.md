@@ -105,6 +105,25 @@ $$
 
 The difference, 3.995 − 3.540, is 0.455 MHz: the IF. Retune the oscillator to 4.455 MHz and a station on 4.000 MHz lands on the same IF instead. The mixer is also what allows detection to work at a single frequency, whatever frequency you're receiving.
 
+### The Image: A Second Station on the Same IF
+
+The mixer's arithmetic has a catch. A mixer only cares about the *difference* from its oscillator, and there are two frequencies 455 kHz away from 3.995 MHz: the 3.540 MHz station below it, and 4.450 MHz above it.
+
+$$
+4.450 - 3.995 = 0.455 \text{ MHz}
+$$
+
+A signal on 4.450 MHz therefore lands on the IF just as neatly as the station you tuned. It's called the **image**, and it always sits twice the IF away from the wanted signal, on the far side of the oscillator: here 2 × 455 kHz = 910 kHz above 3.540 MHz.
+
+<figure markdown>
+  ![The image: a second frequency that lands on the same IF. Top: with a 455 kilohertz IF and the oscillator at 3.995 megahertz, both the 3.540 megahertz signal and an image at 4.450 megahertz are 455 kilohertz from the oscillator, so both mix to the IF. A front-end tuned circuit centred on 3.54 megahertz with a Q of 20 reduces the image by only 19 decibels. Bottom: with a 45 megahertz first IF the oscillator moves to 48.54 megahertz and the image to 93.54 megahertz, in the FM broadcast band. A 30 megahertz low-pass filter ahead of the mixer stops it 49 decibels down while the signal passes.](images/transmitters_and_receivers/image.svg){ width="900" }
+  <figcaption>Computed responses; the Q of 20 and the 45 MHz IF are illustrative values, not any particular radio.</figcaption>
+</figure>
+
+Once the image reaches the IF, nothing downstream can tell it apart from the station you want: the IF filter passes it, the IF amplifier amplifies it, and you hear it. The only place to stop it is **ahead of the mixer**, which gives the RF amplifier's tuned circuits a second job besides gain and low noise: they're the receiver's **image rejection**. A strong station on the image frequency that gets through is heard 910 kHz from where it's really transmitting. On SSB it also arrives with its sideband flipped, so an upper-sideband image needs the receiver's lower-sideband setting to make sense, a useful clue that the signal isn't really on the dial frequency.
+
+The difficulty is that 910 kHz is close. A single tuned circuit at 3.54 MHz with a loaded [Q](resonance.md#bandwidth) of 20 knocks a 4.450 MHz signal down by only about 19 dB, and the higher the band, the smaller that gap is as a fraction of the frequency. The cure is to choose a higher IF. Many HF receivers convert first to an IF well above the HF bands: with a first IF of, say, 45 MHz, the oscillator sits at 48.54 MHz and the image moves to 93.54 MHz, out in the FM broadcast band, where a simple low-pass filter ahead of the mixer stops it about 49 dB down. A wide filter at a high IF can't give SSB or CW selectivity, though, so these receivers mix a second time, down to a low IF where narrow filters are practical. That's a **dual-conversion** receiver: a high first IF for image rejection, a low second IF for selectivity.
+
 ### The Noise Between FM Signals
 
 Tune an FM receiver to an empty channel and it roars. With no signal to work on, the very large gain of the stages ahead of the discriminator amplifies their own noise, and the discriminator turns it into a rush of sound. The **squelch** circuit in the AF amplifier mutes the audio until a real signal arrives.
@@ -125,6 +144,7 @@ Two features help the operator. **Automatic gain control (AGC)** turns the gain 
 
 - **"The tuning knob tunes a filter to the station."** In a superheterodyne it moves the local oscillator; the filter stays put at the IF.
 - **"The IF filter and the sideband filter follow your frequency."** Both sit at fixed frequencies; that's the point of the design.
+- **"The IF filter rejects every unwanted signal."** Not the image: it arrives at the IF already, so only the front end, ahead of the mixer, can stop it.
 - **"Every transmitter modulates the oscillator."** Only FM does; CW, AM, and SSB add the information after the oscillator.
 - **"A 100 W transmitter draws 100 W."** Its final stage alone draws considerably more; the difference is heat.
 
@@ -174,6 +194,13 @@ Two features help the operator. **Automatic gain control (AGC)** turns the gain 
     ??? tip "Solution"
         It was **dissipated as heat**. The stage is 62.5% efficient.
 
+??? question "7. The Image"
+
+    A receiver with a 455 kHz IF and its local oscillator above the signal is tuned to 7.100 MHz. Where are the oscillator and the image, and which stage has to reject the image?
+
+    ??? tip "Solution"
+        Oscillator: 7.100 + 0.455 = **7.555 MHz**. Image: 7.555 + 0.455 = **8.010 MHz**, twice the IF above the signal. Only the **RF stage's tuned circuits**, ahead of the mixer, can reject it; once it's mixed to the IF, the IF filter passes it.
+
 ---
 
 ## Quick Recap
@@ -202,7 +229,7 @@ Two features help the operator. **Automatic gain control (AGC)** turns the gain 
 
     ---
 
-    RF amplifier, mixer and local oscillator, IF filter, IF amplifier, detector, AF amplifier. Every station moved to one fixed IF.
+    RF amplifier, mixer and local oscillator, IF filter, IF amplifier, detector, AF amplifier. Every station moved to one fixed IF. The image, twice the IF away, must be stopped before the mixer; a high first IF moves it far away, and a second conversion restores selectivity (dual conversion).
 
 -   **Detectors**
 
