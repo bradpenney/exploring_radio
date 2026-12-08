@@ -120,6 +120,10 @@ Transmitting on amateur frequencies in Canada requires an Amateur Radio Operator
 
 ---
 
+--8<-- "snippets/anki/amateurs_code.md"
+
+---
+
 ## What's Next
 
 The codes describe the attitude; the procedures put it into practice. [Repeaters and Simplex](repeaters_and_simplex.md) is where most new operators start: how a repeater works, and the etiquette that keeps it open for everyone.

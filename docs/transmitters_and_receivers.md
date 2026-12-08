@@ -247,6 +247,10 @@ Two features help the operator. **Automatic gain control (AGC)** turns the gain 
 
 ---
 
+--8<-- "snippets/anki/transmitters_and_receivers.md"
+
+---
+
 ## What's Next
 
 That completes Radio Fundamentals: [the landing page](radio_fundamentals.md) lists all six articles in order. The signal a transmitter builds has to leave through an antenna and a feedline, the subject of the exam's B-006 section.

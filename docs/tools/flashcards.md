@@ -11,7 +11,7 @@ description: "Free Anki flashcards for each article on Exploring Radio. Add an a
 
 Reading an article once leaves very little behind a month later. Spaced repetition fixes that by showing each card again just before you'd forget it, at gaps that grow from days to months. Anki is the free app that does the scheduling.
 
-Articles on this site end with a small deck of their own, usually 10 to 15 cards, just after the Quick Recap. You add an article's cards when you finish reading it, and they join every card you've already added. Over months the collection grows into one deck, built in the order you learned it.
+Articles on this site end with a small deck of their own, usually 5 to 15 cards, just after the Quick Recap. You add an article's cards when you finish reading it, and they join every card you've already added. Over months the collection grows into one deck, built in the order you learned it.
 
 ## Article Cards and the Exam-Prep Deck
 

@@ -171,6 +171,10 @@ Accurate time and frequency come by radio, too. The National Research Council of
 
 ---
 
+--8<-- "snippets/anki/logs_maps_and_time.md"
+
+---
+
 ## What's Next
 
 That completes On the Air: [the landing page](on_the_air.md) lists all six articles. Which bands are open, and when, is the subject of [Propagation](propagation.md); what a station does to the equipment around it is the subject of [Station & Safety](station_and_safety.md).

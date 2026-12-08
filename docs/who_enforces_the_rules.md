@@ -195,6 +195,10 @@ The Act's term is a "false or fraudulent distress signal, message, call or radio
 
 ---
 
+--8<-- "snippets/anki/who_enforces_the_rules.md"
+
+---
+
 ## What's Next
 
 The most common reason an amateur deals with ISED isn't an inspection; it's an antenna. [Antennas and Neighbours](antennas_and_neighbours.md) covers putting one up, keeping RF exposure within Safety Code 6, and settling interference complaints.

@@ -187,6 +187,10 @@ On VHF and UHF, a signal's [polarization](dipoles_and_verticals.md#polarization)
 
 ---
 
+--8<-- "snippets/anki/ground_and_line_of_sight.md"
+
+---
+
 ## What's Next
 
 The third path, the sky wave, is what carries HF signals across oceans. [The Ionosphere and Skip](ionosphere_and_skip.md) covers how the sun builds the layer that returns them, and how far each hop goes.

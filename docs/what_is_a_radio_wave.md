@@ -201,6 +201,10 @@ Two more terms describe how one wave relates to another.
 
 ---
 
+--8<-- "snippets/anki/what_is_a_radio_wave.md"
+
+---
+
 ## What's Next
 
 Frequency and wavelength describe a signal; the next question is how strong it is, and how much of it survives the trip. [Decibels](decibels.md) is the unit radio uses for that, and the one that turns a chain of gains and losses into simple addition.

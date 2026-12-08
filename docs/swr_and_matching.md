@@ -206,6 +206,10 @@ The [balun](feedlines.md#balanced-and-unbalanced-the-balun) is a close relative:
 
 ---
 
+--8<-- "snippets/anki/swr_and_matching.md"
+
+---
+
 ## What's Next
 
 A match depends on what the antenna presents at its feed point, and that depends on its length and shape. [Dipoles and Verticals](dipoles_and_verticals.md) covers the two basic antennas: how long to cut them, where they radiate, and what their feed impedances are.

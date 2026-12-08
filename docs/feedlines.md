@@ -244,6 +244,10 @@ A simple and effective form is the **choke balun**: coax wound through a ferrite
 
 ---
 
+--8<-- "snippets/anki/feedlines.md"
+
+---
+
 ## What's Next
 
 A feedline delivers its power cleanly only when the antenna matches its impedance. [SWR and Matching](swr_and_matching.md) covers what happens when it doesn't, and how tuners and transformers fix it.

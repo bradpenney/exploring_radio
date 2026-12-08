@@ -217,6 +217,10 @@ A receiver needs a filter about as wide as the signal it's copying. Too wide let
 
 ---
 
+--8<-- "snippets/anki/modulation.md"
+
+---
+
 ## What's Next
 
 Every mode here is built by a chain of oscillators, mixers, filters, and amplifiers, and taken apart again by another. [Transmitters and Receivers](transmitters_and_receivers.md) walks through each stage, and shows how a superheterodyne moves every station to one fixed frequency.

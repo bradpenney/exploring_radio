@@ -227,6 +227,10 @@ The Act puts numbers on these. Section 10(1): operating without authority (secti
 
 ---
 
+--8<-- "snippets/anki/what_you_may_say.md"
+
+---
+
 ## What's Next
 
 These rules cover a station in Canada talking to other Canadians. [Across Borders](across_borders.md) takes them international: the treaty above Canadian law, third-party traffic, visitors to Canada, and what your certificate allows when you travel.

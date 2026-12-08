@@ -192,6 +192,10 @@ Impedance is the number radio equipment is built around. Most amateur transceive
 
 ---
 
+--8<-- "snippets/anki/reactance_and_impedance.md"
+
+---
+
 ## What's Next
 
 The two lines on the graph cross: at one frequency, the coil's reactance exactly equals the capacitor's. That crossing is resonance, the reason a radio can pick one station out of thousands: [Resonance and Tuned Circuits](resonance.md).

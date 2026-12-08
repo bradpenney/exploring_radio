@@ -266,6 +266,10 @@ A few beliefs about the Canadian certificate come from older rules or from the U
 
 ---
 
+--8<-- "snippets/anki/getting_your_certificate.md"
+
+---
+
 ## What's Next
 
 With the certificate's shape clear, the next question is exactly what it lets you transmit. **[What You May Transmit: Bands, Power, and Identification](what_you_may_transmit.md)** reads RBR-4 section by section: which bands each qualification opens, how wide and how strong a signal may be, and when to send your call sign.

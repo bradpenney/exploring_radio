@@ -215,6 +215,10 @@ In practice, the fix is usually filtering. EMCAB-2 notes that RF most often gets
 
 ---
 
+--8<-- "snippets/anki/antennas_and_neighbours.md"
+
+---
+
 ## What's Next
 
 That completes the regulations on the Basic exam. [Getting Licensed](getting_licensed.md) maps every article in this topic, and [The Amateur's Code](amateurs_code.md) covers the conduct that keeps good relations with the neighbours and on the air.

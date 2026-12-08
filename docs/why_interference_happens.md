@@ -268,6 +268,10 @@ That's the opening puzzle answered. A neighbour's television shows lines wheneve
 
 ---
 
+--8<-- "snippets/anki/why_interference_happens.md"
+
+---
+
 ## What's Next
 
 Knowing where the fault lives is half the job. [Curing Interference](curing_interference.md) puts the fixes in place: low-pass filters at the transmitter, high-pass and band-pass filters at the victim, ferrite chokes on leads, and the step-by-step way to work through a complaint with a neighbour.

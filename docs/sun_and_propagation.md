@@ -208,6 +208,10 @@ On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covere
 
 ---
 
+--8<-- "snippets/anki/sun_and_propagation.md"
+
+---
+
 ## What's Next
 
 That completes Propagation: [the landing page](propagation.md) lists all three articles. Knowing where a signal can go is half of operating; the other half is what to say when it gets there, the subject of the exam's B-002 section and [The Amateur's Code](amateurs_code.md).

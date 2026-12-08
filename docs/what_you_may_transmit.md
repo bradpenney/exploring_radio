@@ -257,6 +257,10 @@ Visitors identify differently. A United States amateur operating in Canada uses 
 
 ---
 
+--8<-- "snippets/anki/what_you_may_transmit.md"
+
+---
+
 ## What's Next
 
 That's the technical envelope of a legal signal. [What You May Say](what_you_may_say.md) covers what goes inside it: the content rules, who may be at the microphone, sharing bands with other services, and what changes in an emergency.

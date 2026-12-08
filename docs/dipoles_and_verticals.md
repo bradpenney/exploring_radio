@@ -250,6 +250,10 @@ Three common designs get several bands from one antenna:
 
 ---
 
+--8<-- "snippets/anki/dipoles_and_verticals.md"
+
+---
+
 ## What's Next
 
 A dipole radiates equally to both sides. Add a few more rods beside it and it can be made to favour one direction: [Beam Antennas](beam_antennas.md) covers Yagis, quads, and what antenna gain really means.

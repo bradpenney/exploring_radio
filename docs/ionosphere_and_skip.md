@@ -202,6 +202,10 @@ HF signals rarely hold steady. A signal arriving by more than one path, a one-ho
 
 ---
 
+--8<-- "snippets/anki/ionosphere_and_skip.md"
+
+---
+
 ## What's Next
 
 Everything here depends on how much the sun is giving the ionosphere to work with. [The Sun and Propagation](sun_and_propagation.md) covers the 11-year solar cycle, solar flares, and the unusual paths that sporadic E, aurora, and meteors open.

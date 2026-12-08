@@ -191,6 +191,10 @@ The strength digit usually comes from the receiver's S-meter, where one S-unit i
 
 ---
 
+--8<-- "snippets/anki/making_a_voice_contact.md"
+
+---
+
 ## What's Next
 
 The same procedure, compressed into dots and dashes, runs CW contacts, and its Q-codes turn up on voice too. [Morse Code and Q-Codes](morse_and_q_codes.md) covers Morse timing, CW procedure, and the codes the exam asks about.

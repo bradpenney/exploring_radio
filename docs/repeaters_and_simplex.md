@@ -193,6 +193,10 @@ A repeater may cover a whole region, so everyone in range shares it. The convent
 
 ---
 
+--8<-- "snippets/anki/repeaters_and_simplex.md"
+
+---
+
 ## What's Next
 
 Repeaters carry most local talk; the rest of the bands are reached by calling and answering directly. [Making a Voice Contact](making_a_voice_contact.md) covers phonetics, calling CQ, sharing a busy band, and signal reports.

@@ -166,6 +166,10 @@ In Canada, Radio Amateurs of Canada organizes this work through its [Auxiliary C
 
 ---
 
+--8<-- "snippets/anki/emergencies_on_the_air.md"
+
+---
+
 ## What's Next
 
 Emergency or routine, every contact is logged, timed in UTC, and aimed by bearing. [Logs, Maps, and Time](logs_maps_and_time.md) covers QSL cards, azimuthal maps and long paths, grid locators, and Canada's CHU time signals.

@@ -271,6 +271,10 @@ That's how the opening's good endings happen: a clean station first, the right f
 
 ---
 
+--8<-- "snippets/anki/curing_interference.md"
+
+---
+
 ## What's Next
 
 That completes the interference half of Station & Safety and all of exam section B-008. Back to the [Station & Safety overview](station_and_safety.md); the topic's later articles will turn from the neighbours' equipment to your own station: how it's assembled, powered, grounded, and kept safe.

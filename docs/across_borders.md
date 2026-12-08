@@ -206,6 +206,10 @@ A permit issued for travel "has no legal status in Canada," RIC-3 notes for both
 
 ---
 
+--8<-- "snippets/anki/across_borders.md"
+
+---
+
 ## What's Next
 
 Every rule so far has an enforcer behind it. [Who Enforces the Rules](who_enforces_the_rules.md) covers where the rules come from, what a radio inspector may and may not do, and the two routes to a penalty.

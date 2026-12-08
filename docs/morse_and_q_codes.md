@@ -73,6 +73,21 @@ The abbreviations that hold it together:
 | DX | A distant station |
 | 73 | Best regards |
 
+### Prosigns: Letters Run Together
+
+A few signals are sent as a single character with no gap between the letters, and amateurs call them **prosigns** (procedural signs). They're written with a bar over the letters, or between angle brackets, to show they run together: <span style="text-decoration: overline">AR</span> is sent as ·–·–·, one character, not as A followed by R. Most come from ITU-R M.1677-1, which gives them their formal names; one common one is purely amateur custom.
+
+| Prosign | Sent as | M.1677-1 name | How amateurs use it |
+|---|---|---|---|
+| <span style="text-decoration: overline">AR</span> | ·–·–· | Cross | End of a message. M.1677-1 ends a transmission with the cross followed by K, which is why "AR K" is heard at the end of an over. |
+| <span style="text-decoration: overline">BT</span> | –···– | Double hyphen | A separator between parts of a message, like a paragraph break. |
+| <span style="text-decoration: overline">AS</span> | ·–··· | Wait | Stand by. M.1677-1 asks for the reason and the probable duration if the wait will exceed ten minutes. |
+| <span style="text-decoration: overline">SK</span> | ···–·– | End of work | The end of the contact, sent in the last transmission, usually with 73. |
+| <span style="text-decoration: overline">KN</span> | –·––· | (not in M.1677-1) | Amateur convention: go ahead, **only the station I'm working**. Plain K invites anyone to reply. |
+| Eight dots | ········ | Error | An error: the last word was wrong and is about to be sent again. Two H's run together give exactly eight dots, which is why many operators think of it as <span style="text-decoration: overline">HH</span>. |
+
+So the end of a contact might go "TNX FER QSO 73 <span style="text-decoration: overline">SK</span>" (thanks for the contact, best regards, end of work), with the station call signs in between, while a mid-contact turnover to one station ends with <span style="text-decoration: overline">KN</span> to tell anyone listening that the conversation isn't open to a third station yet.
+
 ### Q-Codes
 
 **Q-codes** are three-letter codes beginning with Q, each standing for a whole question or statement. Add a question mark and the code asks; leave it off and the code states: "QRS?" asks "Shall I send more slowly?", while "QRS" means "Send more slowly."
@@ -103,6 +118,7 @@ QRM and QRN are worth keeping apart: QRM is man-made interference, other station
 - **"You must learn Morse to get on the air."** Basic covers everything above 30 MHz without it; Morse is one route to HF.
 - **"Send as fast as you can."** Send CQ at the speed you can receive.
 - **"QRM and QRN are the same."** QRM is other stations; QRN is static.
+- **"AR is A, then R."** Prosigns run their letters together as one character, with no gap.
 - **"K means OK."** It means "go ahead": any station, please reply.
 
 ---
@@ -151,6 +167,13 @@ QRM and QRN are worth keeping apart: QRM is man-made interference, other station
     ??? tip "Solution"
         **Incoming signals are received between your transmitted dots and dashes.**
 
+??? question "7. K or KN?"
+
+    You're in the middle of a contact with one station and want to hand it back without inviting anyone else to break in. Which prosign do you end with, and where is it defined?
+
+    ??? tip "Solution"
+        **<span style="text-decoration: overline">KN</span>**, go ahead, named station only. It's an amateur convention rather than part of ITU-R M.1677-1, which defines plain **K** as the invitation to transmit.
+
 ---
 
 ## Quick Recap
@@ -173,7 +196,7 @@ QRM and QRN are worth keeping apart: QRM is man-made interference, other station
 
     ---
 
-    CQ calling any station; DE from; K go ahead; R received; DX distant station; 73 best regards.
+    CQ calling any station; DE from; K go ahead; R received; DX distant station; 73 best regards. Prosigns run together: AR end of message, BT separator, AS wait, SK end of contact, KN go ahead (named station only, amateur custom), eight dots an error.
 
 -   **Q-codes**
 
@@ -194,6 +217,10 @@ QRM and QRN are worth keeping apart: QRM is man-made interference, other station
     CW CQ: CQ three times, DE, call three times. Answer: their call twice, DE, yours twice. Send at a speed you can receive. CQ: calling any station; DE: from; K: any station please reply; DX: distant station; 73: best regards; R: all received. QSK: receiving between dots and dashes. CW spacing: 150–500 Hz. QRS: send more slowly; QTH: my location; QRL?: frequency in use?; QSY: change frequency; QSB: fading; QRZ?: who is calling me; QRM: interference; QRN: static; QRX: I will call you again.
 
 </div>
+
+---
+
+--8<-- "snippets/anki/morse_and_q_codes.md"
 
 ---
 

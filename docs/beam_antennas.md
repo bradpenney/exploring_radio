@@ -193,6 +193,10 @@ The **feed point sets the polarization**. A quad fed in the middle of a side par
 
 ---
 
+--8<-- "snippets/anki/beam_antennas.md"
+
+---
+
 ## What's Next
 
 That completes Antennas & Feedlines: [the landing page](antennas_and_feedlines.md) lists all four articles. How a signal travels once it leaves the antenna, by ground wave, line of sight, or off the ionosphere, is the subject of the exam's B-007 section.

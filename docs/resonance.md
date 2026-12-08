@@ -188,6 +188,10 @@ Resistance sets the width. The sharpness is called the circuit's **Q**, its qual
 
 ---
 
+--8<-- "snippets/anki/resonance.md"
+
+---
+
 ## What's Next
 
 With resonance, every radio-specific topic in the exam's B-005 section is covered. The next step is what a transmitter does to the carrier it tunes: [Modulation](modulation.md) covers CW, AM, single sideband, and FM, and why each takes the bandwidth it does.
