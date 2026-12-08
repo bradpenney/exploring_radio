@@ -8,6 +8,14 @@ half wavelength, shortened about 5% for end effect): 3.75 MHz 38.1 m, 7.15 MHz
 quarter-wave ground plane with horizontal radials is about half that, ~36 ohms;
 drooping the radials raises it toward 50 ohms.
 
+Height and takeoff angle (added 2026-12-08): a horizontal dipole over perfectly
+conducting ground, broadside, has the elevation pattern |sin(2 pi (h / lambda) sin theta)|
+(direct wave plus the inverted ground reflection); the lowest lobe peaks at
+sin theta = lambda / (4 h). One wire 10.56 m up (lambda / 4 on 7.1 MHz, 300 / 7.1 = 42.25 m)
+is lambda / 2 on 14.2 MHz (21.13 m) and one wavelength on 28.4 MHz (10.56 m): lowest-lobe
+peaks 90, 30 and 14.5 degrees; at one wavelength a second lobe peaks at asin(3/4) = 48.6
+degrees with a null at 30. Real ground shifts these a little.
+
 Usage:
     python3 illustrations/dipoles_and_verticals.py
 """
@@ -150,7 +158,47 @@ def verticals():
     return svg(w, h, "\n".join(parts), "Three panels. An elevated quarter-wave ground plane with horizontal radials has a feed impedance of about 36 ohms, half a dipole's 73 ohms. Drooping the radials downward brings it close to 50 ohms, a good match to 50 ohm coax. A short whip on a vehicle roof is too short for its band, so it shows capacitive reactance; a loading coil in series adds inductance that cancels it and lowers the resonant frequency.")
 
 
-FIGURES = {"lengths.svg": lengths, "patterns.svg": patterns, "polarization.svg": polarization, "verticals.svg": verticals}
+def takeoff():
+    w, h = 900, 400
+    parts = [common_defs(), panel(15, 15, w - 30, h - 30)]
+    parts.append(text(w / 2, 48, "One wire, 10.6 m up: the band decides how high it is", 16, AMBER_LIGHT, weight="bold"))
+    for k, (band, hl, frac, col, note) in enumerate((
+            ("40 m (7.1 MHz)", 0.25, "a quarter wavelength high", GREEN, "peak straight up, 90°: NVIS"),
+            ("20 m (14.2 MHz)", 0.5, "half a wavelength high", BLUE, "peak at 30°"),
+            ("10 m (28.4 MHz)", 1.0, "one wavelength high", PURPLE, "main lobe 14.5°, second 48.6°"))):
+        cx, gy, R = 160 + k * 290, 300, 120
+        parts.append(text(cx, 82, band, 14, col, weight="bold"))
+        parts.append(text(cx, 100, frac, 11, MUTED, italic=True))
+        for a in (15, 30, 45, 60, 90):
+            t = math.radians(a)
+            parts.append(f'<line x1="{cx}" y1="{gy}" x2="{cx + R * math.cos(t):.1f}" y2="{gy - R * math.sin(t):.1f}" '
+                         f'stroke="{MUTED}" stroke-opacity="0.25" stroke-dasharray="3 4"/>')
+        parts.append(f'<path d="M{cx - R},{gy} A{R},{R} 0 0,1 {cx + R},{gy}" fill="none" stroke="{MUTED}" stroke-opacity="0.3"/>')
+        pts = []
+        vals = [abs(math.sin(2 * math.pi * hl * math.sin(math.radians(i / 2)))) for i in range(361)]
+        m = max(vals)
+        for i, v in enumerate(vals):
+            t = math.radians(i / 2)
+            pts.append(f"{cx + R * v / m * math.cos(t):.1f},{gy - R * v / m * math.sin(t):.1f}")
+        parts.append(f'<polygon points="{' '.join(pts)}" fill="{col}" fill-opacity="0.35" stroke="{col}" stroke-width="2.5" '
+                     f'stroke-linejoin="round"/>')
+        parts.append(f'<rect x="{cx - 125}" y="{gy}" width="250" height="10" fill="{shade(COPPER, -0.45)}"/>')
+        parts.append(f'<circle cx="{cx}" cy="{gy - 6}" r="4" fill="{AMBER}"/>')
+        parts.append(text(cx + 127, gy + 4, "0°", 9, MUTED, "start"))
+        parts.append(text(cx, gy - R - 6, "90°", 9, MUTED))
+        parts.append(text(cx, gy + 34, note, 12, TEXT, weight="bold"))
+    parts.append(text(w / 2, 362, "Elevation patterns broadside to the wire, over perfectly conducting ground (computed). "
+                      "Lower angles reach farther per hop.", 11, MUTED, italic=True))
+    return svg(w, h, "\n".join(parts),
+               "One wire, 10.6 metres up: the band decides how high it is. On 40 metres, 7.1 megahertz, it is a quarter "
+               "wavelength high and radiates mostly straight up, at 90 degrees: near vertical incidence sky wave. On 20 "
+               "metres, 14.2 megahertz, it is half a wavelength high and its pattern peaks at 30 degrees. On 10 metres, "
+               "28.4 megahertz, it is one wavelength high: the main lobe peaks at 14.5 degrees and a second lobe at 48.6 "
+               "degrees. Elevation patterns broadside to the wire, computed over perfectly conducting ground. Lower angles "
+               "reach farther per hop.")
+
+
+FIGURES = {"lengths.svg": lengths, "patterns.svg": patterns, "polarization.svg": polarization, "verticals.svg": verticals, "takeoff.svg": takeoff}
 
 if __name__ == "__main__":
     render_all(FIGURES, OUT)

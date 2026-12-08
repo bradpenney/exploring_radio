@@ -71,6 +71,31 @@ No real antenna radiates equally in every direction. The reference for comparing
 - **Feed impedance:** about **73 Ω** in free space, close enough to 50 Ω coax for a usable match, and closer still once the ground and the height of the wire come into play.
 - **Gain:** about 2.15 dB over isotropic, the reference for dBd.
 
+### Height Above Ground: The Takeoff Angle
+
+The torus is the free-space picture. A real horizontal dipole hangs over the Earth, and the ground reflects the half of its radiation that heads downward. At each upward angle, the direct wave and the reflected wave add or cancel, depending on how far the reflected one has travelled extra. That reshapes the torus into lobes at particular **elevation angles**, and the angle of the lowest lobe is the antenna's **takeoff angle**.
+
+For a horizontal wire the result depends only on its height measured in wavelengths. Over perfectly conducting ground, the lowest lobe peaks where
+
+$$
+\sin \theta = \frac{\lambda}{4h}
+$$
+
+so the same wire is a different antenna on every band. Hang a dipole 10.6 m up, a common backyard height:
+
+<figure markdown>
+  ![One wire, 10.6 metres up: the band decides how high it is. On 40 metres, 7.1 megahertz, it is a quarter wavelength high and radiates mostly straight up, at 90 degrees: near vertical incidence sky wave. On 20 metres, 14.2 megahertz, it is half a wavelength high and its pattern peaks at 30 degrees. On 10 metres, 28.4 megahertz, it is one wavelength high: the main lobe peaks at 14.5 degrees and a second lobe at 48.6 degrees. Elevation patterns broadside to the wire, computed over perfectly conducting ground. Lower angles reach farther per hop.](images/dipoles_and_verticals/takeoff.svg){ width="900" }
+  <figcaption>Height counts in wavelengths, not metres. Real ground shifts the angles a little and fills the nulls.</figcaption>
+</figure>
+
+- **On 40 m** (λ = 300 ÷ 7.1 = 42.25 m), 10.6 m is a quarter wavelength. The energy goes mostly straight up, which is [near vertical incidence sky wave (NVIS)](ionosphere_and_skip.md#near-vertical-incidence-sky-wave-nvis): excellent for regional contacts out to a few hundred kilometres, poor for long distance.
+- **On 20 m** (21.13 m), it's half a wavelength, and the pattern peaks at 30°.
+- **On 10 m** (10.56 m), it's a full wavelength. The main lobe drops to 14.5°, with a second lobe at about 49°.
+
+Lower angles matter because of [hop geometry](ionosphere_and_skip.md#how-far-one-hop-goes): the lower the angle a wave leaves at, the farther it lands, so a low takeoff angle means fewer hops, and less loss, to reach another continent. That's why long-distance operators raise their HF antennas as high as they can. On the low bands a wavelength is 80 to 160 m, and few hams can get a horizontal wire even half a wavelength up, which is one reason verticals, with their low-angle radiation and nothing straight up, are popular for distance work on 80 m and 160 m.
+
+Height also moves the feed impedance. The 73 Ω figure is for free space; the ground reflection swings it above and below 73 Ω as the height changes, and very close to the ground it falls well below.
+
 ### Polarization
 
 An antenna's **polarization** is the orientation of its electric field relative to the Earth's surface, and the electric field lies along the radiating element.
@@ -122,6 +147,7 @@ Three common designs get several bands from one antenna:
 - **"A dipole radiates equally all round."** It's strongest broadside and nearly silent off its ends.
 - **"To lower the frequency, shorten it."** Lengthen it, or add a series coil.
 - **"143 ÷ f gives the exact length."** It's a starting point; trim with an analyzer.
+- **"Higher is always better."** For long distance, mostly yes; for regional HF contacts, a low horizontal wire that sends its energy straight up (NVIS) is the better antenna.
 - **"Polarization doesn't matter."** On VHF and UHF a mismatch costs a lot of signal.
 - **"A loading coil makes a short whip as good as a full-size one."** It makes it resonant, not efficient.
 
@@ -171,6 +197,13 @@ Three common designs get several bands from one antenna:
     ??? tip "Solution"
         To **tune out its capacitive reactance**, since it's much shorter than a quarter wave.
 
+??? question "7. Same Wire, Two Bands"
+
+    A dipole is 10.6 m above the ground. Using the perfect-ground formula, at what angle does its lowest lobe peak on 20 m (λ = 21.13 m), and which band, 40 m or 20 m, suits a contact 3,000 km away better?
+
+    ??? tip "Solution"
+        sin θ = 21.13 ÷ (4 × 10.6) = 0.50, so θ ≈ **30°**. **20 m**: on 40 m the same wire is only a quarter wavelength up and sends its energy nearly straight up, which suits contacts within a few hundred kilometres.
+
 ---
 
 ## Quick Recap
@@ -187,7 +220,7 @@ Three common designs get several bands from one antenna:
 
     ---
 
-    Torus pattern, broadside; about 73 Ω in free space; 2.15 dBi.
+    Torus pattern, broadside; about 73 Ω in free space; 2.15 dBi. Over ground, height in wavelengths sets the takeoff angle: sin θ = λ ÷ 4h. A quarter wave up goes straight up (NVIS); higher means lower angles and longer hops.
 
 -   **Polarization**
 

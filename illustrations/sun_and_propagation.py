@@ -11,6 +11,18 @@ Sources (fetched 2026-10-11):
   D layer on the sunlit side, degrading or absorbing 3-30 MHz signals.
 The solar-cycle curve is an illustrative shape, not measured data.
 
+Sources (fetched 2026-12-08, cached in .cache/src/):
+- NOAA SWPC Coronal Mass Ejections: fastest Earth-directed CMEs arrive in 15-18 hours,
+  slower ones take several days. Geomagnetic Storms: CMEs drive the largest storms.
+- NOAA SWPC Solar Radiation Storm: protons cross the 150 million km "in just 10's of
+  minutes or less"; storms last hours to days; they absorb HF near the poles.
+- NRCan spaceweather.gc.ca Effects on Technology, HF Radio (modified 2019-03-01):
+  polar cap absorption "may last from days to weeks"; HF "often impossible" in polar
+  regions during PCA; at auroral latitudes, "such as over much of Canada", HF "may be
+  unreliable" in magnetic storms. NRCan Learning about space weather: X-rays arrive in
+  about 8 minutes; flares typically last about half an hour.
+The timeline bars show those ranges on a log time axis; they are spans, not data.
+
 Usage:
     python3 illustrations/sun_and_propagation.py
 """
@@ -123,7 +135,52 @@ def modes():
     return svg(w, h, "\n".join(parts), "Four unusual propagation modes. Sporadic E: dense patches of ionization at E-region height, most often used on 6 metres. Aurora: ionization at E-region height toward the pole, so point the beam north; CW survives the distortion. Meteor scatter: brief ionized meteor trails, effective from 30 to 100 megahertz and best on 6 metres, giving short bursts of signal. HF scatter: energy scattered into the skip zone, weak and distorted, often near the MUF.")
 
 
-FIGURES = {"cycle.svg": cycle, "flare.svg": flare, "modes.svg": modes}
+def arrivals():
+    w, h = 900, 430
+    parts = [common_defs(), panel(15, 15, w - 30, h - 30)]
+    parts.append(text(w / 2, 48, "Three things the sun sends, three arrival times", 16, AMBER_LIGHT, weight="bold"))
+    L, R = 250, 860
+    lo, hi = math.log10(1), math.log10(60 * 24 * 28)
+
+    def X(minutes):
+        return L + (math.log10(minutes) - lo) / (hi - lo) * (R - L)
+
+    axis_y = 360
+    parts.append(f'<line x1="{L}" y1="{axis_y}" x2="{R}" y2="{axis_y}" stroke="{MUTED}" stroke-width="2"/>')
+    for m, lab in ((1, "1 min"), (10, "10 min"), (60, "1 h"), (600, "10 h"), (1440, "1 day"), (10080, "1 week"), (40320, "4 weeks")):
+        parts.append(f'<line x1="{X(m):.1f}" y1="78" x2="{X(m):.1f}" y2="{axis_y}" stroke="{MUTED}" stroke-opacity="0.18"/>')
+        parts.append(text(X(m), axis_y + 18, lab, 10, MUTED))
+    parts.append(text((L + R) / 2, axis_y + 40, "time after the eruption (log scale)", 10, MUTED, italic=True))
+    rows = ((AMBER, "X-rays", "light speed: about 8 min", 8, 8, 120, "Sudden ionospheric disturbance",
+             "sunlit side, low HF absorbed"),
+            (RED, "Energetic protons", "tens of minutes or less", 10, 60, 40320, "Polar cap absorption",
+             "HF near the poles, days to weeks"),
+            (PURPLE, "CME plasma cloud", "15 hours to several days", 900, 5760, 8640, "Geomagnetic storm",
+             "HF unreliable at auroral latitudes"))
+    for k, (col, name, speed, a0, a1, end, effect, where) in enumerate(rows):
+        y = 112 + k * 84
+        parts.append(text(40, y - 4, name, 13, col, "start", weight="bold"))
+        parts.append(text(40, y + 14, speed, 10, MUTED, "start", italic=True))
+        if a1 > a0:
+            parts.append(f'<rect x="{X(a0):.1f}" y="{y - 14}" width="{X(a1) - X(a0):.1f}" height="28" rx="6" fill="{col}" '
+                         f'fill-opacity="0.18" stroke="{col}" stroke-dasharray="5 4"/>')
+        parts.extend(box3d(X(a1), y + 10, X(end) - X(a1), 8, 20, col, shadow=False))
+        parts.append(f'<circle cx="{X(a0):.1f}" cy="{y}" r="6" fill="{col}"/>')
+        if k == 2:
+            parts.append(text(X(end), y + 34, effect + ": " + where, 11, TEXT, "end", weight="bold"))
+        else:
+            parts.append(text(X(a1) + 8, y + 34, effect + ": " + where, 11, TEXT, "start", weight="bold"))
+    parts.append(text(w / 2, 70, "dot and dashed box: when it arrives · solid bar: how long the effect lasts", 10, MUTED, italic=True))
+    return svg(w, h, "\n".join(parts),
+               "Three things the sun sends, three arrival times, on a log time scale from one minute to four weeks. "
+               "X-rays travel at the speed of light and arrive in about 8 minutes, causing a sudden ionospheric "
+               "disturbance on the sunlit side that absorbs the low HF bands for minutes to hours. Energetic protons "
+               "arrive in tens of minutes or less and cause polar cap absorption, blocking HF near the poles for days to "
+               "weeks. A coronal mass ejection's plasma cloud arrives in 15 hours to several days and causes a "
+               "geomagnetic storm, during which HF is unreliable at auroral latitudes, over much of Canada; the bar shows a day or two of disruption after a late arrival. Dots and dashed boxes show when each arrives; solid bars how long the effect lasts.")
+
+
+FIGURES = {"cycle.svg": cycle, "flare.svg": flare, "modes.svg": modes, "arrivals.svg": arrivals}
 
 if __name__ == "__main__":
     render_all(FIGURES, OUT)

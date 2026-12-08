@@ -45,6 +45,36 @@ A **solar flare** is a sudden burst of energy from an active region, typically n
 
 Its X-rays reach Earth at the speed of light and produce extra ionization in the D region on the sunlit side. NOAA's description of these [radio blackouts](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts): HF signals passing through "lose energy due to the more frequent collisions," and are degraded or absorbed, mainly across 3 to 30 MHz. This **sudden ionospheric disturbance (SID)** hits the lower frequencies hardest, since D-region absorption is strongest there. To keep an HF contact going during one, **try a higher frequency band**.
 
+### Geomagnetic Storms
+
+A flare is over in minutes to hours. The sun's slower eruptions do their damage a day or more later, and they hit Canada harder than most places.
+
+<figure markdown>
+  ![Three things the sun sends, three arrival times, on a log time scale from one minute to four weeks. X-rays travel at the speed of light and arrive in about 8 minutes, causing a sudden ionospheric disturbance on the sunlit side that absorbs the low HF bands for minutes to hours. Energetic protons arrive in tens of minutes or less and cause polar cap absorption, blocking HF near the poles for days to weeks. A coronal mass ejection's plasma cloud arrives in 15 hours to several days and causes a geomagnetic storm, during which HF is unreliable at auroral latitudes, over much of Canada; the bar shows a day or two of disruption after a late arrival. Dots and dashed boxes show when each arrives; solid bars how long the effect lasts.](images/sun_and_propagation/arrivals.svg){ width="900" }
+  <figcaption>Spans from NOAA and Natural Resources Canada, drawn on a log scale; not measured data.</figcaption>
+</figure>
+
+- **Coronal mass ejections (CMEs)** are clouds of plasma and magnetic field thrown off the sun, often alongside a flare. NOAA's [Space Weather Prediction Center](https://www.swpc.noaa.gov/phenomena/coronal-mass-ejections) notes the fastest Earth-directed ones arrive in as little as 15 to 18 hours, while slower ones take several days. When one hits Earth's magnetic field, it sets off a **geomagnetic storm**, a major disturbance of the field and of the ionosphere beneath it. Fast streams of solar wind from **coronal holes** cause weaker storms the same way.
+- **Energetic protons** from a large eruption arrive much sooner, in "10's of minutes or less" by NOAA's account. Earth's field steers them down near the magnetic poles, where they ionize the lowest part of the ionosphere and absorb HF signals. Natural Resources Canada calls this a **polar cap absorption (PCA)** event: it "may last from days to weeks," and HF communication in polar regions "is often impossible" while it does.
+
+For HF, a storm disturbs the ionosphere most strongly at **auroral latitudes**. Natural Resources Canada's [space weather effects page](https://spaceweather.gc.ca/tech/index-en.php) (modified 2019-03-01) names them directly: "Ionospheric disturbances are especially significant at auroral latitudes, such as over much of Canada," and during storms there, "HF radio communication may be unreliable." Paths that cross the auroral zone, such as Canada to Europe or Asia over the pole, suffer first and most. The same storm can open the VHF [aurora](#idea-two-unusual-ionization-unusual-paths) mode described below.
+
+#### Reading the K and A Indices
+
+Storms are measured by magnetometers on the ground, two of them in Canada, at Meanook and Ottawa, among the observatories NOAA uses for its estimate. NOAA's [K-index page](https://www.swpc.noaa.gov/products/planetary-k-index) explains that the **K index** rates the disturbance of Earth's field over a three-hour interval as a whole number from 0 to 9, "with 1 being calm and 5 or more indicating a geomagnetic storm." The planetary version, **Kp**, combines observatories around the world. The **A index** is the same activity on a linear scale: the German Research Centre for Geosciences, which publishes the official Kp, derives **ap** as the linear form and **Ap** as the daily mean of ap. Propagation bulletins quote both: K for the last three hours, A for the whole day.
+
+NOAA turns Kp into its **G scale** of storm levels, and the HF effects it lists climb with each step:
+
+| Kp | NOAA level | HF effect, as NOAA's [scales](https://www.swpc.noaa.gov/noaa-scales-explanation) describe it |
+|---|---|---|
+| 5 | G1, minor | (none listed for HF) |
+| 6 | G2, moderate | "HF radio propagation can fade at higher latitudes" |
+| 7 | G3, strong | "HF radio may be intermittent" |
+| 8 | G4, severe | "HF radio propagation sporadic" |
+| 9 | G5, extreme | "HF (high frequency) radio propagation may be impossible in many areas for one to two days" |
+
+The practical rule follows from the geography: when K is high, favour paths that stay south of the auroral zone, and point a VHF beam north to listen for aurora.
+
 ---
 
 ## Idea Two: Unusual Ionization, Unusual Paths
@@ -70,6 +100,7 @@ On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covere
 - **"Sunspots interfere with radio."** More sunspots mean more ionization and better HF conditions; flares are the disruptive events.
 - **"A flare affects the whole planet."** The X-rays affect the sunlit side only.
 - **"During a blackout, drop to a lower band."** Go higher; the D region absorbs the low frequencies most.
+- **"A flare and a geomagnetic storm are the same event."** A flare's X-rays arrive in minutes and hit the sunlit D region; a storm comes from a CME's particles, hours to days later, and hits high latitudes, including much of Canada, for days.
 - **"Aurora is visible-light only."** It ionizes at E-region height and returns VHF signals, distorted.
 
 ---
@@ -118,6 +149,13 @@ On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covere
     ??? tip "Solution"
         **6 m** (the 30–100 MHz range).
 
+??? question "7. Kp 7"
+
+    The forecast says Kp will reach 7. What is that on NOAA's G scale, and what do you expect on a 20 m path from Canada to Europe?
+
+    ??? tip "Solution"
+        **G3, strong.** NOAA expects HF to be intermittent. The path crosses the auroral zone, which the storm disturbs most, so expect fading and dropouts; paths farther south fare better, and VHF aurora may open to the north.
+
 ---
 
 ## Quick Recap
@@ -148,6 +186,12 @@ On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covere
 
     A flare's X-rays ionize the D region on the sunlit side and absorb HF. Try a higher band.
 
+-   **Geomagnetic storms**
+
+    ---
+
+    CMEs arrive in 15 hours to days; storms disturb HF most at auroral latitudes, over much of Canada. Protons cause polar cap absorption. K: 0–9 per three hours, 5 or more is a storm; A: the linear, daily figure.
+
 -   **Unusual modes**
 
     ---
@@ -177,6 +221,8 @@ That completes Propagation: [the landing page](propagation.md) lists all three a
 - [F10.7 cm Radio Emissions: NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/f107-cm-radio-emissions) — the solar flux index and its Canadian measurement
 - [Solar Flares (Radio Blackouts): NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts) — how flares absorb HF signals
 - [The Ionosphere: NOAA Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/ionosphere) — the solar cycle's effect on ionizing radiation
+- [Geomagnetic Storms: NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/phenomena/geomagnetic-storms) — how CMEs and fast solar wind disturb Earth's field
+- [Space Weather Effects on Technology: Natural Resources Canada](https://spaceweather.gc.ca/tech/index-en.php) — HF radio, polar cap absorption, and auroral latitudes over much of Canada
 
 **Related Articles**
 
