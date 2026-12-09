@@ -47,6 +47,26 @@ A distress call should say three things clearly, so that whoever hears it can ac
 - **If you're in a contact and a station in distress breaks in:** stop, acknowledge the station in distress, and determine its location and what assistance it needs.
 - **If you hear distress traffic and can't help directly:** contact the authorities, and **maintain watch** on the frequency in case your help is needed later.
 
+### The Prowords Other Services Use
+
+Amateur emergency nets mostly speak plain language, but the aircraft, ships and land mobile stations you might relay for use a fixed set of procedure words. Innovation, Science and Economic Development Canada (ISED) publishes Radiocommunication Information Circular [RIC-22, *General Radio Operating Procedures*](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/ric-22-general-radio-operating-procedures), which sets them out for every Canadian radio operator. It's guidance, not law: these circulars state that they "have no status in law." The one legal rule underneath it is the Act's ban on a false distress signal.
+
+RIC-22 ranks traffic in four levels rather than three: distress, then **urgency**, then **safety**, then everything else.
+
+| Signal | Level | Meaning in RIC-22 |
+|---|---|---|
+| **MAYDAY** ×3 | Distress | Grave and imminent danger; immediate assistance needed. |
+| **MAYDAY RELAY** ×3 | Distress | Sent by a station repeating someone else's distress message. |
+| **PAN PAN** ×3 | Urgency | A very urgent message about the safety of a station or a person, with no immediate assistance needed. |
+| **SECURITE** ×3 | Safety | A navigation safety message or an important weather warning, used mainly at sea; said as in French. |
+| **SEELONCE MAYDAY** | Silence | Imposed by the station in distress or the station controlling the distress traffic. |
+| **SEELONCE DISTRESS** | Silence | Imposed by another station near the distress, if it believes this is essential. |
+| **SEELONCE FEENEE** | Silence | The distress is over and normal working can resume. |
+
+The full distress message follows a set order, as many of these elements as you can give: MAYDAY, your call sign, what has happened and the help you need, your intentions, your position, the number of people and injuries, anything else that helps the rescue, and your call sign again. It's the same who, where, what and help from [Making the Call](#making-the-call), in an order a rescue coordinator expects.
+
+Two habits are worth borrowing from RIC-22 even on an amateur net. During distress traffic, every transmission starts with MAYDAY spoken once, so a station tuning in knows what it's hearing. And cancelling the distress on the air isn't the end of it: RIC-22 says a call to the nearest rescue coordination centre explaining the cancellation "MUST be made."
+
 ---
 
 ## Idea Two: Ready Before It Happens
@@ -73,6 +93,7 @@ In Canada, Radio Amateurs of Canada organizes this work through its [Auxiliary C
 - **"Wait for the conversation to finish before asking for help."** With distress traffic, break in at the next pause between transmissions.
 - **"Someone else will respond."** If you hear distress traffic, act: help, or tell the authorities and keep listening.
 - **"My radio is my emergency kit."** Without charged batteries and an antenna, it isn't.
+- **"PAN PAN is a smaller MAYDAY that amateurs must use."** It's the urgency signal in ISED's RIC-22, guidance written for every radio service, not a rule of the amateur service. You'll hear it from ships and aircraft; on an amateur net, plain language works.
 
 ---
 
@@ -120,6 +141,13 @@ In Canada, Radio Amateurs of Canada organizes this work through its [Auxiliary C
     ??? tip "Solution"
         **An adequate supply of charged batteries.**
 
+??? question "7. Silence"
+
+    You're helping on a frequency where distress traffic is under way, and the controlling station sends "SEELONCE MAYDAY." Later it sends "SEELONCE FEENEE." What do the two mean?
+
+    ??? tip "Solution"
+        **The first imposes silence**: every station not part of the distress traffic stops transmitting. **The second ends the distress**: normal working can resume. Both come from ISED's RIC-22.
+
 ---
 
 ## Quick Recap
@@ -149,6 +177,12 @@ In Canada, Radio Amateurs of Canada organizes this work through its [Auxiliary C
     ---
 
     Acknowledge, get the location and the need. If you can't help, tell the authorities and keep watch.
+
+-   **Prowords**
+
+    ---
+
+    RIC-22 (guidance, not law): MAYDAY distress, MAYDAY RELAY, PAN PAN urgency, SECURITE safety, SEELONCE MAYDAY silence, SEELONCE FEENEE distress over.
 
 -   **Ready**
 
@@ -180,6 +214,7 @@ Emergency or routine, every contact is logged, timed in UTC, and aimed by bearin
 
 **Band Plans & Clubs**
 
+- [RIC-22: General Radio Operating Procedures](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/ric-22-general-radio-operating-procedures) — ISED's distress, urgency and safety procedures for every radio service
 - [RAC Auxiliary Communications Service (ACS)](https://www.rac.ca/acs/) — Canada's organized amateur emergency communications program
 
 **Related Articles**

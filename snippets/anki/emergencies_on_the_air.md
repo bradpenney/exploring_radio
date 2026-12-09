@@ -5,8 +5,8 @@
 
 Distress and urgent traffic, MAYDAY and SOS, making and hearing a distress call, and operating without grid power.
 
-[:material-cards-outline: Add 6 cards to Anki](downloads/emergencies_on_the_air.apkg){ .md-button .md-button--primary download }
+[:material-cards-outline: Add 7 cards to Anki](downloads/emergencies_on_the_air.apkg){ .md-button .md-button--primary download }
 
-6 concept cards. They join your *Exploring Radio* deck under *On the Air*, beside the cards from any other article you've added. [How the flashcards work](tools/flashcards.md)
+7 concept cards. They join your *Exploring Radio* deck under *On the Air*, beside the cards from any other article you've added. [How the flashcards work](tools/flashcards.md)
 
 </div>

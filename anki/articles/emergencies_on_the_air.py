@@ -1,7 +1,7 @@
 """Flashcards for docs/emergencies_on_the_air.md.
 
 Concept cards only: priorities, the distress signals, making and hearing a distress
-call, and being ready. The article teaches no calculation.
+call, being ready, and the RIC-22 prowords (ISED guidance, no status in law). The article teaches no calculation.
 
 Learning cards in the site's words, never ISED bank questions.
 """
@@ -52,4 +52,11 @@ def cards():
         "<b>Power without the grid</b> and plenty of <b>charged batteries</b>, a simple antenna such as a dipole or "
         "vertical, and practice. In Canada, Radio Amateurs of Canada organizes it through its <b>Auxiliary "
         "Communications Service (ACS)</b>.",
+    )
+    yield Card(
+        "prowords",
+        "What do PAN PAN, SECURITE, SEELONCE MAYDAY and SEELONCE FEENEE mean?",
+        "From ISED's RIC-22 (guidance, not law): <b>PAN PAN</b> urgency, no immediate assistance needed; "
+        "<b>SECURITE</b> a safety message, mainly at sea; <b>SEELONCE MAYDAY</b> silence for distress traffic; "
+        "<b>SEELONCE FEENEE</b> the distress is over.",
     )
