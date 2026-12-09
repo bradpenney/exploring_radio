@@ -1,12 +1,12 @@
 ---
 date: "2026-12-07 16:30"
 title: "Station & Safety: Interference, Filters, and Safe Practice"
-description: "The Station & Safety articles in reading order: why ham transmitters cause interference, and how to cure it with filters, ferrites, and a good word with the neighbours."
+description: "Station & Safety in reading order: how an HF station fits together, why transmitters cause interference, and how to cure it with filters and ferrites."
 ---
 
 # Station & Safety
 
-A station is more than a radio and an antenna. It shares a neighbourhood with televisions, stereos, and telephones, and it has to keep its operator safe from the voltages and fields it creates. This topic covers both. Its first two articles are the whole of section B-008 of the Basic exam, Interference and Suppression.
+A station is more than a radio and an antenna. It shares a neighbourhood with televisions, stereos, and telephones, and it has to keep its operator safe from the voltages and fields it creates. This topic covers both. It starts with the station itself, then two articles that together are the whole of section B-008 of the Basic exam, Interference and Suppression.
 
 <figure class="transit-map">
 --8<-- "docs/images/landing/station_and_safety.svg"
@@ -15,7 +15,13 @@ A station is more than a radio and an antenna. It shares a neighbourhood with te
 
 ---
 
-## 1. Interference
+## 1. The Station
+
+- **[Setting Up a Station: The HF Chain, Mics, and Keyers](setting_up_a_station.md)** — low-pass filter, SWR meter, tuner, antenna switch and dummy load in order, plus microphones, speech processors, VOX, keyers, and the receiver's noise tools
+
+---
+
+## 2. Interference
 
 - **[Why Interference Happens: Harmonics, Overload, and Intermod](why_interference_happens.md)** — source, path, and victim; harmonics, splatter, key clicks, and parasitics; overload, desensitization, intermodulation, and audio rectification
 - **[Curing Interference: Filters, Ferrites, and Neighbours](curing_interference.md)** — low-pass, high-pass, band-pass, and notch filters, ferrite chokes, the quarter-wave stub, and working a complaint through with a neighbour and ISED

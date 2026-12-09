@@ -53,7 +53,7 @@ The seven topics below are being written. Each one will appear here as its first
 - **Antennas & Feedlines**: dipoles, verticals, coax, and standing wave ratio. [Explore Antennas & Feedlines](antennas_and_feedlines.md): coax, loss, baluns, SWR, matching, dipoles, verticals, and beams
 - **Propagation**: how signals travel, from line of sight to bouncing off the ionosphere. [Explore Propagation](propagation.md): ground wave, line of sight, the ionosphere, skip, and the sun
 - **On the Air**: repeaters, simplex, phonetics, and making your first contact. [Explore On the Air](on_the_air.md): conduct, repeaters, voice and CW procedure, emergencies, and logging
-- **Station & Safety**: power, grounding, lightning, RF exposure, and interference. [Explore Station & Safety](station_and_safety.md): why interference happens and how to cure it
+- **Station & Safety**: power, grounding, lightning, RF exposure, and interference. [Explore Station & Safety](station_and_safety.md): setting up an HF station, why interference happens, and how to cure it
 - **Digital Modes & SDR**: FT8, APRS, and software-defined radio receivers
 
 ## Practical Tools

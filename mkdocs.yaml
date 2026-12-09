@@ -187,6 +187,7 @@ nav:
       - Logs, Maps, and Time: logs_maps_and_time.md
   - Station & Safety:
       - Overview: station_and_safety.md
+      - Setting Up a Station: setting_up_a_station.md
       - Why Interference Happens: why_interference_happens.md
       - Curing Interference: curing_interference.md
 # - Digital Modes & SDR:
