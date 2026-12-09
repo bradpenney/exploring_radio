@@ -1,0 +1,2764 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Why a ham transmitter shows up on a neighbour's TV or stereo: harmonics, splatter, key clicks, overload, desensitization, intermodulation, and audio rectification.">
+      
+      
+        <meta name="author" content="Brad Penney">
+      
+      
+        <link rel="canonical" href="https://radio.bradpenney.io/why_interference_happens/">
+      
+      
+        <link rel="prev" href="../setting_up_a_station/">
+      
+      
+        <link rel="next" href="../curing_interference/">
+      
+      
+        
+      
+      
+        <link rel="alternate" type="application/rss+xml" title="RSS feed" href="../feed_rss_created.xml">
+        <link rel="alternate" type="application/rss+xml" title="RSS feed of updated content" href="../feed_rss_updated.xml">
+      
+      <link rel="icon" href="../images/exploring_radio.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Why Interference Happens: Harmonics, Overload, and Intermod - Exploring Radio</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+  
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+    
+      
+      
+    
+  
+  
+  <style>:root{--md-admonition-icon--note:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1%207.775V2.75C1%201.784%201.784%201%202.75%201h5.025c.464%200%20.91.184%201.238.513l6.25%206.25a1.75%201.75%200%200%201%200%202.474l-5.026%205.026a1.75%201.75%200%200%201-2.474%200l-6.25-6.25A1.75%201.75%200%200%201%201%207.775m1.5%200c0%20.066.026.13.073.177l6.25%206.25a.25.25%200%200%200%20.354%200l5.025-5.025a.25.25%200%200%200%200-.354l-6.25-6.25a.25.25%200%200%200-.177-.073H2.75a.25.25%200%200%200-.25.25ZM6%205a1%201%200%201%201%200%202%201%201%200%200%201%200-2%22/%3E%3C/svg%3E');--md-admonition-icon--abstract:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2.5%201.75v11.5c0%20.138.112.25.25.25h3.17a.75.75%200%200%201%200%201.5H2.75A1.75%201.75%200%200%201%201%2013.25V1.75C1%20.784%201.784%200%202.75%200h8.5C12.216%200%2013%20.784%2013%201.75v7.736a.75.75%200%200%201-1.5%200V1.75a.25.25%200%200%200-.25-.25h-8.5a.25.25%200%200%200-.25.25m13.274%209.537zl-4.557%204.45a.75.75%200%200%201-1.055-.008l-1.943-1.95a.75.75%200%200%201%201.062-1.058l1.419%201.425%204.026-3.932a.75.75%200%201%201%201.048%201.074M4.75%204h4.5a.75.75%200%200%201%200%201.5h-4.5a.75.75%200%200%201%200-1.5M4%207.75A.75.75%200%200%201%204.75%207h2a.75.75%200%200%201%200%201.5h-2A.75.75%200%200%201%204%207.75%22/%3E%3C/svg%3E');--md-admonition-icon--info:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M0%208a8%208%200%201%201%2016%200A8%208%200%200%201%200%208m8-6.5a6.5%206.5%200%201%200%200%2013%206.5%206.5%200%200%200%200-13M6.5%207.75A.75.75%200%200%201%207.25%207h1a.75.75%200%200%201%20.75.75v2.75h.25a.75.75%200%200%201%200%201.5h-2a.75.75%200%200%201%200-1.5h.25v-2h-.25a.75.75%200%200%201-.75-.75M8%206a1%201%200%201%201%200-2%201%201%200%200%201%200%202%22/%3E%3C/svg%3E');--md-admonition-icon--tip:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M3.499.75a.75.75%200%200%201%201.5%200v.996C5.9%202.903%206.793%203.65%207.662%204.376l.24.202c-.036-.694.055-1.422.426-2.163C9.1.873%2010.794-.045%2012.622.26%2014.408.558%2016%201.94%2016%204.25c0%201.278-.954%202.575-2.44%202.734l.146.508.065.22c.203.701.412%201.455.476%202.226.142%201.707-.4%203.03-1.487%203.898C11.714%2014.671%2010.27%2015%208.75%2015h-6a.75.75%200%200%201%200-1.5h1.376a4.5%204.5%200%200%201-.563-1.191%203.84%203.84%200%200%201-.05-2.063%204.65%204.65%200%200%201-2.025-.293.75.75%200%200%201%20.525-1.406c1.357.507%202.376-.006%202.698-.318l.009-.01a.747.747%200%200%201%201.06%200%20.75.75%200%200%201-.012%201.074c-.912.92-.992%201.835-.768%202.586.221.74.745%201.337%201.196%201.621H8.75c1.343%200%202.398-.296%203.074-.836.635-.507%201.036-1.31.928-2.602-.05-.603-.216-1.224-.422-1.93l-.064-.221c-.12-.407-.246-.84-.353-1.29a2.4%202.4%200%200%201-.507-.441%203.1%203.1%200%200%201-.633-1.248.75.75%200%200%201%201.455-.364c.046.185.144.436.31.627.146.168.353.305.712.305.738%200%201.25-.615%201.25-1.25%200-1.47-.95-2.315-2.123-2.51-1.172-.196-2.227.387-2.706%201.345-.46.92-.27%201.774.019%203.062l.042.19.01.05c.348.443.666.949.94%201.553a.75.75%200%201%201-1.365.62c-.553-1.217-1.32-1.94-2.3-2.768L6.7%205.527c-.814-.68-1.75-1.462-2.692-2.619a3.7%203.7%200%200%200-1.023.88c-.406.495-.663%201.036-.722%201.508.116.122.306.21.591.239.388.038.797-.06%201.032-.19a.75.75%200%200%201%20.728%201.31c-.515.287-1.23.439-1.906.373-.682-.067-1.473-.38-1.879-1.193L.75%205.677V5.5c0-.984.48-1.94%201.077-2.664.46-.559%201.05-1.055%201.673-1.353z%22/%3E%3C/svg%3E');--md-admonition-icon--success:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M13.78%204.22a.75.75%200%200%201%200%201.06l-7.25%207.25a.75.75%200%200%201-1.06%200L2.22%209.28a.75.75%200%200%201%20.018-1.042.75.75%200%200%201%201.042-.018L6%2010.94l6.72-6.72a.75.75%200%200%201%201.06%200%22/%3E%3C/svg%3E');--md-admonition-icon--question:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M0%208a8%208%200%201%201%2016%200A8%208%200%200%201%200%208m8-6.5a6.5%206.5%200%201%200%200%2013%206.5%206.5%200%200%200%200-13M6.92%206.085h.001a.749.749%200%201%201-1.342-.67c.169-.339.436-.701.849-.977C6.845%204.16%207.369%204%208%204a2.76%202.76%200%200%201%201.637.525c.503.377.863.965.863%201.725%200%20.448-.115.83-.329%201.15-.205.307-.47.513-.692.662-.109.072-.22.138-.313.195l-.006.004a6%206%200%200%200-.26.16%201%201%200%200%200-.276.245.75.75%200%200%201-1.248-.832c.184-.264.42-.489.692-.661q.154-.1.313-.195l.007-.004c.1-.061.182-.11.258-.161a1%201%200%200%200%20.277-.245C8.96%206.514%209%206.427%209%206.25a.61.61%200%200%200-.262-.525A1.27%201.27%200%200%200%208%205.5c-.369%200-.595.09-.74.187a1%201%200%200%200-.34.398M9%2011a1%201%200%201%201-2%200%201%201%200%200%201%202%200%22/%3E%3C/svg%3E');--md-admonition-icon--warning:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M6.457%201.047c.659-1.234%202.427-1.234%203.086%200l6.082%2011.378A1.75%201.75%200%200%201%2014.082%2015H1.918a1.75%201.75%200%200%201-1.543-2.575Zm1.763.707a.25.25%200%200%200-.44%200L1.698%2013.132a.25.25%200%200%200%20.22.368h12.164a.25.25%200%200%200%20.22-.368Zm.53%203.996v2.5a.75.75%200%200%201-1.5%200v-2.5a.75.75%200%200%201%201.5%200M9%2011a1%201%200%201%201-2%200%201%201%200%200%201%202%200%22/%3E%3C/svg%3E');--md-admonition-icon--failure:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M2.344%202.343za8%208%200%200%201%2011.314%2011.314A8.002%208.002%200%200%201%20.234%2010.089a8%208%200%200%201%202.11-7.746m1.06%2010.253a6.5%206.5%200%201%200%209.108-9.275%206.5%206.5%200%200%200-9.108%209.275M6.03%204.97%208%206.94l1.97-1.97a.749.749%200%200%201%201.275.326.75.75%200%200%201-.215.734L9.06%208l1.97%201.97a.749.749%200%200%201-.326%201.275.75.75%200%200%201-.734-.215L8%209.06l-1.97%201.97a.749.749%200%200%201-1.275-.326.75.75%200%200%201%20.215-.734L6.94%208%204.97%206.03a.75.75%200%200%201%20.018-1.042.75.75%200%200%201%201.042-.018%22/%3E%3C/svg%3E');--md-admonition-icon--danger:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M9.504.43a1.516%201.516%200%200%201%202.437%201.713L10.415%205.5h2.123c1.57%200%202.346%201.909%201.22%203.004l-7.34%207.142a1.25%201.25%200%200%201-.871.354h-.302a1.25%201.25%200%200%201-1.157-1.723L5.633%2010.5H3.462c-1.57%200-2.346-1.909-1.22-3.004zm1.047%201.074L3.286%208.571A.25.25%200%200%200%203.462%209H6.75a.75.75%200%200%201%20.694%201.034l-1.713%204.188%206.982-6.793A.25.25%200%200%200%2012.538%207H9.25a.75.75%200%200%201-.683-1.06l2.008-4.418.003-.006-.004-.009-.006-.006-.008-.001q-.005%200-.009.004%22/%3E%3C/svg%3E');--md-admonition-icon--bug:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M4.72.22a.75.75%200%200%201%201.06%200l1%20.999a3.5%203.5%200%200%201%202.441%200l.999-1a.748.748%200%200%201%201.265.332.75.75%200%200%201-.205.729l-.775.776c.616.63.995%201.493.995%202.444v.327q0%20.15-.025.292c.408.14.764.392%201.029.722l1.968-.787a.75.75%200%200%201%20.556%201.392L13%207.258V9h2.25a.75.75%200%200%201%200%201.5H13v.5q-.002.615-.141%201.186l2.17.868a.75.75%200%200%201-.557%201.392l-2.184-.873A5%205%200%200%201%208%2016a5%205%200%200%201-4.288-2.427l-2.183.873a.75.75%200%200%201-.558-1.392l2.17-.868A5%205%200%200%201%203%2011v-.5H.75a.75.75%200%200%201%200-1.5H3V7.258L.971%206.446a.75.75%200%200%201%20.558-1.392l1.967.787c.265-.33.62-.583%201.03-.722a1.7%201.7%200%200%201-.026-.292V4.5c0-.951.38-1.814.995-2.444L4.72%201.28a.75.75%200%200%201%200-1.06m.53%206.28a.75.75%200%200%200-.75.75V11a3.5%203.5%200%201%200%207%200V7.25a.75.75%200%200%200-.75-.75ZM6.173%205h3.654A.17.17%200%200%200%2010%204.827V4.5a2%202%200%201%200-4%200v.327c0%20.096.077.173.173.173%22/%3E%3C/svg%3E');--md-admonition-icon--example:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M5%205.782V2.5h-.25a.75.75%200%200%201%200-1.5h6.5a.75.75%200%200%201%200%201.5H11v3.282l3.666%205.76C15.619%2013.04%2014.543%2015%2012.767%2015H3.233c-1.776%200-2.852-1.96-1.899-3.458Zm-2.4%206.565a.75.75%200%200%200%20.633%201.153h9.534a.75.75%200%200%200%20.633-1.153L12.225%2010.5h-8.45ZM9.5%202.5h-3V6c0%20.143-.04.283-.117.403L4.73%209h6.54L9.617%206.403A.75.75%200%200%201%209.5%206Z%22/%3E%3C/svg%3E');--md-admonition-icon--quote:url('data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20d%3D%22M1.75%202.5h10.5a.75.75%200%200%201%200%201.5H1.75a.75.75%200%200%201%200-1.5m4%205h8.5a.75.75%200%200%201%200%201.5h-8.5a.75.75%200%200%201%200-1.5m0%205h8.5a.75.75%200%200%201%200%201.5h-8.5a.75.75%200%200%201%200-1.5M2.5%207.75v6a.75.75%200%200%201-1.5%200v-6a.75.75%200%200%201%201.5%200%22/%3E%3C/svg%3E');}</style>
+
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,300i,400,400i,700,700i%7CIBM+Plex+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"IBM Plex Sans";--md-code-font:"IBM Plex Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-V01MJ4R3SQ"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-V01MJ4R3SQ",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-V01MJ4R3SQ",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  <script>
+    (function () {
+      if (!/(^|\.)bradpenney\.io$/.test(window.location.hostname)) {
+        return;
+      }
+      
+        if (typeof __md_analytics !== "undefined") {
+          var consent = __md_get("__consent");
+          if (consent && consent.analytics) { __md_analytics(); }
+        }
+      
+    })();
+  </script>
+
+    
+    
+  
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Why Interference Happens: Harmonics, Overload, and Intermod - Exploring Radio" />
+<meta property="og:description" content="Why a ham transmitter shows up on a neighbour's TV or stereo: harmonics, splatter, key clicks, overload, desensitization, intermodulation, and audio rectification." />
+<meta property="og:image" content="https://radio.bradpenney.io/assets/images/social/why_interference_happens.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://radio.bradpenney.io/why_interference_happens/" />
+<meta property="twitter:card" content="summary_large_image" />
+<meta property="twitter:title" content="Why Interference Happens: Harmonics, Overload, and Intermod - Exploring Radio" />
+<meta property="twitter:description" content="Why a ham transmitter shows up on a neighbour's TV or stereo: harmonics, splatter, key clicks, overload, desensitization, intermodulation, and audio rectification." />
+<meta property="twitter:image" content="https://radio.bradpenney.io/assets/images/social/why_interference_happens.png" />
+</head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#why-interference-happens-harmonics-overload-and-intermod" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Exploring Radio" class="md-header__button md-logo" aria-label="Exploring Radio" data-md-component="logo">
+      
+  <img src="../images/exploring_radio.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Exploring Radio
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Why Interference Happens: Harmonics, Overload, and Intermod
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Exploring Radio" class="md-nav__button md-logo" aria-label="Exploring Radio" data-md-component="logo">
+      
+  <img src="../images/exploring_radio.png" alt="logo">
+
+    </a>
+    Exploring Radio
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../start_here/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start Here
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Licensed
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting Licensed
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting_licensed/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting_your_certificate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Your Certificate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../what_you_may_transmit/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What You May Transmit
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../what_you_may_say/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What You May Say
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../across_borders/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Across Borders
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../who_enforces_the_rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Who Enforces the Rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../antennas_and_neighbours/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Antennas and Neighbours
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Radio Fundamentals
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Radio Fundamentals
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../radio_fundamentals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../what_is_a_radio_wave/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What Is a Radio Wave?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decibels/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decibels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reactance_and_impedance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reactance and Impedance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../resonance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonance and Tuned Circuits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modulation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../transmitters_and_receivers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transmitters and Receivers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Antennas & Feedlines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Antennas & Feedlines
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../antennas_and_feedlines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../feedlines/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Feedlines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../swr_and_matching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SWR and Matching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dipoles_and_verticals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dipoles and Verticals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../beam_antennas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Beam Antennas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Propagation
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Propagation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../propagation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ground_and_line_of_sight/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ground Wave and Line of Sight
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ionosphere_and_skip/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Ionosphere and Skip
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sun_and_propagation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Sun and Propagation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On the Air
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    On the Air
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../on_the_air/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../amateurs_code/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Amateur's Code: Ethics on the Air
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../repeaters_and_simplex/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Repeaters and Simplex
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../making_a_voice_contact/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Making a Voice Contact
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../morse_and_q_codes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Morse Code and Q-Codes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../emergencies_on_the_air/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Emergencies on the Air
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logs_maps_and_time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logs, Maps, and Time
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Station & Safety
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Station & Safety
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../station_and_safety/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setting_up_a_station/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting Up a Station
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Why Interference Happens
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Why Interference Happens
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#idea-one-the-signal-is-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Idea One: The Signal Is Wrong
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Idea One: The Signal Is Wrong">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#harmonics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Harmonics
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#splatter-and-flat-topping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Splatter and Flat-Topping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-clicks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Clicks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#parasitic-oscillations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parasitic Oscillations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shielding-why-the-covers-stay-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shielding: Why the Covers Stay On
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#idea-two-the-signal-is-right-but-too-strong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Idea Two: The Signal Is Right, but Too Strong
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Idea Two: The Signal Is Right, but Too Strong">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#desensitization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Desensitization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#intermodulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intermodulation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#audio-rectification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audio Rectification
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-path-how-rf-gets-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Path: How RF Gets In
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-first-question-when-does-it-happen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The First Question: When Does It Happen?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-misconceptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Misconceptions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Practice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quick-recap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Recap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flashcards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flashcards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's Next
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further Reading
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../curing_interference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Curing Interference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practical Tools
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Practical Tools
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tools/flashcards/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Flashcards
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tools/ised_basic_anki_deck/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Exam Prep: The ISED Question Bank
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#idea-one-the-signal-is-wrong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Idea One: The Signal Is Wrong
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Idea One: The Signal Is Wrong">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#harmonics" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Harmonics
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#splatter-and-flat-topping" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Splatter and Flat-Topping
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#key-clicks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Clicks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#parasitic-oscillations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parasitic Oscillations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#shielding-why-the-covers-stay-on" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Shielding: Why the Covers Stay On
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#idea-two-the-signal-is-right-but-too-strong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Idea Two: The Signal Is Right, but Too Strong
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Idea Two: The Signal Is Right, but Too Strong">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#overload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Overload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#desensitization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Desensitization
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#intermodulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Intermodulation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#audio-rectification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Audio Rectification
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-path-how-rf-gets-in" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Path: How RF Gets In
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-first-question-when-does-it-happen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The First Question: When Does It Happen?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-misconceptions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Misconceptions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#practice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Practice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quick-recap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Recap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#flashcards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flashcards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What's Next
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-reading" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further Reading
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+  <nav class="md-path" aria-label="Navigation" >
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href=".." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../station_and_safety/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Station & Safety
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="why-interference-happens-harmonics-overload-and-intermod">Why Interference Happens: Harmonics, Overload, and Intermod<a class="headerlink" href="#why-interference-happens-harmonics-overload-and-intermod" title="Link to this section">🔗</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Beginner</p>
+<p>The first article in the <strong><a href="../station_and_safety/">Station &amp; Safety</a></strong> topic. Covers Basic exam section B-008 (Interference and Suppression), topics B-008-001, B-008-003 and B-008-004, and the audio rectification questions of B-008-002. Before this: <a href="https://electronics.bradpenney.io/diodes_and_leds/">Diodes and LEDs</a>, <a href="https://electronics.bradpenney.io/transistors/">Transistors</a>, <a href="../modulation/">Modulation</a>, and <a href="../transmitters_and_receivers/">Transmitters and Receivers</a>.</p>
+</div>
+<p>A transmitter that works perfectly can still put a buzz in a neighbour's speakers, lines across a television picture, or garbled voices on a frequency its owner never touched. Interference complaints are the most common way an amateur station comes to the attention of the neighbours, and nearly all of them come down to one of a handful of mechanisms.</p>
+<p>Every interference problem has three parts: a <strong>source</strong> (the transmitter), a <strong>path</strong> (the air, or the wires that carry RF, radio-frequency energy, from one to the other) and a <strong>victim</strong> (whatever misbehaves). This article asks one question of every case: which of the three is at fault? That answer decides where the fix goes, and the next article applies the fixes.</p>
+<ol>
+<li><strong>Idea One: the signal is wrong.</strong> The transmitter puts energy on frequencies it isn't using. The fault is at the source.</li>
+<li><strong>Idea Two: the signal is right, but too strong.</strong> A clean signal reaches equipment that can't ignore it. The fault is at the victim.</li>
+</ol>
+<figure>
+<p><img alt="Every interference problem has a source, the transmitter; a path, the air or the wires; and a victim, whatever misbehaves. Either the signal is wrong, energy on frequencies you are not using: spurious emissions such as harmonics and parasitic oscillations, and out-of-band emissions such as splatter and key clicks, together called unwanted emissions and fixed at the source. Or the signal is right but too strong, and the victim reacts to a clean signal it should ignore: overload, desensitization, intermodulation and audio rectification, fixed at the victim." src="../images/why_interference_happens/three_parts.svg" width="900" />
+  </p>
+<figcaption>Two families of fault, and each is fixed where it lives.</figcaption>
+</figure>
+<hr />
+<h2 id="idea-one-the-signal-is-wrong">Idea One: The Signal Is Wrong<a class="headerlink" href="#idea-one-the-signal-is-wrong" title="Link to this section">🔗</a></h2>
+<p>A transmitter is supposed to occupy only the frequencies its mode needs. The International Telecommunication Union (ITU) Radio Regulations call that the <strong>necessary bandwidth</strong>: "just sufficient to ensure the transmission of information at the rate and with the quality required." Anything outside it is an <strong>unwanted emission</strong>, and the regulations split those into two kinds by where they come from:</p>
+<ul>
+<li><strong>Out-of-band emissions</strong> sit "immediately outside the necessary bandwidth" and result "from the modulation process": the signal's own edges, spread too wide.</li>
+<li><strong>Spurious emissions</strong> are "outside the necessary bandwidth and the level of which may be reduced without affecting the corresponding transmission of information." They include harmonics, parasitic oscillations, and the products of mixing. A spurious emission carries nothing useful, so it can always be filtered out without losing anything.</li>
+</ul>
+<p>(The definitions are in Article 1 of the ITU Radio Regulations, reproduced word for word in the US <a href="https://www.ecfr.gov/current/title-47/part-2/section-2.1">47 CFR 2.1</a>, which is the easiest place to read them.)</p>
+<h3 id="harmonics">Harmonics<a class="headerlink" href="#harmonics" title="Link to this section">🔗</a></h3>
+<p><a href="../what_is_a_radio_wave/#two-words-for-comparing-waves">What Is a Radio Wave?</a> introduced harmonics as whole-number multiples of a frequency. Every amplifier makes some, because no amplifier is perfectly linear: wherever the output stops being an exact scaled copy of the input, new frequencies appear at two, three, four times the original. A transmitter's output filter is there to keep them tens of decibels below the signal, and it usually does.</p>
+<p>They become a problem in two ways. The filter can fail or be bypassed, or a stage can be <strong>overdriven</strong>: pushed with more input than it can handle, so it clips the tops of the waveform and the harmonics grow. Excessive drive to the power amplifier is the classic cause.</p>
+<figure>
+<p><img alt="A transmitter on 21.2 megahertz, in the 15 metre band, also produces weaker harmonics at whole-number multiples: 42.4, 63.6, 84.8 and 106.0 megahertz. The third harmonic falls in TV channel 3, 60 to 66 megahertz, the fourth in channel 6, 82 to 88 megahertz, and the fifth in the FM broadcast band, 88 to 108 megahertz. Bar heights are schematic: in a good transmitter each harmonic is tens of decibels down." src="../images/why_interference_happens/harmonics.svg" width="900" />
+  </p>
+<figcaption>The arithmetic that turns a 15 m signal into a channel 3 complaint.</figcaption>
+</figure>
+<p>The arithmetic is how you recognize one. A transmitter on the 15 m band (21.0–21.45 MHz) at 21.2 MHz has its third harmonic at 3 × 21.2 = 63.6 MHz, inside VHF television channel 3 (60–66 MHz). A complaint that names <strong>one or two channels, only while you're on one band</strong>, is the signature of a harmonic. Harmonics also land on other amateurs: a signal on 7.1 MHz has its second harmonic at 14.2 MHz and its third at 21.3 MHz, both inside amateur bands, where another station can hear you on a frequency you never tuned to.</p>
+<h3 id="splatter-and-flat-topping">Splatter and Flat-Topping<a class="headerlink" href="#splatter-and-flat-topping" title="Link to this section">🔗</a></h3>
+<p><a href="../modulation/#when-modulation-goes-wrong">Modulation</a> covers <strong>splatter</strong>: an overmodulated SSB (single sideband) signal that spreads into its neighbours. It's the textbook out-of-band emission. One more name for the same fault is worth knowing: <strong>flat-topping</strong>. A linear amplifier driven past its limit can't make its voice peaks any bigger, so it flattens them, and that clipping is exactly the non-linearity that spreads the signal. The usual cause is too much microphone gain, and the automatic level control (ALC) meter is the guide to setting it.</p>
+<h3 id="key-clicks">Key Clicks<a class="headerlink" href="#key-clicks" title="Link to this section">🔗</a></h3>
+<p>Morse code switches a carrier on and off. If it switches too abruptly, the signal splashes far beyond the few hundred hertz a CW (continuous wave, Morse) signal needs. The sharp edges are the problem: a fast change in amplitude is, in frequency terms, a wide spread of energy. A distant receiver hears it as a click on each dit and dah, far up and down the band.</p>
+<figure>
+<p><img alt="Key clicks. One 60 millisecond Morse dit keyed two ways: with hard 0.1 millisecond edges and with shaped 5 millisecond edges. The computed spectra show the shaped signal 70 decibels down at 500 hertz either side of the carrier, while the hard-keyed one is only 39 decibels down there and stays high out past 1.5 kilohertz. Same Morse, same power: the hard edges put energy hundreds of hertz either side." src="../images/why_interference_happens/key_clicks.svg" width="900" />
+  </p>
+<figcaption>Computed spectra of one dit at 20 words per minute: only the edges differ.</figcaption>
+</figure>
+<p>The cure is to round the edges. A transmitter's <strong>keying filter</strong> stretches each rise and fall to a few milliseconds, which costs nothing in readability and drops the energy 500 Hz away by about 30 dB in the figure. When a transmitter that used to be clean starts clicking, check the keying filter, and check the stages after it too: an amplifier driven into clipping squares the rounded edges off again.</p>
+<p>A second, separate kind of click stays local. The key's contacts make and break a circuit, and a small spark at the contacts radiates broadband noise that can be heard nearby. That one is a source fault too, cured at the key.</p>
+<h3 id="parasitic-oscillations">Parasitic Oscillations<a class="headerlink" href="#parasitic-oscillations" title="Link to this section">🔗</a></h3>
+<p>An amplifier is meant to amplify. Give it <strong>unwanted positive feedback</strong>, some of its output finding its way back to its input in the right phase, and it becomes an oscillator instead, generating a signal of its own. These <strong>parasitic oscillations</strong> can appear above or below the operating frequency (an HF, high-frequency, amplifier oscillating somewhere in VHF, very high frequency, is a common case), and they can be strong. Amplifiers carry small <strong>parasitic suppressors</strong>, a resistor and coil that soak up energy at the unwanted frequency, for exactly this reason.</p>
+<h3 id="shielding-why-the-covers-stay-on">Shielding: Why the Covers Stay On<a class="headerlink" href="#shielding-why-the-covers-stay-on" title="Link to this section">🔗</a></h3>
+<p>A transmitter's metal case is part of its filtering. Inside, oscillators, mixers, and multipliers generate all kinds of frequencies on their way to the one you want, and the output filter only cleans what goes out the antenna connector. Take the cover off and those internal signals radiate directly, as spurious emissions, before any filter can touch them. The same goes for a handheld whose shielding is damaged: another station complaining that you're interfering <em>near</em> your frequency points at spurious emissions.</p>
+<div class="admonition danger">
+<p class="admonition-title">Covers Stay On, Power Stays Off</p>
+<p>The case also stands between you and the voltages inside. A solid-state 100 W transceiver runs from 13.8 V but can deliver an RF burn from its output stage; a vacuum-tube linear amplifier runs its tubes at thousands of volts, enough to kill. Its filter capacitors can hold that charge long after the power switch is off. Never operate with a cover removed, and leave the inside of tube equipment to someone trained to discharge it safely.</p>
+</div>
+<p>Every fault in this section lives inside the transmitter, so every cure does too. The second family is different: the transmitter is clean, and it's still the cause.</p>
+<hr />
+<h2 id="idea-two-the-signal-is-right-but-too-strong">Idea Two: The Signal Is Right, but Too Strong<a class="headerlink" href="#idea-two-the-signal-is-right-but-too-strong" title="Link to this section">🔗</a></h2>
+<p>A clean signal can still cause trouble if it arrives strongly enough. Field strength falls off with distance: the power spreads over an ever larger sphere, so the power per square metre falls with the square of the distance (the <strong>inverse-square law</strong>), and the field strength in volts per metre falls in direct proportion to it. Double the distance and the field halves, 6 dB less. Next door, a neighbour's electronics may sit in a field thousands of times stronger than anything they were designed for.</p>
+<figure>
+<p><img alt="Field strength from 100 watts into a half-wave dipole, falling with distance: about 7.0 volts per metre at 10 metres and 3.5 at 20 metres; doubling the distance halves the field, 6 decibels less. It drops below 1.83 volts per metre, EMCAB-2's criterion for broadcast receivers, at about 38 metres. The curve is a far-field estimate, rough within a wavelength or so, 21 metres on the 20 metre band." src="../images/why_interference_happens/field_strength.svg" width="900" />
+  </p>
+<figcaption>100 W at a neighbour's distance is a strong field by any receiver's standard.</figcaption>
+</figure>
+<p>A rough number makes the point. In the far field, the field strength from an antenna is about</p>
+<div class="arithmatex">\[
+E \approx \frac{\sqrt{30\,P\,G}}{d}
+\]</div>
+<p>with <em>E</em> in volts per metre, <em>P</em> the power in watts, <em>G</em> the antenna's gain as a plain ratio over an isotropic antenna (1.64 for a half-wave dipole, its 2.15 dBi), and <em>d</em> the distance in metres. For 100 W into a dipole, the top works out to the square root of 4,920, about 70.1, so the field is about 7.0 V/m at 10 m and 3.5 V/m at 20 m. Innovation, Science and Economic Development Canada (ISED) uses <strong>1.83 V/m</strong> as the line for broadcast receivers in its Electromagnetic Compatibility Advisory Bulletin EMCAB-2, covered in <a href="../antennas_and_neighbours/#interference-complaints-emcab-2">Antennas and Neighbours</a>; this station crosses it at about 38 m. The formula is only an estimate closer than a wavelength or so, but no correction turns a neighbour's house into a weak-signal location.</p>
+<p>What a strong signal does depends on where it gets in.</p>
+<h3 id="overload">Overload<a class="headerlink" href="#overload" title="Link to this section">🔗</a></h3>
+<p>A receiver's first stages, its <strong>front end</strong>, are built to handle microvolts. A strong signal nearby, even one far from the frequency the receiver is tuned to, can push the first amplifier or mixer out of its linear range, and then the receiver behaves badly across the board. This is <strong>fundamental overload</strong>: the transmitter's own, intended signal, too strong for the victim.</p>
+<p>Its signature is that it doesn't care about frequency. Change bands, and the television still shows lines; the interference follows you to every band you use. Contrast that with a harmonic, which hits one channel from one band.</p>
+<h3 id="desensitization">Desensitization<a class="headerlink" href="#desensitization" title="Link to this section">🔗</a></h3>
+<p><strong>Desensitization</strong> ("desense") is overload's quieter form. A strong signal near the receiver's frequency makes the receiver turn its gain down, through its automatic gain control (AGC) or by compressing its front end, and every weak signal disappears along with it. Nothing new is heard; things just go quiet.</p>
+<p>Two stations operating near each other on the same band show it best. At a club field day, a CW station and an SSB station on the same band a few metres apart will desense each other's receivers every time either transmits. Two mobile stations talking through a repeater can lose each other the same way as they pull up side by side: each one's transmitter is now strong enough at the other's receiver to swamp it.</p>
+<h3 id="intermodulation">Intermodulation<a class="headerlink" href="#intermodulation" title="Link to this section">🔗</a></h3>
+<p>When a device isn't linear, two signals going in don't just come out louder. They <strong>mix</strong>, producing new frequencies at their sums and differences, the same process a <a href="../transmitters_and_receivers/#idea-two-the-superheterodyne-receiver">superheterodyne's mixer</a> uses on purpose. <strong>Intermodulation</strong> ("intermod") is that mixing happening where nobody wants it.</p>
+<p>The troublesome products are usually the <strong>third-order</strong> ones, at twice one frequency minus the other: 2f1 − f2 and 2f2 − f1. They land close to the original signals, often right where a receiver is listening.</p>
+<figure>
+<p><img alt="Intermodulation. Two strong land-mobile transmitters nearby, at 152.48 and 158.70 megahertz, mix in a receiver pushed out of its linear range. The third-order products land at twice f1 minus f2, 146.26 megahertz, inside the 2 metre band, 144 to 148 megahertz, and at twice f2 minus f1, 164.92 megahertz. Neither station sent the 146.26 megahertz signal." src="../images/why_interference_happens/intermod.svg" width="900" />
+  </p>
+<figcaption>2 × 152.48 − 158.70 = 146.26 MHz: a signal neither station sent, in the middle of 2 m.</figcaption>
+</figure>
+<p>Two land-mobile transmitters at 152.48 MHz and 158.70 MHz are both outside the 2 m amateur band (144–148 MHz, RBR-4 Schedule I). Mixed in an overloaded receiver, they produce 2 × 152.48 − 158.70 = 146.26 MHz, right in the band. What you hear is a jumble of both stations' audio, with their different modulations, on a frequency neither of them uses. It often starts the day a handheld is connected to a big outside antenna: the antenna's gain delivers both signals strongly enough to overload a front end that coped with its rubber duck.</p>
+<p>The mixing doesn't have to happen in a receiver at all. A corroded joint in a fence, a gutter, or a tower acts as a crude diode, and two strong signals reaching it can mix there and re-radiate the product. Hams call it the "rusty bolt effect"; it's intermodulation outside the radio.</p>
+<h3 id="audio-rectification">Audio Rectification<a class="headerlink" href="#audio-rectification" title="Link to this section">🔗</a></h3>
+<p>Some victims have no radio in them at all. A stereo amplifier, a public address system, a telephone, or a set of computer speakers can still reproduce an amateur's transmission, because every transistor and diode contains a <strong>junction</strong>, and a junction is a <a href="https://electronics.bradpenney.io/diodes_and_leds/">diode</a>. RF picked up by a speaker lead or a microphone cable reaches the first junction it meets, which <strong>rectifies</strong> it: it passes the RF one way more than the other and recovers the signal's envelope, the same job a crystal radio's detector does.</p>
+<figure>
+<p><img alt="Audio rectification. RF picked up by a speaker or microphone lead reaches a semiconductor junction, which detects its envelope. SSB voice, whose envelope follows the speech, comes out as distorted, muffled speech. CW, a carrier switched on and off, comes out as clicks or a hum in time with the keying. FM has a constant envelope, so it gives a thump at key-up and key-down and little else. The volume control can't help when the RF gets in after it, at the power amplifier." src="../images/why_interference_happens/rectification.svg" width="900" />
+  </p>
+<figcaption>What comes out depends on the envelope, which depends on the mode.</figcaption>
+</figure>
+<p>What the victim hears depends on the mode:</p>
+<ul>
+<li><strong>SSB</strong> has an envelope that follows the speech, so out comes <strong>distorted, muffled speech</strong>.</li>
+<li><strong>CW</strong> is a carrier switched on and off, so out comes <strong>on-and-off clicking or humming</strong> in time with the Morse.</li>
+<li><strong>FM</strong> (frequency modulation) has a constant envelope. Rectified, it's a steady DC (direct current) shift that a speaker doesn't reproduce, so it's heard mostly as a thump when the transmitter keys up and down.</li>
+</ul>
+<p>Two clues identify it. The transmission is heard in a device with <strong>no RF circuitry at all</strong>, or heard <strong>across the whole dial</strong> of a radio receiver, because it isn't being received through the tuner. And turning the volume down doesn't help when the RF enters after the volume control, typically at the power amplifier through the speaker leads.</p>
+<p>The leads are the reason. A pair of speaker wires several metres long is an antenna: a few metres is a sizeable fraction of a wavelength at HF (a quarter wave on the 10 m band is about 2.6 m). The way RF travels on those wires decides what will stop it, and that's where the cures begin.</p>
+<hr />
+<h2 id="the-path-how-rf-gets-in">The Path: How RF Gets In<a class="headerlink" href="#the-path-how-rf-gets-in" title="Link to this section">🔗</a></h2>
+<p>Between source and victim, RF takes one of two routes:</p>
+<ul>
+<li><strong>Radiated:</strong> through the air, straight into the victim's antenna, its circuit boards, or its leads acting as antennas.</li>
+<li><strong>Conducted:</strong> along a wire. A signal picked up on one cable travels into the equipment it plugs into, and the AC (alternating current) power wiring carries RF from room to room.</li>
+</ul>
+<p>On cables, RF travels in two ways that the cures treat differently. <strong>Differential mode</strong> is the normal way signals travel on a pair: equal and opposite currents on the two conductors. <strong>Common mode</strong> is the same current flowing the same direction on every conductor at once, the whole cable acting as one wire. <a href="../feedlines/#balanced-and-unbalanced-the-balun">Feedlines</a> met common mode on the outside of a coax shield. Pickup on speaker leads, telephone cords, and power cords is mostly common mode, which is why a ferrite choke around the whole cable, as in <a href="../reactance_and_impedance/#putting-reactance-to-work-chokes-and-bypass-capacitors">Reactance and Impedance</a>, so often works.</p>
+<hr />
+<h2 id="the-first-question-when-does-it-happen">The First Question: When Does It Happen?<a class="headerlink" href="#the-first-question-when-does-it-happen" title="Link to this section">🔗</a></h2>
+<p>Every mechanism in this article leaves a different fingerprint, and the fastest way to tell them apart is to ask when the interference happens. It's the question to ask before touching anything, because its answer says whether to work on your own station or on the victim.</p>
+<figure>
+<p><img alt="The first diagnostic question: when does it happen? If it happens whenever you transmit on every band, it is overload or audio rectification: the victim is too sensitive, so fix it there. On one band and one channel only: a harmonic or spurious emission, so the transmitter is at fault. Near another station on the same band: desensitization, cured by distance and filtering at both ends. As a blend of other signals: intermodulation, cured by a filter ahead of the receiver." src="../images/why_interference_happens/first_question.svg" width="900" />
+  </p>
+<figcaption>The pattern of the complaint points to the mechanism, and the mechanism to the fix.</figcaption>
+</figure>
+<p>That's the opening puzzle answered. A neighbour's television shows lines whenever you transmit, on any band: overload, a victim problem, and a high-pass filter at the TV is the first thing to try. The lines appear on channel 3 only while you're on 15 m: a harmonic, a source problem, and the filter belongs at your transmitter.</p>
+<hr />
+<h2 id="common-misconceptions">Common Misconceptions<a class="headerlink" href="#common-misconceptions" title="Link to this section">🔗</a></h2>
+<ul>
+<li><strong>"If my signal is clean, interference isn't my concern."</strong> A clean signal still causes overload and audio rectification. The fix may belong at the victim, but the conversation with the neighbour is still yours.</li>
+<li><strong>"Interference on every band means my transmitter is dirty."</strong> The opposite: interference that follows you from band to band points at the victim's overload. A dirty transmitter usually shows on specific frequencies.</li>
+<li><strong>"Harmonics are a sign of a broken transmitter."</strong> Every transmitter makes them. A working one keeps them far enough down not to matter.</li>
+<li><strong>"Intermod is someone else transmitting on my frequency."</strong> No one is on that frequency. The signal is made in the receiver, or in a rusty joint, from two strong signals elsewhere.</li>
+<li><strong>"Equipment with no radio in it can't pick up radio."</strong> Any junction is a detector, and any long lead is an antenna.</li>
+</ul>
+<hr />
+<h2 id="practice">Practice<a class="headerlink" href="#practice" title="Link to this section">🔗</a></h2>
+<details class="question">
+<summary>1. Which Channel?</summary>
+<p>You're transmitting on 28.4 MHz. Which harmonic might show up in TV channel 2 (54–60 MHz), and at what frequency?</p>
+<details class="tip">
+<summary>Solution</summary>
+<p><strong>The second harmonic, 56.8 MHz</strong>: 2 × 28.4 = 56.8 MHz, inside 54–60 MHz.</p>
+</details>
+</details>
+<details class="question">
+<summary>2. Every Band</summary>
+<p>A neighbour's stereo buzzes whenever you transmit, and switching from 40 m to 20 m to 15 m makes no difference. Source fault or victim fault? Which mechanism?</p>
+<details class="tip">
+<summary>Solution</summary>
+<p><strong>A victim fault.</strong> Interference that follows you to every band isn't a harmonic. In an audio system with no tuner, it's <strong>audio rectification</strong>; in a receiver or television, <strong>overload</strong>.</p>
+</details>
+</details>
+<details class="question">
+<summary>3. The Third Signal</summary>
+<p>Strong transmitters at 145.40 MHz and 146.10 MHz are both near your receiver. Where are the two third-order intermodulation products?</p>
+<details class="tip">
+<summary>Solution</summary>
+<p>2 × 145.40 − 146.10 = <strong>144.70 MHz</strong>, and 2 × 146.10 − 145.40 = <strong>146.80 MHz</strong>. Both are in the 2 m band, which is why intermod is so often heard on amateur frequencies.</p>
+</details>
+</details>
+<details class="question">
+<summary>4. Twice as Far</summary>
+<p>Moving an antenna from 15 m to 30 m away from a neighbour's house: what happens to the field strength there, in volts per metre and in decibels?</p>
+<details class="tip">
+<summary>Solution</summary>
+<p>It <strong>halves</strong>, 6 dB less. Field strength falls in proportion to distance (power density with its square), so doubling the distance halves the field.</p>
+</details>
+</details>
+<details class="question">
+<summary>5. The Clicks</summary>
+<p>A distant station reports clicks far either side of your CW signal, and your keying filter checks out fine. Where do you look next, and why?</p>
+<details class="tip">
+<summary>Solution</summary>
+<p><strong>The stages after the keying filter.</strong> An overdriven or clipping amplifier squares the shaped edges off again, and sharp edges are what spread the signal.</p>
+</details>
+</details>
+<details class="question">
+<summary>6. Field Day</summary>
+<p>Two stations at a field day are both on 20 m, one on CW and one on SSB, a few metres apart. The SSB operator loses weak stations every time the CW station keys. What's happening, and is either transmitter at fault?</p>
+<details class="tip">
+<summary>Solution</summary>
+<p><strong>Desensitization.</strong> The CW signal is so strong at the SSB receiver that it cuts the receiver's gain. Neither transmitter needs to be dirty; the fix is distance and filtering.</p>
+</details>
+</details>
+<hr />
+<h2 id="quick-recap">Quick Recap<a class="headerlink" href="#quick-recap" title="Link to this section">🔗</a></h2>
+<div class="grid cards two-col">
+<ul>
+<li>
+<p><strong>Source, path, victim</strong></p>
+<hr />
+<p>Every interference problem has all three. Decide which is at fault before fixing anything.</p>
+</li>
+<li>
+<p><strong>Unwanted emissions</strong></p>
+<hr />
+<p>Out-of-band (from the modulation: splatter, key clicks) and spurious (harmonics, parasitics, mixing products). Fixed at the transmitter.</p>
+</li>
+<li>
+<p><strong>Harmonics</strong></p>
+<hr />
+<p>Multiples of the operating frequency, grown by overdriven stages. One channel, one band: suspect a harmonic.</p>
+</li>
+<li>
+<p><strong>Overload and desense</strong></p>
+<hr />
+<p>A clean signal too strong for the receiver's front end. Overload follows you to every band; desense makes weak signals vanish.</p>
+</li>
+<li>
+<p><strong>Intermodulation</strong></p>
+<hr />
+<p>Two strong signals mix in a non-linear device, often at 2f1 − f2, producing a signal neither sent.</p>
+</li>
+<li>
+<p><strong>On the exam</strong></p>
+<hr />
+<p>Overload: a very strong signal, interference on every band, a high-pass filter at the TV first. Desense: field day stations on one band, mobiles side by side. Intermod: signals mixing in a non-linear device, mixed modulations heard on your frequency, a filter at the receiver. Audio rectification: no RF parts, heard regardless of volume or across the dial; SSB distorted speech, CW clicking or humming; speaker leads act as antennas. Harmonics: multiples of the fundamental (15 m on channel 3, 7.125 MHz heard on 21.375 MHz, 56 MHz from 10 m), from overdriven stages. Out-of-band: just outside the necessary bandwidth; splatter from overmodulation; flat-topping from too much mic gain. Spurious: outside the band, more with covers off. Key clicks: too-sharp rise and decay; check the keying filter and later stages. Parasitics: unwanted positive feedback, above or below the operating frequency.</p>
+</li>
+</ul>
+</div>
+<hr />
+<!-- Generated by exploring-toolkit from anki/articles/why_interference_happens.py. Edit the card source, not this file. -->
+<h2 id="flashcards">Flashcards<a class="headerlink" href="#flashcards" title="Link to this section">🔗</a></h2>
+<div class="anki-block">
+<p>Source, path, and victim; harmonics, splatter, key clicks, and parasitics; overload, desensitization, intermodulation, and audio rectification.</p>
+<p><a class="md-button md-button--primary" download="download" href="../downloads/why_interference_happens.apkg"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.19 2.25c-.26 0-.52.06-.77.15L3.06 5.45a1.994 1.994 0 0 0-1.09 2.6L6.93 20a2 2 0 0 0 1.81 1.25c.26 0 .53-.03.79-.15l7.37-3.05a2.02 2.02 0 0 0 1.23-1.8c.01-.25-.04-.54-.13-.8L13 3.5a1.95 1.95 0 0 0-1.81-1.25m3.48 0 3.45 8.35V4.25a2 2 0 0 0-2-2m4.01 1.54v9.03l2.43-5.86a1.99 1.99 0 0 0-1.09-2.6m-10.28-.14 4.98 12.02-7.39 3.06L3.8 7.29"/></svg></span> Add 14 cards to Anki</a></p>
+<p>11 concept cards and 3 practice problems. They join your <em>Exploring Radio</em> deck under <em>Station &amp; Safety</em>, beside the cards from any other article you've added. <a href="../tools/flashcards/">How the flashcards work</a></p>
+</div>
+<hr />
+<h2 id="whats-next">What's Next<a class="headerlink" href="#whats-next" title="Link to this section">🔗</a></h2>
+<p>Knowing where the fault lives is half the job. <a href="../curing_interference/">Curing Interference</a> puts the fixes in place: low-pass filters at the transmitter, high-pass and band-pass filters at the victim, ferrite chokes on leads, and the step-by-step way to work through a complaint with a neighbour.</p>
+<hr />
+<h2 id="further-reading">Further Reading<a class="headerlink" href="#further-reading" title="Link to this section">🔗</a></h2>
+<p><strong>Regulations</strong></p>
+<ul>
+<li><a href="https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/electromagnetic-compatibility-advisory-bulletins-emcab/emcab-2-criteria-resolution-immunity-complaints-involving-fundamental-emissions-radiocommunications">EMCAB-2</a> — ISED's field-strength criteria for deciding who fixes an immunity complaint</li>
+<li><a href="https://www.ecfr.gov/current/title-47/part-2/section-2.1">47 CFR 2.1</a> — the ITU Radio Regulations' definitions of necessary bandwidth, out-of-band, spurious, and unwanted emissions, reproduced verbatim</li>
+</ul>
+<p><strong>Related Articles</strong></p>
+<ul>
+<li><a href="../antennas_and_neighbours/">Antennas and Neighbours</a> — EMCAB-2 in detail, and the rules for siting an antenna</li>
+<li><a href="../modulation/">Modulation</a> — splatter, chirp, and overdeviation</li>
+<li><a href="../transmitters_and_receivers/">Transmitters and Receivers</a> — the front end, the mixer, and AGC that overload and desense act on</li>
+<li><a href="../feedlines/">Feedlines</a> — common-mode current and the choke balun</li>
+</ul>
+<p><strong>On Exploring Electronics</strong></p>
+<ul>
+<li><a href="https://electronics.bradpenney.io/diodes_and_leds/">Diodes and LEDs</a> — the junction that rectifies RF in audio equipment</li>
+<li><a href="https://electronics.bradpenney.io/transistors/">Transistors</a> — linear amplification, and the clipping that makes harmonics</li>
+</ul>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-coffee">
+      <a
+        href="https://buymeacoffee.com/brad.penney"
+        target="_blank"
+        rel="noopener"
+        class="md-footer-coffee__link"
+      >
+        <span>Enjoying this? Buy me a coffee</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M2 21h18v-2H2M20 8h-2V5h2m0-2H4v10a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4v-3h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2"/></svg>
+      </a>
+    </div>
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; Brad Penney — <a href="#__consent">Change cookie settings</a>
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/bradpenney" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://linkedin.com/in/bradpenney" target="_blank" rel="noopener" title="linkedin.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://bradpenney.io" target="_blank" rel="noopener" title="bradpenney.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
+    </a>
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://radio.bradpenney.io/feed_rss_created.xml" target="_blank" rel="noopener" title="radio.bradpenney.io" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M0 64c0-17.7 14.3-32 32-32 229.8 0 416 186.2 416 416 0 17.7-14.3 32-32 32s-32-14.3-32-32C384 253.6 226.4 96 32 96 14.3 96 0 81.7 0 64m0 352a64 64 0 1 1 128 0 64 64 0 1 1-128 0m32-256c159.1 0 288 128.9 288 288 0 17.7-14.3 32-32 32s-32-14.3-32-32c0-123.7-100.3-224-224-224-17.7 0-32-14.3-32-32s14.3-32 32-32"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+      <div class="md-consent" data-md-component="consent" id="__consent" hidden>
+        <div class="md-consent__overlay"></div>
+        <aside class="md-consent__inner">
+          <form class="md-consent__form md-grid md-typeset" name="consent">
+            
+
+
+
+<h4>Cookie consent</h4>
+<p>We use cookies to measure how effective our content is and whether you find what you're looking for. With your consent, you help make these learning sites better. You can change your choice at any time.</p>
+<input class="md-toggle" type="checkbox" id="__settings" >
+<div class="md-consent__settings">
+  <ul class="task-list">
+    
+    
+    
+      
+    
+    
+      
+        
+  
+  
+    
+    
+  
+  <li class="task-list-item">
+    <label class="task-list-control">
+      <input type="checkbox" name="analytics" >
+      <span class="task-list-indicator"></span>
+      Google Analytics
+    </label>
+  </li>
+
+      
+    
+  </ul>
+</div>
+<div class="md-consent__controls">
+  
+    
+      <button class="md-button md-button--primary">Accept</button>
+    
+    
+    
+  
+    
+    
+      <button type="reset" class="md-button md-button--primary">Reject</button>
+    
+    
+  
+    
+    
+    
+      <label class="md-button" for="__settings">Manage settings</label>
+    
+  
+</div>
+          </form>
+        </aside>
+      </div>
+      <script>var consent=__md_get("__consent");if(consent)for(var input of document.forms.consent.elements)input.name&&(input.checked=consent[input.name]||!1);else"file:"!==location.protocol&&setTimeout((function(){document.querySelector("[data-md-component=consent]").hidden=!1}),250);var form=document.forms.consent;for(var action of["submit","reset"])form.addEventListener(action,(function(e){if(e.preventDefault(),"reset"===e.type)for(var n of document.forms.consent.elements)n.name&&(n.checked=!1);__md_set("__consent",Object.fromEntries(Array.from(new FormData(form).keys()).map((function(e){return[e,!0]})))),location.hash="",location.reload()}))</script>
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["content.code.annotate", "content.code.copy", "content.tabs.link", "content.code.highlight", "content.tooltips", "content.code.mermaid", "navigation.path"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

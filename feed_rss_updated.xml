@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<?xml-stylesheet type="text/xsl" href="rss.xsl"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    
+    <title>Exploring Radio</title>
+    <description>Amateur radio from first principles — the Canadian certificate exam, antennas, propagation, and getting on the air. Real numbers, no prior knowledge assumed.</description>
+    <link>https://radio.bradpenney.io/</link>
+    <atom:link href="https://radio.bradpenney.io/feed_rss_updated.xml" rel="self" type="application/rss+xml" />
+
+    
+    <managingEditor>Brad Penney</managingEditor>
+    
+    <language>en</language>
+
+    
+    <pubDate>Wed, 09 Dec 2026 01:48:15 -0000</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:48:15 -0000</lastBuildDate>
+    <ttl>1440</ttl>
+
+    
+    <generator>MkDocs RSS plugin - v1.19.0</generator>
+
+    
+    
+    <image>
+      <url>https://radio.bradpenney.io/images/exploring_radio.png</url>
+      <title>Exploring Radio</title>
+      <link>https://radio.bradpenney.io/</link>
+    </image>
+    
+
+    
+    
+    <item>
+      <title>Home</title>
+      
+      
+      
+      
+        
+      
+      <description>Amateur radio from first principles — the Canadian certificate exam, antennas, propagation, and getting on the air. Real numbers, no prior knowledge assumed.</description>
+      <link>https://radio.bradpenney.io/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Across Borders</title>
+      
+      
+      
+      
+        
+      
+      <description>The international rules for Canadian amateurs: the ITU Radio Regulations and regions, third-party traffic, visitors operating in Canada, and operating in the US, CEPT and IARP countries.</description>
+      <link>https://radio.bradpenney.io/across_borders/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/across_borders/</guid>
+      
+    </item>
+    
+    <item>
+      <title>The Amateur&#39;s Code: Ethics on the Air</title>
+      
+      
+      
+      
+        
+      
+      <description>The two short codes of conduct that shape amateur radio: Canada&#39;s Code of Ethics for Amateur Radio Operators (1997) and The Radio Amateur&#39;s Code (1928), and what they look like on the air.</description>
+      <link>https://radio.bradpenney.io/amateurs_code/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/amateurs_code/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Overview</title>
+      
+      
+      
+      
+        
+      
+      <description>The Antennas &amp; Feedlines articles in reading order: coax and ladder line, loss, baluns, standing wave ratio, and matching a radio to its antenna.</description>
+      <link>https://radio.bradpenney.io/antennas_and_feedlines/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/antennas_and_feedlines/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Antennas and Neighbours</title>
+      
+      
+      
+      
+        
+      
+      <description>The Canadian rules for putting up an amateur antenna (CPC-2-0-03), keeping RF exposure within Safety Code 6, and deciding interference complaints with EMCAB-2.</description>
+      <link>https://radio.bradpenney.io/antennas_and_neighbours/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/antennas_and_neighbours/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Beam Antennas</title>
+      
+      
+      
+      
+        
+      
+      <description>How parasitic elements turn a dipole into a directional Yagi, what sets gain and front-to-back ratio, the lengths of reflectors and directors, and quad and delta loop antennas.</description>
+      <link>https://radio.bradpenney.io/beam_antennas/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/beam_antennas/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Curing Interference</title>
+      
+      
+      
+      
+        
+      
+      <description>How hams cure interference: low-pass, high-pass, band-pass and notch filters, ferrite chokes, quarter-wave stubs, and working a complaint through with a neighbour and ISED.</description>
+      <link>https://radio.bradpenney.io/curing_interference/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/curing_interference/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Decibels</title>
+      
+      
+      
+      
+        
+      
+      <description>Why radio measures gain and loss in decibels: 3 dB doubles power, 10 dB multiplies it by ten, chains of gains and losses add, an S-unit is 6 dB, and antenna gain is quoted in dBi or dBd.</description>
+      <link>https://radio.bradpenney.io/decibels/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/decibels/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Dipoles and Verticals</title>
+      
+      
+      
+      
+        
+      
+      <description>The two basic amateur antennas: half-wave dipoles (143 ÷ MHz) and quarter-wave verticals (71.3 ÷ MHz), their radiation patterns and feed impedances, polarization, radials, loading coils, and traps.</description>
+      <link>https://radio.bradpenney.io/dipoles_and_verticals/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/dipoles_and_verticals/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Emergencies on the Air</title>
+      
+      
+      
+      
+        
+      
+      <description>How amateurs handle emergencies on the air: MAYDAY and SOS, the priority of distress and urgent traffic, what to do when you hear a distress call, breaking into a repeater, and operating without grid power.</description>
+      <link>https://radio.bradpenney.io/emergencies_on_the_air/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/emergencies_on_the_air/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Feedlines</title>
+      
+      
+      
+      
+        
+      
+      <description>How the cable between a radio and its antenna works: characteristic impedance, coax versus open-wire line, velocity factor, loss in dB per length, connectors, and why a dipole needs a balun.</description>
+      <link>https://radio.bradpenney.io/feedlines/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/feedlines/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Overview</title>
+      
+      
+      
+      
+        
+      
+      <description>The Getting Licensed articles in reading order: how to get your Canadian amateur radio certificate, then exactly what it lets you transmit under RBR-4.</description>
+      <link>https://radio.bradpenney.io/getting_licensed/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/getting_licensed/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Getting Your Certificate</title>
+      
+      
+      
+      
+        
+      
+      <description>How to get a ham radio licence in Canada: the Basic Qualification exam, what 70% and 80% unlock, finding an examiner, fees, and your call sign. Sourced from ISED.</description>
+      <link>https://radio.bradpenney.io/getting_your_certificate/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/getting_your_certificate/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Ground Wave and Line of Sight</title>
+      
+      
+      
+      
+        
+      
+      <description>How radio signals travel without the ionosphere: ground wave on the low HF bands, line of sight on VHF and UHF, the radio horizon, tropospheric ducting and scatter, and multipath fading.</description>
+      <link>https://radio.bradpenney.io/ground_and_line_of_sight/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/ground_and_line_of_sight/</guid>
+      
+    </item>
+    
+    <item>
+      <title>The Ionosphere and Skip</title>
+      
+      
+      
+      
+        
+      
+      <description>How the sun builds the ionosphere&#39;s D, E, and F regions, why HF signals skip thousands of kilometres, what the skip zone, critical frequency, and maximum usable frequency are, and why signals fade.</description>
+      <link>https://radio.bradpenney.io/ionosphere_and_skip/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/ionosphere_and_skip/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Logs, Maps, and Time</title>
+      
+      
+      
+      
+        
+      
+      <description>The paperwork of amateur radio: logbooks and QSL cards, azimuthal maps and long-path bearings, Maidenhead grid locators, UTC, and the NRC&#39;s CHU time signals from Ottawa.</description>
+      <link>https://radio.bradpenney.io/logs_maps_and_time/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/logs_maps_and_time/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Making a Voice Contact</title>
+      
+      
+      
+      
+        
+      
+      <description>How a voice contact works on the amateur bands: listening first, the ITU phonetic alphabet, calling and answering CQ, sideband conventions, nets, spacing, and RST signal reports.</description>
+      <link>https://radio.bradpenney.io/making_a_voice_contact/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/making_a_voice_contact/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Modulation</title>
+      
+      
+      
+      
+        
+      
+      <description>How a radio carrier carries Morse, voice, and data: CW, AM, single sideband, and FM compared, why each takes the bandwidth it does, and what splatter, chirp, and overdeviation are.</description>
+      <link>https://radio.bradpenney.io/modulation/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/modulation/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Morse Code and Q-Codes</title>
+      
+      
+      
+      
+        
+      
+      <description>How a Morse code (CW) contact works: dot-and-dash timing from ITU-R M.1677-1, calling and answering CQ, DE, K, R, 73, full break-in, and the Q-codes on the Basic exam.</description>
+      <link>https://radio.bradpenney.io/morse_and_q_codes/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/morse_and_q_codes/</guid>
+      
+    </item>
+    
+    <item>
+      <title>Overview</title>
+      
+      
+      
+      
+        
+      
+      <description>The On the Air articles in reading order: the amateur&#39;s codes of conduct, then repeaters, simplex, and the operating practices of the Basic exam&#39;s section B-002.</description>
+      <link>https://radio.bradpenney.io/on_the_air/</link>
+      <pubDate>Wed, 09 Dec 2026 01:47:12 -0400</pubDate>
+      <source url="https://radio.bradpenney.io/feed_rss_updated.xml">Exploring Radio</source>
+      
+      <guid isPermaLink="true">https://radio.bradpenney.io/on_the_air/</guid>
+      
+    </item>
+    
+  </channel>
+</rss>

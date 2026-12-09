@@ -1,0 +1,236 @@
+{
+    "version": "https://jsonfeed.org/version/1.1",
+    "title": "Exploring Radio",
+    "home_page_url": "https://radio.bradpenney.io/",
+    "feed_url": "https://radio.bradpenney.io/feed_json_created.json",
+    "description": "Amateur radio from first principles \u2014 the Canadian certificate exam, antennas, propagation, and getting on the air. Real numbers, no prior knowledge assumed.",
+    "icon": "https://radio.bradpenney.io/images/exploring_radio.png",
+    "authors": [
+        {
+            "name": "Brad Penney"
+        }
+    ],
+    "language": "en",
+    "items": [
+        {
+            "id": "https://radio.bradpenney.io/setting_up_a_station/",
+            "url": "https://radio.bradpenney.io/setting_up_a_station/",
+            "title": "Setting Up a Station",
+            "content_html": "How a ham HF station fits together: low-pass filter, SWR meter, tuner, antenna switch, dummy load, plus mics, speech processors, VOX, keyers, noise blankers.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-12-08T10:00:00-04:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/station_and_safety/",
+            "url": "https://radio.bradpenney.io/station_and_safety/",
+            "title": "Overview",
+            "content_html": "Station & Safety in reading order: how an HF station fits together, why transmitters cause interference, and how to cure it with filters and ferrites.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-12-07T16:30:00-04:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/curing_interference/",
+            "url": "https://radio.bradpenney.io/curing_interference/",
+            "title": "Curing Interference",
+            "content_html": "How hams cure interference: low-pass, high-pass, band-pass and notch filters, ferrite chokes, quarter-wave stubs, and working a complaint through with a neighbour and ISED.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-12-07T16:00:00-04:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/why_interference_happens/",
+            "url": "https://radio.bradpenney.io/why_interference_happens/",
+            "title": "Why Interference Happens",
+            "content_html": "Why a ham transmitter shows up on a neighbour's TV or stereo: harmonics, splatter, key clicks, overload, desensitization, intermodulation, and audio rectification.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-12-07T14:00:00-04:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/tools/flashcards/",
+            "url": "https://radio.bradpenney.io/tools/flashcards/",
+            "title": "Flashcards",
+            "content_html": "Free Anki flashcards for each article on Exploring Radio. Add an article's cards when you finish it; re-imports update cards and keep your history.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-12-05T12:00:00-04:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/logs_maps_and_time/",
+            "url": "https://radio.bradpenney.io/logs_maps_and_time/",
+            "title": "Logs, Maps, and Time",
+            "content_html": "The paperwork of amateur radio: logbooks and QSL cards, azimuthal maps and long-path bearings, Maidenhead grid locators, UTC, and the NRC's CHU time signals from Ottawa.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T18:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/emergencies_on_the_air/",
+            "url": "https://radio.bradpenney.io/emergencies_on_the_air/",
+            "title": "Emergencies on the Air",
+            "content_html": "How amateurs handle emergencies on the air: MAYDAY and SOS, the priority of distress and urgent traffic, what to do when you hear a distress call, breaking into a repeater, and operating without grid power.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T16:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/morse_and_q_codes/",
+            "url": "https://radio.bradpenney.io/morse_and_q_codes/",
+            "title": "Morse Code and Q-Codes",
+            "content_html": "How a Morse code (CW) contact works: dot-and-dash timing from ITU-R M.1677-1, calling and answering CQ, DE, K, R, 73, full break-in, and the Q-codes on the Basic exam.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T14:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/making_a_voice_contact/",
+            "url": "https://radio.bradpenney.io/making_a_voice_contact/",
+            "title": "Making a Voice Contact",
+            "content_html": "How a voice contact works on the amateur bands: listening first, the ITU phonetic alphabet, calling and answering CQ, sideband conventions, nets, spacing, and RST signal reports.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T12:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/on_the_air/",
+            "url": "https://radio.bradpenney.io/on_the_air/",
+            "title": "Overview",
+            "content_html": "The On the Air articles in reading order: the amateur's codes of conduct, then repeaters, simplex, and the operating practices of the Basic exam's section B-002.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T10:30:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/repeaters_and_simplex/",
+            "url": "https://radio.bradpenney.io/repeaters_and_simplex/",
+            "title": "Repeaters and Simplex",
+            "content_html": "How amateur repeaters work: input and output frequencies, the 600 kHz offset on 2 m, CTCSS tones, time-out timers, and repeater etiquette, plus when and how to move to simplex.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T10:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/propagation/",
+            "url": "https://radio.bradpenney.io/propagation/",
+            "title": "Overview",
+            "content_html": "The Propagation articles in reading order: ground wave and line of sight, the ionosphere and skip, and how the sun's cycle, flares, aurora, and meteors change the bands.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T02:15:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/sun_and_propagation/",
+            "url": "https://radio.bradpenney.io/sun_and_propagation/",
+            "title": "The Sun and Propagation",
+            "content_html": "How the 11-year sunspot cycle and the solar flux measured in Canada drive HF conditions, what a sudden ionospheric disturbance is, and how sporadic E, aurora, meteor scatter, and HF scatter work.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T02:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/ionosphere_and_skip/",
+            "url": "https://radio.bradpenney.io/ionosphere_and_skip/",
+            "title": "The Ionosphere and Skip",
+            "content_html": "How the sun builds the ionosphere's D, E, and F regions, why HF signals skip thousands of kilometres, what the skip zone, critical frequency, and maximum usable frequency are, and why signals fade.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-12T00:30:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/ground_and_line_of_sight/",
+            "url": "https://radio.bradpenney.io/ground_and_line_of_sight/",
+            "title": "Ground Wave and Line of Sight",
+            "content_html": "How radio signals travel without the ionosphere: ground wave on the low HF bands, line of sight on VHF and UHF, the radio horizon, tropospheric ducting and scatter, and multipath fading.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-11T23:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/beam_antennas/",
+            "url": "https://radio.bradpenney.io/beam_antennas/",
+            "title": "Beam Antennas",
+            "content_html": "How parasitic elements turn a dipole into a directional Yagi, what sets gain and front-to-back ratio, the lengths of reflectors and directors, and quad and delta loop antennas.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-11T21:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/dipoles_and_verticals/",
+            "url": "https://radio.bradpenney.io/dipoles_and_verticals/",
+            "title": "Dipoles and Verticals",
+            "content_html": "The two basic amateur antennas: half-wave dipoles (143 \u00f7 MHz) and quarter-wave verticals (71.3 \u00f7 MHz), their radiation patterns and feed impedances, polarization, radials, loading coils, and traps.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-11T19:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/antennas_and_feedlines/",
+            "url": "https://radio.bradpenney.io/antennas_and_feedlines/",
+            "title": "Overview",
+            "content_html": "The Antennas & Feedlines articles in reading order: coax and ladder line, loss, baluns, standing wave ratio, and matching a radio to its antenna.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-11T17:30:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/swr_and_matching/",
+            "url": "https://radio.bradpenney.io/swr_and_matching/",
+            "title": "SWR and Matching",
+            "content_html": "What standing wave ratio means, how much power a mismatch reflects, why line loss flatters an SWR meter, and how antenna tuners and transformers match a radio to its antenna.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-11T17:00:00-03:00",
+            "authors": [],
+            "tags": []
+        },
+        {
+            "id": "https://radio.bradpenney.io/feedlines/",
+            "url": "https://radio.bradpenney.io/feedlines/",
+            "title": "Feedlines",
+            "content_html": "How the cable between a radio and its antenna works: characteristic impedance, coax versus open-wire line, velocity factor, loss in dB per length, connectors, and why a dipole needs a balun.",
+            "image": null,
+            "date_modified": "2026-12-09T01:47:12-04:00",
+            "date_published": "2026-10-11T15:00:00-03:00",
+            "authors": [],
+            "tags": []
+        }
+    ]
+}
