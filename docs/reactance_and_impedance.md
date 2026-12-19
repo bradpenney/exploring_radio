@@ -13,8 +13,8 @@ A microphone cable picks up your own transmitter and the audio starts to buzz. Y
 
 Two ideas explain it:
 
-1. **Reactance is opposition that depends on frequency.** It's measured in ohms like resistance, but an inductor's reactance rises with frequency and a capacitor's falls. At audio and at radio frequencies, the same part can be thousands of times apart.
-2. **Impedance is the total opposition to AC.** It's the ratio of AC voltage to AC current, and it combines resistance and reactance, though not by simple addition.
+1. **Reactance is opposition that depends on frequency.** It's measured in ohms like resistance, but an inductor's reactance rises with frequency and a capacitor's falls. At audio and at radio frequencies (RF), the same part's reactance can differ by a factor of thousands.
+2. **Impedance is the total opposition to alternating current (AC).** It's the ratio of AC voltage to AC current, and it combines resistance and reactance, though not by simple addition.
 
 [Capacitors](https://electronics.bradpenney.io/capacitors/) and [Inductors](https://electronics.bradpenney.io/inductors/) on Exploring Electronics explain *why* each one's opposition moves with frequency. This article puts numbers on it.
 
@@ -51,14 +51,14 @@ Reactance also differs from resistance in where the energy goes. A resistor turn
 
 ## Putting Reactance to Work: Chokes and Bypass Capacitors
 
-The ferrite on the microphone cable, and its partner the bypass capacitor, use exactly those numbers.
+The ferrite on the microphone cable, and its partner the **bypass capacitor**, a capacitor that gives RF a short path to ground, use exactly those numbers.
 
 <figure markdown>
   ![A schematic: audio plus stray RF comes in from the left, passes through a 1 millihenry RF choke in series, and continues to the audio amplifier on the right. At the junction after the choke, a 10 nanofarad bypass capacitor connects to ground.](images/schematics/rf_filter.svg){ width="560" }
   <figcaption>A series choke and a capacitor to ground: the classic RF filter on an audio or power lead.</figcaption>
 </figure>
 
-- **The RF choke, in series.** A coil, or a ferrite core around a cable, which acts as a coil of one turn, has **high reactance at radio frequencies**, so it blocks RF trying to travel along the lead. It has **low reactance at low frequencies**, so the audio or DC meant to flow through it passes almost untouched.
+- **The RF choke, in series.** A coil, or a ferrite core around a cable, which acts as a coil of one turn, has **high reactance at radio frequencies**, so it blocks RF trying to travel along the lead. It has **low reactance at low frequencies**, so the audio or DC meant to flow through it passes almost untouched. A ferrite core goes one step further: at RF, the ferrite material also turns much of the unwanted energy into heat, so its opposition there is partly resistance rather than pure reactance ([Ferrite bead](https://en.wikipedia.org/wiki/Ferrite_bead)). The question bank describes it simply as high reactance at RF.
 - **The bypass capacitor, to ground.** It has **low reactance at radio frequencies**, so any RF that reaches it takes the easy path to ground instead of continuing into the amplifier. It has **high reactance at audio frequencies**, so it has little effect on the audio, which carries on to the amplifier.
 
 <figure markdown>
@@ -89,7 +89,7 @@ $$
   <figcaption>30 Ω of resistance and 40 Ω of reactance make 50 Ω of impedance, not 70.</figcaption>
 </figure>
 
-Impedance is the number radio equipment is built around. Most amateur transceivers are designed to deliver their power into 50 Ω, and common coaxial cable is made to match. Getting an antenna system to look like 50 Ω to the transmitter is a large part of what antennas and feedlines are about.
+Impedance is the number radio equipment is built around. Amateur transceivers are normally designed to deliver their power into 50 Ω, and common coaxial cable is made to match. Getting an antenna system to look like 50 Ω to the transmitter is a large part of what antennas and feedlines are about.
 
 ---
 
@@ -156,37 +156,31 @@ Impedance is the number radio equipment is built around. Most amateur transceive
 
     ---
 
-    Frequency-dependent opposition to AC, in ohms. Stores energy and returns it; wastes none.
+    Reactance is opposition to AC that depends on frequency, measured in ohms. A coil or capacitor stores energy and hands it back rather than wasting it as heat.
 
 -   **Inductors**
 
     ---
 
-    X<sub>L</sub> = 2πfL. Rises with frequency: passes DC and audio, resists RF.
+    A coil's reactance, X<sub>L</sub> = 2πfL, rises with frequency. It passes DC and audio but resists RF.
 
 -   **Capacitors**
 
     ---
 
-    X<sub>C</sub> = 1 ÷ 2πfC. Falls with frequency: blocks DC, passes RF.
+    A capacitor's reactance, X<sub>C</sub> = 1 ÷ 2πfC, falls with frequency. It blocks DC but passes RF.
 
 -   **Chokes and bypasses**
 
     ---
 
-    A series choke blocks RF; a capacitor to ground shunts it. Both leave audio alone.
+    A choke in series stops RF from travelling along a lead, and a capacitor to ground drains it away. Neither has much effect on audio.
 
 -   **Impedance**
 
     ---
 
-    Total opposition to AC: Z = V ÷ I. Resistance and reactance combine as √(R² + X²).
-
--   **On the exam**
-
-    ---
-
-    An inductor's reactance increases with frequency; a capacitor's decreases, and increases as frequency decreases. Impedance is the combined opposition of resistance and reactance, and the ratio of AC voltage to AC current. A ferrite coil works by high reactance at RF; an RF bypass capacitor diverts RF by low reactance at RF and leaves audio alone by high reactance at audio; an RF choke passes wanted signals by low reactance at low frequencies.
+    Impedance is the total opposition to AC, the ratio of AC voltage to AC current. Resistance and reactance combine as √(R² + X²), not by simple addition.
 
 </div>
 
@@ -198,7 +192,7 @@ Impedance is the number radio equipment is built around. Most amateur transceive
 
 ## What's Next
 
-The two lines on the graph cross: at one frequency, the coil's reactance exactly equals the capacitor's. That crossing is resonance, the reason a radio can pick one station out of thousands: [Resonance and Tuned Circuits](resonance.md).
+The two lines on the graph cross: at one frequency, the coil's reactance exactly equals the capacitor's. That crossing is resonance, the reason a radio can pick one station out of the many on the air: [Resonance and Tuned Circuits](resonance.md).
 
 ---
 

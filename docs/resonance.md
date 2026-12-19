@@ -41,7 +41,7 @@ For a 10 µH coil and a 50 pF capacitor, that's 7.12 MHz, where each reactance i
 
 - **It takes both parts.** A tuned circuit needs an inductor and a capacitor; neither alone resonates.
 - **Changing either part retunes it.** *L* and *C* are under a square root, so it takes four times the capacitance to halve the frequency: 200 pF with the same coil tunes 3.56 MHz, and 12.5 pF tunes 14.2 MHz. A tuning knob turning a variable capacitor is doing exactly this.
-- **Resistance doesn't move it.** *R* isn't in the formula. Adding a resistor to a tuned circuit leaves the resonant frequency where it was, though it changes how sharply the circuit responds.
+- **Resistance doesn't move it.** *R* isn't in the formula. Adding a resistor to a series tuned circuit leaves the resonant frequency where it was, though it changes how sharply the circuit responds. In a parallel tank, resistance in the coil's own wire nudges the frequency very slightly, too little to matter in most circuits.
 
 ---
 
@@ -71,7 +71,7 @@ A tuned circuit has one resonant frequency, but it responds significantly over a
   <figcaption>Ten times the resistance, ten times the bandwidth, same centre.</figcaption>
 </figure>
 
-Resistance sets the width. The sharpness is called the circuit's **Q**, its quality factor: for a series circuit, the reactance at resonance divided by the resistance. With 5 Ω of resistance, Q is about 447 ÷ 5 ≈ 89 and the bandwidth about 7.12 MHz ÷ 89 ≈ 80 kHz. With 50 Ω, Q drops to about 9 and the bandwidth grows to about 800 kHz. A receiver wants a narrow response to separate stations; a circuit that has to cover a whole band wants a broader one.
+Resistance sets the width. The sharpness is called the circuit's **Q**, its quality factor: for a series circuit, the reactance at resonance divided by the series resistance. For a parallel tank it's the other way round: the resistance across the tank divided by the reactance, so a parallel tank gets sharper as that resistance gets *higher*. With 5 Ω of resistance, Q is about 447 ÷ 5 ≈ 89 and the bandwidth about 7.12 MHz ÷ 89 ≈ 80 kHz. With 50 Ω, Q drops to about 9 and the bandwidth grows to about 800 kHz. A receiver wants a narrow response to separate stations; a circuit that has to cover a whole band wants a broader one.
 
 ---
 
@@ -123,7 +123,7 @@ Resistance sets the width. The sharpness is called the circuit's **Q**, its qual
 
 ??? question "4. Series at Resonance"
 
-    What happens to the current in a series RLC circuit tuned to the source's frequency?
+    What happens to the current in a series RLC circuit (a resistor, coil and capacitor in one loop) tuned to the source's frequency?
 
     ??? tip "Solution"
         It **reaches its maximum**, because the impedance is at its lowest.
@@ -152,37 +152,31 @@ Resistance sets the width. The sharpness is called the circuit's **Q**, its qual
 
     ---
 
-    X<sub>L</sub> = X<sub>C</sub>: equal and opposite, so they cancel. f = 1 ÷ 2π√(LC).
+    At one frequency a coil's reactance equals a capacitor's, and because the two are opposite in sign they cancel. That frequency is f = 1 ÷ 2π√(LC).
 
 -   **Retuning**
 
     ---
 
-    Change L or C to move the frequency; four times the C halves it. Resistance doesn't move it.
+    Changing L or C moves the resonant frequency, and four times the capacitance halves it. Resistance changes how sharp the response is, not where it sits.
 
 -   **Series**
 
     ---
 
-    Lowest impedance and greatest current at resonance: passes the frequency.
+    A series circuit has its lowest impedance and greatest current at resonance, so it passes that one frequency.
 
 -   **Parallel**
 
     ---
 
-    Highest impedance at resonance: a tank, used as a trap or a filter.
+    A parallel tank has its highest impedance at resonance, which makes it useful as a trap or a filter that blocks one frequency.
 
 -   **Bandwidth**
 
     ---
 
-    The range of frequencies the circuit responds to, between the half-power points. More resistance, lower Q, wider bandwidth.
-
--   **On the exam**
-
-    ---
-
-    Resonance: X<sub>L</sub> and X<sub>C</sub> equal (and opposite in sign). A tuned circuit needs an inductor and a capacitor. Parallel at resonance: high impedance, and the resonant frequency is where its impedance is highest. Series at resonance: low impedance, maximum current. The range around resonance is the bandwidth. Adding a resistor doesn't change the resonant frequency. Receivers use resonant circuits to select signals. A trap is a coil and capacitor in parallel.
+    Bandwidth is the range of frequencies the circuit responds to, measured between the half-power points. In a series circuit, more resistance means a lower Q and a wider bandwidth.
 
 </div>
 
@@ -194,7 +188,7 @@ Resistance sets the width. The sharpness is called the circuit's **Q**, its qual
 
 ## What's Next
 
-With resonance, every radio-specific topic in the exam's B-005 section is covered. The next step is what a transmitter does to the carrier it tunes: [Modulation](modulation.md) covers CW, AM, single sideband, and FM, and why each takes the bandwidth it does.
+Resonance completes this topic's circuit ideas. The next step is what a transmitter does to the carrier it tunes: [Modulation](modulation.md) covers CW, AM, single sideband, and FM, and why each takes the bandwidth it does.
 
 ---
 

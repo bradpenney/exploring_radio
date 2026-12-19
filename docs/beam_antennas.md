@@ -9,12 +9,12 @@ description: "How parasitic elements turn a dipole into a directional Yagi, what
 !!! abstract "Beginner"
     The fourth article in the **[Antennas & Feedlines](antennas_and_feedlines.md)** topic, after [Dipoles and Verticals](dipoles_and_verticals.md). Covers Basic exam section B-006 (Feedlines and Antenna Systems), topics B-006-009, B-006-011, and B-006-013. Before this: [Dipoles and Verticals](dipoles_and_verticals.md) and [Decibels](decibels.md).
 
-The rooftop TV antenna of a generation ago, a row of rods along a boom, is a Yagi, and amateurs use the same design on almost every band from 20 m up. Nothing in it is magic: one element is fed like a dipole and the rest are plain metal rods, not connected to anything. Their lengths and spacing are what turn a dipole's two equal lobes into one strong beam.
+The rooftop TV antenna of a generation ago, a row of rods along a boom, is a Yagi, and amateurs use the same design on most bands from 20 m up. Nothing in it is magic: one element is fed like a dipole and the rest are plain metal rods, not connected to anything. Their lengths and spacing are what turn a dipole's two equal lobes into one strong beam. A **beam** is any antenna that concentrates its signal in one direction; the Yagi is the most familiar kind, and the quad, covered below, is another.
 
 Two ideas explain beam antennas:
 
 1. **Parasitic elements redirect a dipole's energy.** A rod placed beside a driven dipole picks up its field and re-radiates it. A slightly longer rod reflects; a slightly shorter one directs.
-2. **Gain is borrowed, not created.** A beam radiates more in one direction because it radiates less in others. Gain, front-to-back ratio, and bandwidth all describe how that trade is made.
+2. **Gain is borrowed, not created.** A beam radiates more in one direction because it radiates less in others. Gain, front-to-back ratio (how much more it radiates forward than backward), and bandwidth all describe how that trade is made.
 
 !!! danger "Towers and Rotators Are Climbing Work"
     Beams usually go on masts and towers, often with a rotator. Never climb alone, use fall protection on every climb, and keep the whole installation, as it would fall in any direction, clear of power lines. The [power-line rule](dipoles_and_verticals.md) applies to every antenna.
@@ -50,7 +50,7 @@ The usual starting lengths, in metres with *f* in MHz, are the dipole's 143 ÷ f
 
 For a three-element Yagi, spacing the elements about **0.2 wavelength** apart gives the best compromise between gain and front-to-back ratio: 2.84 m at 21.1 MHz.
 
-Yagis are common on the HF bands from 20 m to 10 m because the elements there are short enough, 10 m and less, for a high-gain antenna that can be rotated to point anywhere. A single Yagi can cover 20, 15, and 10 m by adding **traps** to its elements, the same [parallel tuned circuits](resonance.md#where-tuned-circuits-work) used in trap dipoles.
+Yagis are common on the HF bands from 20 m to 10 m because there each element is about 10 m long or less, small enough to build a high-gain antenna that can be rotated to point anywhere. A single Yagi can cover 20, 15, and 10 m by adding **traps** to its elements, the same [parallel tuned circuits](resonance.md#where-tuned-circuits-work) used in trap dipoles.
 
 ---
 
@@ -90,7 +90,7 @@ $$
   <figcaption>Where the loop is fed decides its polarization.</figcaption>
 </figure>
 
-The **feed point sets the polarization**. A quad fed in the middle of a side parallel to the ground is horizontally polarized; move the feed to a vertical side and it becomes vertically polarized. A delta loop with its bottom side parallel to the ground, fed in the centre of that side, is horizontally polarized. Compared with a Yagi of the same number of elements and boom length, a quad's major disadvantage is that its wire loops and spreaders are more susceptible to weather damage, especially ice and wind.
+The **feed point sets the polarization**. A quad fed in the middle of a side parallel to the ground is horizontally polarized; move the feed to a vertical side and it becomes vertically polarized. A delta loop with its bottom side parallel to the ground, fed in the centre of that side, is horizontally polarized. Compared with a Yagi of the same number of elements and boom length, a quad's major disadvantage, in the question bank's words, is that its wire loops and spreaders are more susceptible to weather damage, especially ice and wind.
 
 ---
 
@@ -157,37 +157,31 @@ The **feed point sets the polarization**. A quad fed in the middle of a side par
 
     ---
 
-    Energized by the driven element's field. Shorter: director, beam toward it. Longer: reflector, beam away from it.
+    Rods that aren't connected to anything pick up the driven element's field and re-radiate it. A shorter rod, the director, pulls the beam toward itself; a longer one, the reflector, pushes it away.
 
 -   **Yagi lengths**
 
     ---
 
-    Reflector ≈ 150 ÷ f, driven ≈ 143 ÷ f, director ≈ 136 ÷ f. Spacing ≈ 0.2 λ for a three-element beam.
+    The reflector is about 150 ÷ f metres, the driven element about 143 ÷ f, and the director about 136 ÷ f. A three-element beam spaces them about 0.2 wavelength apart.
 
 -   **Gain**
 
     ---
 
-    Radiated strength versus a reference. More directors, longer boom, wider spacing: more gain. Stacking two: +3 dB.
+    Gain compares an antenna's strongest signal with a reference. More directors, a longer boom and wider spacing all add gain, and stacking two identical beams adds about 3 dB.
 
 -   **Front-to-back and bandwidth**
 
     ---
 
-    Forward power ÷ backward power. Bandwidth: the range it works well over; thicker elements widen it.
+    Front-to-back ratio is the forward power divided by the backward power. Bandwidth is the range of frequencies the antenna works well over, and thicker elements widen it.
 
 -   **Loops**
 
     ---
 
-    Quads and delta loops: each loop about one wavelength, 306 ÷ f. Feed point sets polarization. Quads suffer more weather damage.
-
--   **On the exam**
-
-    ---
-
-    Parasitic elements: energized by induction or radiation; they increase a dipole's directivity. Shorter element: radiation toward it; longer: from it toward the dipole. Bandwidth: range of frequencies it responds to. Dipole gain ≈ 2.1 dBi; dBi: isotropic; 4.1 dBi ≈ 2.0 dBd. Element traps make a tribander. Driven 14.0 MHz: 10.21 m; director 21.1 MHz: about 6.44 m; reflector 28.1 MHz: 5.34 m. More directors, longer boom, wider spacing: more gain. Thicker elements: more bandwidth. 0.2 λ spacing. Two stacked 10 dBi: 13 dBi. Quad: loops about one wavelength (21.4 MHz: 14.30 m; 14.3 MHz: 21.40 m); delta 28.7 MHz: 10.66 m; horizontal loop 7.15 MHz: 42.80 m. Delta fed mid-bottom: horizontal. Feed moved to a vertical side: vertical. Quads: more weather damage.
+    In quads and delta loops each loop is about one wavelength around, 306 ÷ f metres, and where the loop is fed sets its polarization. Quads are more easily damaged by ice and wind than Yagis.
 
 </div>
 

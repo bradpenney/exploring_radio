@@ -8,7 +8,7 @@ description: "The Antennas & Feedlines articles in reading order: coax and ladde
 
 A transmitter's power is only useful once it leaves the antenna, and on the way it passes through a feedline that can lose much of it and a junction that can reflect it. This topic covers that path: the cable, the match, and the antenna itself. It's section B-006 of the Basic exam.
 
-The theory underneath, impedance, reactance, and resonance, is in [Radio Fundamentals](radio_fundamentals.md).
+The theory underneath, impedance, reactance, and resonance, is in [Radio Fundamentals](radio_fundamentals.md). Three terms appear in the summaries below: **standing wave ratio** (SWR) measures how well the antenna matches the line; a **balun** connects a balanced antenna to unbalanced coax; and a **loading coil** makes a short antenna resonant.
 
 <figure class="transit-map">
 --8<-- "docs/images/landing/antennas_and_feedlines.svg"

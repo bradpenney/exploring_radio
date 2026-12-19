@@ -13,8 +13,8 @@ An antenna is the part of a station the neighbours can see. A tower in the backy
 
 Two ideas tie them together:
 
-1. **Antennas are federal, but you still consult.** The Minister, not the town, has authority over antenna systems. ISED's procedure still makes you talk to the local land-use authority and the public before anything big goes up.
-2. **Your fields don't stop at the property line.** Health Canada's Safety Code 6 limits the radio frequency (RF) energy people may be exposed to, and EMCAB-2 decides, by measuring field strength, whether a neighbour's interference problem is your transmitter's fault or their equipment's.
+1. **Antennas are federal, but you still consult.** The Minister, not the town, has authority over antenna systems. The procedure of Innovation, Science and Economic Development Canada (ISED), the federal department that manages the radio spectrum, still makes you talk to the local land-use authority and the public before anything big goes up.
+2. **Your fields don't stop at the property line.** Health Canada's Safety Code 6 limits the radio frequency (RF) energy people may be exposed to, and ISED's Electromagnetic Compatibility Advisory Bulletin 2 (EMCAB-2) decides, by measuring field strength, whether a neighbour's interference problem is your transmitter's fault or their equipment's.
 
 The sources are [CPC-2-0-03](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/learn-more/key-documents/procedures/client-procedures-circulars-cpc/cpc-2-0-03-radiocommunication-and-broadcasting-antenna-systems) (Issue 6, July 2022), [Safety Code 6](https://www.canada.ca/en/health-canada/services/publications/health-risks-safety/limits-human-exposure-radiofrequency-electromagnetic-energy-range-3-300.html) (2015), and EMCAB-2 (Issue 1, June 1994), each checked as the current issue on October 8, 2026.
 
@@ -75,7 +75,7 @@ Even an excluded antenna has to meet two technical tests: one for people, one fo
 Health Canada publishes Safety Code 6, *Limits of Human Exposure to Radiofrequency Electromagnetic Energy in the Frequency Range from 3 kHz to 300 GHz*. Its purpose is "to specify maximum levels of human exposure to RF fields at frequencies between 3 kHz and 300 GHz, to prevent adverse human health effects in both controlled and uncontrolled environments." ISED adopted it for protecting the public (CPC-2-0-03 section 7.1), and it's the operator's responsibility "to ensure that all radiocommunication and broadcasting installations comply with Safety Code 6 at all times."
 
 - **Two kinds of place.** A **controlled environment** is one where the fields have been measured or calculated and the people exposed know about it and how to reduce it, like a trained worker at a transmitter site. Everywhere else is an **uncontrolled environment**, with lower limits. Your neighbour's yard is uncontrolled.
-- **Two established effects.** The code says "the only established adverse health effects" are "tissue heating and nerve stimulation (NS)" from short-term exposure. Nerve stimulation matters at lower frequencies, below about 10 MHz; heating matters from 100 kHz upward.
+- **Two established effects.** The code says "the only established adverse health effects" are "tissue heating and nerve stimulation (NS)" from short-term exposure. The code's limits split along those lines: nerve-stimulation limits apply from 3 kHz to 10 MHz (section 2.1.1), and heating limits, set as a specific absorption rate (SAR, the power absorbed per kilogram of tissue), from 100 kHz to 6 GHz (section 2.1.2), with a power-density limit taking over above 6 GHz.
 - **Limits on the field, not the transmitter.** The limits are field strength, power density, and specific absorption rate (SAR) at the person, "independent of the source of RF energy." Safety Code 6 doesn't give a maximum power for a handheld or any other radio. No transmitter is exempt, handhelds included; for a device used within 0.2 metres of the body, compliance is measured as SAR.
 
 <figure markdown>
@@ -86,7 +86,7 @@ Health Canada publishes Safety Code 6, *Limits of Human Exposure to Radiofrequen
 The limit isn't the same at every frequency. In Safety Code 6's table of reference levels for uncontrolled environments, the electric-field limit bottoms out at a flat 22.06 volts per metre from **48 to 300 MHz**, and rises on either side. That range includes the 6-metre, 2-metre, and 1.25-metre amateur bands, so it's where the code is strictest and where you should be most careful about antennas near people.
 
 !!! tip "On the exam: why 48 to 300 MHz"
-    The question bank's reason for the low limit is that "the human body absorbs RF energy the most in this range." Safety Code 6 sets the lower limit but doesn't state the reason in its text. The usual physics explanation is resonance: an adult human body is close to a resonant length for wavelengths of a few metres, so it absorbs energy from them most efficiently. Learn the bank's answer.
+    The question bank's reason for the low limit is that "the human body absorbs RF energy the most in this range." Safety Code 6 sets the lower limit but doesn't state the reason in its text. The usual physics explanation, background rather than anything the code says, is resonance: an adult human body is close to a resonant length for wavelengths of a few metres, so it absorbs energy from them most efficiently. That's the idea behind the bank's wording.
 
 ### Interference Complaints: EMCAB-2
 
@@ -97,7 +97,7 @@ When a neighbour's stereo buzzes in time with your speech, whose problem is it? 
   <figcaption>One measurement at the neighbour's place decides who has to fix it.</figcaption>
 </figure>
 
-EMCAB-2 sorts equipment into three categories:
+EMCAB-2 sorts equipment into three categories, each with a criterion given in two units: decibels relative to one microvolt per metre (dBµV/m), and volts per metre. The bulletin pairs 125 dBµV/m with 1.83 V/m, though 125 dBµV/m works out to about 1.78 V/m; its 130 dBµV/m converts exactly to 3.16 V/m. This site quotes the bulletin's own figures:
 
 - **Broadcasting receivers:** equipment for receiving broadcast radio and television.
 - **Associated equipment:** devices "often, or sometimes exclusively, used in association with radio apparatus, typically forming part of a multipurpose home entertainment system," such as audio amplifiers, recorders, and disc players. They're not radio apparatus themselves, but they get the same criterion as the receivers they plug into.
@@ -173,43 +173,37 @@ In practice, the fix is usually filtering. EMCAB-2 notes that RF most often gets
 
     ---
 
-    The Minister of Innovation, Science and Industry approves antenna sites and structures. RBR-4 section 12 requires amateurs to follow CPC-2-0-03.
+    The Minister of Innovation, Science and Industry approves antenna sites and structures, and RBR-4 section 12 requires amateurs to follow ISED's siting procedure, CPC-2-0-03.
 
 -   **Exclusions**
 
     ---
 
-    New and under 15 m; a cumulative rise of 25% or less; temporary for up to three months; maintenance. General requirements still apply.
+    New antennas under 15 m, a cumulative height increase of 25% or less, temporary antennas removed within three months of the event or emergency starting, and maintenance don't need consultation. The general requirements still apply to all of them.
 
 -   **Consultation**
 
     ---
 
-    Contact the land-use authority. Follow its process if it has one; otherwise ISED's default: notify within three times the height, 30 days for written comments, respond in writing.
+    You start by contacting the land-use authority and follow its process if it has one. If it doesn't, ISED's default applies: notify everyone within three times the antenna's height, allow 30 days for written comments, and answer them in writing.
 
 -   **Disputes**
 
     ---
 
-    Reasonable and relevant concerns only; property values don't count. At an impasse, ISED decides.
+    Only reasonable and relevant concerns count, and property values aren't one of them. If the two sides reach an impasse, ISED decides.
 
 -   **Safety Code 6**
 
     ---
 
-    Health Canada's RF exposure limits, 3 kHz to 300 GHz; controlled and uncontrolled environments; heating and nerve stimulation; lowest limits 48–300 MHz; no transmitter exempt.
+    Health Canada's exposure limits cover 3 kHz to 300 GHz, with separate limits for controlled and uncontrolled environments. They guard against heating and nerve stimulation, they're lowest between 48 and 300 MHz, and no transmitter is exempt, handhelds included.
 
 -   **EMCAB-2**
 
     ---
 
-    Field strength on the affected premises: 1.83 V/m for receivers and associated equipment, 3.16 V/m for radio-sensitive equipment. Above: your transmission. Below: their immunity.
-
--   **On the exam**
-
-    ---
-
-    You can't erect any antenna without regard to neighbours or the land-use authority. Exclusions are ISED's or the land-use authority's. The land-use authority decides how its own consultation works. Public meetings aren't a required element. Safety Code 6 is Health Canada's; it sets limits on exposure, not on power fed to antennas; handhelds aren't excluded and no maximum handheld power is specified. Nerve stimulation is the second effect besides heating.
+    One field-strength measurement on the neighbour's premises settles a complaint: 1.83 V/m for receivers and associated equipment, 3.16 V/m for radio-sensitive equipment. Above the criterion, your transmission is the cause; below it, the equipment's lack of immunity is.
 
 </div>
 

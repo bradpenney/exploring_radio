@@ -45,7 +45,7 @@ Single sideband needs more stages, because the signal is built at one fixed freq
 - **Fixed RF oscillator and balanced modulator.** The oscillator produces an RF carrier at a fixed frequency; the balanced modulator combines it with the audio, moving the voice from the audio spectrum to the radio spectrum while suppressing the carrier, as [Modulation](modulation.md#ssb-one-sideband-no-carrier) explains.
 - **Sideband filter.** Removes the unwanted sideband. Because the signal is still at the fixed frequency, this filter can be built once, tuned near the fixed oscillator's frequency, rather than having to follow you around the band.
 - **Mixer and VFO.** The mixer combines the finished sideband with the VFO's output and transposes it to the operating frequency. The VFO is where you set the frequency you transmit on.
-- **Final amplifier.** Raises the power, and usually includes a circuit that protects it from an excessive standing wave ratio (SWR), the reflected power from a badly matched antenna.
+- **Final amplifier.** Raises the power, and usually includes a circuit that protects it from an excessive standing wave ratio (SWR). SWR is the ratio of the highest to the lowest voltage along the feedline, and it rises when the antenna is badly matched and sends power back toward the radio ([SWR and Matching](swr_and_matching.md)).
 
 ### The FM Transmitter
 
@@ -53,7 +53,7 @@ In FM the information goes in at the very start, into the oscillator itself:
 
 - **Microphone and speech amplifier.** The microphone turns air-pressure changes into an electrical signal, which drives the speech amplifier.
 - **Modulator and oscillator.** Here's the difference from every other mode: the modulator alters the *oscillator's* frequency directly. In CW, AM, and SSB, the oscillator stays put and the information is added later.
-- **Frequency multiplier.** Oscillators are easier to keep stable at lower frequencies, so many FM transmitters run the oscillator low and use a multiplier, a stage that produces a useful [harmonic](what_is_a_radio_wave.md#two-words-for-comparing-waves), to reach the output frequency. A 12.2 MHz oscillator multiplied by 12 lands on 146.4 MHz, and the deviation is multiplied along with it.
+- **Frequency multiplier.** A stable oscillator is easier to build at a lower frequency, so many FM transmitters run the oscillator low and use a multiplier, a stage that produces a useful [harmonic](what_is_a_radio_wave.md#two-words-for-comparing-waves) (a whole-number multiple of the oscillator's frequency), to reach the output frequency. A 12.2 MHz oscillator multiplied by 12 lands on 146.4 MHz, and the deviation is multiplied along with it.
 - **Power amplifier.** The last stage, and the one that draws the most power from the supply.
 
 ### Where the Power Goes
@@ -65,7 +65,7 @@ No amplifier converts all the DC it draws into RF. Its **efficiency** is the rat
   <figcaption>The difference between DC in and RF out is heat.</figcaption>
 </figure>
 
-A final stage drawing 200 W of DC and delivering 125 W of RF is 62.5% efficient; the other 75 W warms its heat sink. That's why transmitters have fans, and why RBR-4 can state a power limit either way, as DC input or as RF output, as [What You May Transmit](what_you_may_transmit.md#how-strong-power) shows.
+A final stage drawing 200 W of DC and delivering 125 W of RF is 62.5% efficient; the other 75 W warms its heat sink. That heat is why many transmitters carry heat sinks and fans, and why RBR-4, ISED's operating standard for amateur stations, can state a power limit either way, as DC input or as RF output, as [What You May Transmit](what_you_may_transmit.md#how-strong-power) shows.
 
 ---
 
@@ -122,7 +122,7 @@ A signal on 4.450 MHz therefore lands on the IF just as neatly as the station yo
 
 Once the image reaches the IF, nothing downstream can tell it apart from the station you want: the IF filter passes it, the IF amplifier amplifies it, and you hear it. The only place to stop it is **ahead of the mixer**, which gives the RF amplifier's tuned circuits a second job besides gain and low noise: they're the receiver's **image rejection**. A strong station on the image frequency that gets through is heard 910 kHz from where it's really transmitting. On SSB it also arrives with its sideband flipped, so an upper-sideband image needs the receiver's lower-sideband setting to make sense, a useful clue that the signal isn't really on the dial frequency.
 
-The difficulty is that 910 kHz is close. A single tuned circuit at 3.54 MHz with a loaded [Q](resonance.md#bandwidth) of 20 knocks a 4.450 MHz signal down by only about 19 dB, and the higher the band, the smaller that gap is as a fraction of the frequency. The cure is to choose a higher IF. Many HF receivers convert first to an IF well above the HF bands: with a first IF of, say, 45 MHz, the oscillator sits at 48.54 MHz and the image moves to 93.54 MHz, out in the FM broadcast band, where a simple low-pass filter ahead of the mixer stops it about 49 dB down. A wide filter at a high IF can't give SSB or CW selectivity, though, so these receivers mix a second time, down to a low IF where narrow filters are practical. That's a **dual-conversion** receiver: a high first IF for image rejection, a low second IF for selectivity.
+The difficulty is that 910 kHz is close. Take a single tuned circuit at 3.54 MHz with a loaded [Q](resonance.md#bandwidth), its sharpness, of 20, an illustrative value: it knocks a 4.450 MHz signal down by only about 19 dB, and the higher the band, the smaller that gap is as a fraction of the frequency. The cure is to choose a higher IF. Many HF receivers convert first to an IF well above the HF bands: with a first IF of, say, 45 MHz, the oscillator sits at 48.54 MHz and the image moves to 93.54 MHz, out in the FM broadcast band, where a simple low-pass filter ahead of the mixer stops it about 49 dB down. A wide filter at a high IF can't give SSB or CW selectivity, though, so these receivers mix a second time, down to a low IF where narrow filters are practical. That's a **dual-conversion** receiver: a high first IF for image rejection, a low second IF for selectivity.
 
 ### The Noise Between FM Signals
 
@@ -211,37 +211,31 @@ Two features help the operator. **Automatic gain control (AGC)** turns the gain 
 
     ---
 
-    Oscillator (at the transmitted frequency), buffer, power amplifier. The key switches the carrier. VFOs aren't limited to crystals; oscillators must not drift.
+    An oscillator at the transmitted frequency feeds a buffer, then a power amplifier, and the key switches the carrier on and off. Whatever sets the frequency, crystal or VFO, it must not drift.
 
 -   **SSB transmitter**
 
     ---
 
-    Speech amplifier, fixed oscillator and balanced modulator, sideband filter, mixer and VFO, final amplifier with SWR protection.
+    A speech amplifier raises the microphone's signal, a balanced modulator and sideband filter make one sideband at a fixed frequency, and a mixer with a VFO moves it to the operating frequency. The final amplifier usually protects itself against high SWR.
 
 -   **FM transmitter**
 
     ---
 
-    The modulator shifts the oscillator. A frequency multiplier uses a harmonic to reach the output frequency. The power amplifier draws the most power.
+    The modulator shifts the oscillator's frequency, and a multiplier can use a harmonic to reach the output frequency. The power amplifier draws the most power of any stage.
 
 -   **Superheterodyne**
 
     ---
 
-    RF amplifier, mixer and local oscillator, IF filter, IF amplifier, detector, AF amplifier. Every station moved to one fixed IF. The image, twice the IF away, must be stopped before the mixer; a high first IF moves it far away, and a second conversion restores selectivity (dual conversion).
+    A receiver amplifies the signal, then a mixer and local oscillator convert every station to one fixed intermediate frequency (IF), where filters and amplifiers do most of the work. The image, twice the IF away, has to be stopped before the mixer, which is why many receivers use a high first IF and then convert a second time.
 
 -   **Detectors**
 
     ---
 
-    SSB/CW: product detector with a BFO. FM: limiter, then discriminator. Squelch silences FM noise.
-
--   **On the exam**
-
-    ---
-
-    CW: oscillator at the transmitted frequency, buffer to stop load changes shifting it, the key switches the carrier, DC powers each stage. SSB: speech amp because mics are weak; balanced modulator moves audio to RF; sideband filter near the fixed oscillator; mixer moves it to the operating frequency; VFO sets it; final amp has SWR protection. FM: mic converts air pressure to a signal; modulator alters the oscillator; multiplier produces a useful harmonic; PA draws the most power. Receiver: RF amp is the low-noise front end and increases sensitivity; mixer converts to the IF; local oscillator sets the frequency; IF filter gives selectivity; IF amp gives the gain; product detector and BFO recover SSB/CW; limiter and discriminator for FM; volume, squelch, and audio filter in the AF amp. 455 kHz IF, LO above, 3.54 MHz: 3.995 MHz. Sensitivity, selectivity, dynamic range; AGC limits volume changes; waterfall shows amplitude and frequency. DC in minus RF out is heat.
+    SSB and CW are recovered by a product detector with a beat frequency oscillator, and FM by a limiter followed by a discriminator. Squelch silences an FM receiver's noise when no signal is present.
 
 </div>
 

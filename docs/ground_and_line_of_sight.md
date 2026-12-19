@@ -30,14 +30,14 @@ Listening to any of these needs no certificate; transmitting needs an Amateur Ra
 A **ground wave** travels along the surface of the Earth, following its curve. The ground isn't a perfect conductor, so it absorbs some of the wave's energy as it goes, and the loss grows steeply with frequency. Ground wave works best at low frequencies, with vertical antennas whose vertically polarized wave the ground carries well.
 
 - **The lower the band, the farther it goes.** Among the amateur bands from 160 m to 6 m, the 160 m band (1.8–2.0 MHz) offers the greatest ground-wave distance.
-- **Daytime coverage on the low HF bands.** Ground wave is what makes contacts out to about 200 km possible on the lower HF frequencies during the day, when the ionosphere absorbs those bands rather than returning them.
+- **Daytime coverage on the low HF bands.** Ground wave is what makes daytime contacts possible on the lower HF frequencies, out to about 200 km by the question bank's figure, when the ionosphere absorbs those bands rather than returning them.
 - **Higher up, it fades fast.** By the upper HF and VHF bands, ground wave reaches only a short way, and other paths take over.
 
 ---
 
 ## Idea Two: Line of Sight
 
-Between two nearby VHF transceivers, the usual path is simply **line of sight**: a straight line from one antenna to the other. VHF and UHF signals aren't returned by the ionosphere except under unusual conditions, and their ground wave is short, so the horizon is the limit. That's why height matters so much: a handheld on a hilltop, or a repeater on a tower, sees farther.
+Between two nearby VHF transceivers, the usual path is simply **line of sight**: a straight line from one antenna to the other. VHF and UHF signals aren't returned by the ionosphere except under unusual conditions, most often a patch of dense ionization called sporadic E ([The Sun and Propagation](sun_and_propagation.md#idea-two-unusual-ionization-unusual-paths)), and their ground wave is short, so the horizon is the limit. That's why height matters so much: a handheld on a hilltop, or a repeater on a tower, sees farther.
 
 ### The Radio Horizon
 
@@ -151,37 +151,31 @@ On VHF and UHF, a signal's [polarization](dipoles_and_verticals.md#polarization)
 
     ---
 
-    Ground wave along the surface; line of sight in a straight line; sky wave returned by the ionosphere.
+    A signal can follow the ground as a ground wave, travel in a straight line by line of sight, or come back from the ionosphere as a sky wave.
 
 -   **Ground wave**
 
     ---
 
-    Lower frequency, farther: 160 m is best. About 200 km in daytime on the lower HF bands.
+    The lower the frequency, the farther the ground wave goes, so 160 m gets the most from it. On the lower HF bands it covers about 200 km in daytime.
 
 -   **Line of sight**
 
     ---
 
-    VHF and UHF. Radio horizon ≈ 4.12 (√h₁ + √h₂) km; height beats power.
+    VHF and UHF mostly travel by line of sight. The radio horizon is about 4.12 (√h₁ + √h₂) km, with heights in metres, so raising an antenna does more than adding power.
 
 -   **The troposphere**
 
     ---
 
-    Normal refraction stretches the horizon; inversions cause ducting; small irregularities cause tropospheric scatter.
+    Normal refraction in the lower atmosphere stretches the radio horizon a little. A temperature inversion can duct signals much farther, and small irregularities scatter a weak signal beyond the horizon.
 
 -   **Multipath**
 
     ---
 
-    Paths add and cancel: fading, nulls about every half wavelength, phase-shift distortion.
-
--   **On the exam**
-
-    ---
-
-    Nearby VHF: line of sight. Returned by the ionosphere: sky wave, also ionospheric wave; beyond 4,000 km on HF: ionospheric. Directly affected by the surface: ground wave; 200 km daytime on lower HF: ground wave; greatest ground wave: 160 m. Radio horizon beyond visible: normal tropospheric refraction. Tropospheric bending: farther contacts; kept near the surface: tropospheric wave; ducting: temperature inversion, beyond 800 km; tropospheric scatter: small variations in density and water vapour. Urban 2 m dropout: paths cancel. Multipath: fading, phase-shift distortion.
+    When the same signal arrives by more than one path, the copies add and cancel. The result is fading, dead spots about every half wavelength, and distorted audio.
 
 </div>
 

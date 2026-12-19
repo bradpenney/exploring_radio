@@ -8,6 +8,8 @@ description: "The On the Air articles in reading order: the amateur's codes of c
 
 Knowing the rules and the physics gets you a certificate; operating well gets you contacts. This topic covers how amateurs actually use the air: the codes of conduct everyone follows, how repeaters and simplex work, and the procedures for calling, answering, and reporting signals. It's section B-002 of the Basic exam.
 
+The summaries below use some operating shorthand, each explained in its article. A repeater listens on its **input** frequency and retransmits on its **output**, a fixed **offset** away, and **CTCSS** is a sub-audible tone that opens it. **RST** is the three-part signal report; **DE**, **K**, **R** and **73** are Morse abbreviations for "from," "go ahead," "received" and "best regards"; a **QSL** card confirms a contact; **UTC** is the world time amateurs log in; and **CHU** is Canada's time-signal station in Ottawa.
+
 <figure class="transit-map">
 --8<-- "docs/images/landing/on_the_air.svg"
 <figcaption>The reading order as one line. Every stop is a link.</figcaption>

@@ -30,7 +30,7 @@ Solar radiation influences all radio communication beyond ground-wave and line-o
 - **Sunspots** are dark, magnetically active regions on the sun's surface. The more sunspots there are, the more extreme ultraviolet and X-ray radiation the sun emits, and the greater the ionization of the upper atmosphere. NOAA notes that this radiation varies by nearly a factor of ten over the cycle.
 - **The solar cycle** averages about **11 years** from minimum to minimum, and it's the major cause of cyclical, year-to-year changes in HF propagation.
 - **Solar flux** is the radio-frequency energy emitted by the sun. The **solar-flux index** is a measure of solar activity taken at one specific frequency: the 10.7 cm, 2,800 MHz, measurement from Penticton, reported in solar flux units. NOAA reports it ranging from below 50 to above 300 over a cycle, and it tracks the sunspot number closely.
-- **At high sunspot numbers,** frequencies up to 40 MHz or even higher become usable for long-distance communication: 10 m and 6 m open around the world. At the bottom of the cycle, the MUF often stays below them.
+- **At high sunspot numbers,** frequencies up to 40 MHz or even higher become usable for long-distance communication: 10 m and 6 m open around the world. At the bottom of the cycle, the maximum usable frequency (MUF), the highest frequency the ionosphere will return between two places, often stays below them.
 
 On a daily basis, the sun's electromagnetic radiation and the streams of particles it sends out both influence the ionosphere.
 
@@ -43,11 +43,11 @@ A **solar flare** is a sudden burst of energy from an active region, typically n
   <figcaption>A flare's X-rays arrive in about eight minutes and deepen the D region's absorption.</figcaption>
 </figure>
 
-Its X-rays reach Earth at the speed of light and produce extra ionization in the D region on the sunlit side. NOAA's description of these [radio blackouts](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts): HF signals passing through "lose energy due to the more frequent collisions," and are degraded or absorbed, mainly across 3 to 30 MHz. This **sudden ionospheric disturbance (SID)** hits the lower frequencies hardest, since D-region absorption is strongest there. To keep an HF contact going during one, **try a higher frequency band**.
+Its X-rays reach Earth at the speed of light and produce extra ionization in the D region, the ionosphere's lowest region, which absorbs low HF signals, on the sunlit side. NOAA's description of these [radio blackouts](https://www.spaceweather.gov/phenomena/solar-flares-radio-blackouts): HF signals passing through "lose energy due to the more frequent collisions," and are degraded or absorbed, mainly across 3 to 30 MHz. This **sudden ionospheric disturbance (SID)** hits the lower frequencies hardest, since D-region absorption is strongest there. To keep an HF contact going during one, **try a higher frequency band**.
 
 ### Geomagnetic Storms
 
-A flare is over in minutes to hours. The sun's slower eruptions do their damage a day or more later, and they hit Canada harder than most places.
+A flare is over in minutes to hours. The sun's slower eruptions do their damage a day or more later, and they hit hardest at high latitudes, under the auroral zone that crosses much of Canada.
 
 <figure markdown>
   ![Three things the sun sends, three arrival times, on a log time scale from one minute to four weeks. X-rays travel at the speed of light and arrive in about 8 minutes, causing a sudden ionospheric disturbance on the sunlit side that absorbs the low HF bands for minutes to hours. Energetic protons arrive in tens of minutes or less and cause polar cap absorption, blocking HF near the poles for days to weeks. A coronal mass ejection's plasma cloud arrives in 15 hours to several days and causes a geomagnetic storm, during which HF is unreliable at auroral latitudes, over much of Canada; the bar shows a day or two of disruption after a late arrival. Dots and dashed boxes show when each arrives; solid bars how long the effect lasts.](images/sun_and_propagation/arrivals.svg){ width="900" }
@@ -86,10 +86,10 @@ Beyond the everyday ionosphere, several kinds of short-lived ionization open pat
   <figcaption>Four ways a signal reaches places normal propagation doesn't.</figcaption>
 </figure>
 
-- **Sporadic E.** Patches of unusually dense ionization at E-region height, appearing and vanishing unpredictably. They can return signals far higher in frequency than the normal E region can. The E region is the one that most affects sky-wave propagation on the **6 m band**, and 6 m is where sporadic E's extended-distance effect is most often heard.
+- **Sporadic E.** Patches of unusually dense ionization at the height of the ionosphere's E region, about 90 to 150 km up, appearing and vanishing unpredictably. They can return signals far higher in frequency than the normal E region can. The E region is the one that most affects sky-wave propagation on the **6 m band**, and 6 m is where sporadic E's extended-distance effect is most often heard, though it can open 10 m and, more rarely, 2 m as well.
 - **Aurora.** The particles behind the northern lights ionize the atmosphere at E-region height near the pole. In the northern hemisphere, point a directional antenna **north** and bounce VHF signals off the auroral curtain. The motion of the aurora distorts everything that comes back, so **CW**, readable even when distorted, is the most reliable mode.
 - **Meteor scatter.** Meteors burning up leave brief trails of ionization that reflect signals for a second or so. It's most effective from **30 to 100 MHz**, best of all on **6 m**, and works in short bursts.
-- **HF scatter.** A little energy is scattered by irregularities in the ionosphere and the ground in many directions, some of it into the skip zone. Scattered signals are weak, because only a small part of the energy goes that way, and distorted, because it arrives by several paths at once. A weak, distorted HF signal from a station in your skip zone, especially near the MUF, is probably scatter.
+- **HF scatter.** A little energy is scattered in many directions, by irregularities in the ionosphere and, separately, by rough ground where a sky wave lands. Some of it reaches the skip zone, the gap between the end of the ground wave (the signal that follows the Earth's surface) and the first returning sky wave. Scattered signals are weak, because only a small part of the energy goes that way, and distorted, because it arrives by several paths at once. A weak, distorted HF signal from a station in your skip zone, especially near the MUF, is probably scatter.
 
 On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covered in [Ground Wave and Line of Sight](ground_and_line_of_sight.md#bending-and-ducting).
 
@@ -166,43 +166,37 @@ On VHF and UHF, the equivalent everyday mode is **tropospheric scatter**, covere
 
     ---
 
-    More sunspots, more ionization, higher MUF. At peak, frequencies up to 40 MHz and above open.
+    More sunspots mean more ionization and a higher MUF. Near the peak of the cycle, frequencies up to 40 MHz and above open for long-distance work.
 
 -   **The cycle**
 
     ---
 
-    About 11 years; the major cause of cyclical HF changes.
+    The sunspot cycle runs about 11 years, and it's the main reason HF conditions change from one year to the next.
 
 -   **Solar flux**
 
     ---
 
-    The sun's RF output; the index is measured at 10.7 cm (2,800 MHz) in Penticton, B.C.
+    Solar flux measures the sun's radio output. The index HF operators check is measured at 10.7 cm, 2,800 MHz, at Penticton, British Columbia.
 
 -   **SID**
 
     ---
 
-    A flare's X-rays ionize the D region on the sunlit side and absorb HF. Try a higher band.
+    A flare's X-rays reach Earth in minutes and strengthen the D region on the sunlit side, which absorbs HF. Moving to a higher band can help.
 
 -   **Geomagnetic storms**
 
     ---
 
-    CMEs arrive in 15 hours to days; storms disturb HF most at auroral latitudes, over much of Canada. Protons cause polar cap absorption. K: 0–9 per three hours, 5 or more is a storm; A: the linear, daily figure.
+    A coronal mass ejection arrives 15 hours to several days later and disturbs HF most at auroral latitudes, which cover much of Canada. The K index rates the disturbance from 0 to 9 every three hours, with 5 or more counting as a storm, and the A index is the daily figure.
 
 -   **Unusual modes**
 
     ---
 
-    Sporadic E (6 m), aurora (point north, use CW), meteor scatter (30–100 MHz, 6 m), HF scatter (weak, distorted, near the MUF).
-
--   **On the exam**
-
-    ---
-
-    More sunspots: more ionization. Cycle: 11 years, the major cause of cyclical HF change. Solar flux: the sun's RF energy; the index is taken at a specific frequency. Solar radiation influences everything beyond ground wave and line of sight and affects all frequencies; refraction depends on it; daily effects are electromagnetic and particle radiation. High sunspots: up to 40 MHz and above. SID: try a higher band. 6 m: most affected by the E region; sporadic E: dense patches at E height, most on 6 m. Aurora: E height, point north, CW. Scatter: lets the skip zone hear weak signals; weak because little energy is scattered, distorted by multiple paths; near the MUF; redirects waves in many directions. Meteor scatter: 6 m, 30–100 MHz.
+    Sporadic E opens 6 m most often, aurora rewards a beam pointed north and CW, meteor trails carry brief signals from 30 to 100 MHz, and HF scatter brings weak, distorted signals into the skip zone.
 
 </div>
 

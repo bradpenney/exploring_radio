@@ -26,7 +26,7 @@ The radio spectrum is shared. The amateur service has its own slices of it, some
 
 ### Where: The Bands
 
-RBR-4 section 3.1 says an amateur station in Canada "may operate within the frequency bands set out in the attached Schedule I, in accordance with the operator qualifications identified for the specified band." Schedule I lists 40 bands, from 135.7 kHz to 250 GHz.
+RBR-4 section 3.1 says an amateur station in Canada "may operate within the frequency bands set out in the attached Schedule I, in accordance with the operator qualifications identified for the specified band." Schedule I lists 40 bands, from 135.7 kHz to 250 GHz. The qualifications are the ones [Getting Your Certificate](getting_your_certificate.md) describes: **Basic**, earned with 70% on the exam; **Basic with Honours** (80%); and the separate **Morse Code** and **Advanced** qualifications, which add privileges to Basic.
 
 <figure markdown>
   ![Canada's amateur bands from 1.8 to 928 megahertz on a logarithmic frequency scale, from RBR-4 Schedule I. Below the 30 megahertz line, in green, the HF bands named by wavelength: 160, 80, 60, 40, 30, 20, 17, 15, 12 and 10 metres, which need Honours, Morse, or Advanced with Basic. Above it, in blue, the 6 metre, 2 metre, 1.25 metre, 70 centimetre and 33 centimetre bands, open to Basic. The microwave bands above 1 gigahertz continue off the right edge.](images/what_you_may_transmit/band_map.svg){ width="760" }
@@ -62,7 +62,7 @@ Two kinds of share-the-band rule ride along with the table. Section 8 says amate
 
 ### How Wide: Bandwidth
 
-A transmitted signal isn't a single frequency: it occupies a range, and that range is its **bandwidth**. RBR-4 section 4 sets a maximum for every band (Column II of Schedule I) and says how to measure it: "by measuring the frequency band occupied by that signal at a level that is 26 dB below the maximum amplitude of that signal." (Decibels, dB, are a ratio scale for power: 26 dB below the peak is about a four-hundredth of the peak power.)
+A transmitted signal isn't a single frequency: it occupies a range, and that range is its **bandwidth**. RBR-4 section 4 sets a maximum for every band (in Column II, the bandwidth column, of Schedule I) and says how to measure it: "by measuring the frequency band occupied by that signal at a level that is 26 dB below the maximum amplitude of that signal." (Decibels, dB, are a ratio scale for power: 26 dB below the peak is about a four-hundredth of the peak power.)
 
 <figure markdown>
   ![Bars of the maximum bandwidth RBR-4 allows by band, on a logarithmic scale: 1 kilohertz on 30 metres, 6 kilohertz on most HF bands, 20 on 10 metres, 30 on 6 and 2 metres, 100 on 1.25 metres, and 12 megahertz on 70 and 33 centimetres. A dashed line at 2.8 kilohertz, the width of single-sideband voice, crosses every bar except 30 metres, where voice is too wide to fit. Morse code at 150 hertz fits everywhere.](images/what_you_may_transmit/bandwidths.svg){ width="760" }
@@ -71,8 +71,8 @@ A transmitted signal isn't a single frequency: it occupies a range, and that ran
 
 The bandwidth limit effectively decides which kinds of signal each band may carry. RBR-4's own designators for the 60 m channels give the widths of two common modes: single-sideband (SSB) voice is 2.8 kHz wide ("2K80J3E"), and Morse code (also called CW, for continuous wave) is 150 Hz ("150HA1A"). So:
 
-- **Voice is prohibited on 30 m.** A 2.8 kHz SSB signal can't fit in that band's 1 kHz limit. Morse and narrow data modes can.
-- **Fast-scan amateur television doesn't fit below 70 cm.** A full television picture needs far more than the 30 kHz allowed on 2 m, or the 6 kHz on 20 m. The 12 MHz allowed on 70 cm makes room for it.
+- **Voice doesn't fit on 30 m.** RBR-4 doesn't ban voice there by name, but a 2.8 kHz single sideband (SSB) voice signal can't fit in that band's 1 kHz limit, so in practice the band is Morse and narrow data modes only.
+- **Fast-scan amateur television doesn't fit below 70 cm.** An analog television picture of the kind amateurs send is about 6 MHz wide, far more than the 30 kHz allowed on 2 m or the 6 kHz on 20 m. The 12 MHz allowed on 70 cm is the first limit in the table wide enough for it.
 
 The whole signal must also stay inside the band. A transmitter's dial shows one frequency, but the signal spreads beside it. An upper-sideband voice signal occupies roughly 2.8 kHz above the frequency on the dial:
 
@@ -87,7 +87,7 @@ Dialled to 14.348 MHz, the signal spills past the 14.350 MHz edge, which is out 
 
 ### How Strong: Power
 
-RBR-4 section 10 sets the ceilings. For a Basic holder, the limit is:
+RBR-4 section 10 sets the ceilings, in two ways: as **DC input** power, the direct-current power fed to the transmitter's final stage, or as output power, measured as **peak envelope power** (PEP, the power at the strongest instant of the signal) for SSB and as carrier power for other modes. For a Basic holder, the limit is:
 
 > where expressed as direct-current input power, 250 W to the anode or collector circuit of the transmitter stage that supplies radio frequency energy to the antenna; or where expressed as radio frequency output power measured across an impedance-matched load, 560 W peak envelope power for transmitters that produce any type of single sideband emission, or 190 W carrier power for transmitters that produce any other type of emission.
 
@@ -206,54 +206,48 @@ Visitors identify differently. A United States amateur operating in Canada uses 
 
     ---
 
-    Where, how wide, how strong, and who. RBR-4 answers all of them.
+    Every transmission has to answer where it is, how wide it is, how strong it is, and who sent it. RBR-4 sets the rule for each.
 
 -   **The 30 MHz line**
 
     ---
 
-    Basic: every band above 30 MHz. Below it: Basic plus Honours, Morse, or Advanced.
+    Basic opens every band above 30 MHz. The HF bands below it need Basic plus Honours, Morse, or Advanced.
 
 -   **Bandwidth**
 
     ---
 
-    Measured 26 dB down. 6 kHz on most HF, 1 kHz on 30 m, 20 kHz on 10 m, 30 kHz on 6 and 2 m, 12 MHz on 70 cm.
+    A signal's width is measured 26 dB below its peak. Most HF bands allow 6 kHz, 30 m only 1 kHz, 10 m 20 kHz, 6 m and 2 m 30 kHz, and 70 cm 12 MHz, which is why some modes only fit on some bands.
 
 -   **The whole signal in band**
 
     ---
 
-    Near an edge, the signal's width matters, not just the dial.
+    Near a band edge, what counts is where the edge of your signal falls, not the frequency on the dial.
 
 -   **Power**
 
     ---
 
-    Basic: 250 W DC input, 560 W PEP SSB, 190 W carrier. Advanced: 1,000, 2,250, 750. Use the minimum that works.
+    Basic allows 250 W DC input, 560 W PEP on SSB, or 190 W carrier; Advanced allows four times as much. Either way, the rule in practice is the least power that makes the contact.
 
 -   **Technical rules**
 
     ---
 
-    Unmodulated carriers below 30 MHz only for brief tests. AM at most 100%. Crystal-control stability below 148 MHz. Measure your frequency.
+    Unmodulated carriers below 30 MHz are for brief tests only, AM may not exceed 100% modulation, and below 148 MHz the signal must be as stable as crystal control. Every station needs a way to measure its own frequency.
 
 -   **Identify**
 
     ---
 
-    Your own call sign, at the start, every 30 minutes at most, and at the end. English or French. Tests too.
-
--   **On the exam**
-
-    ---
-
-    Band edges for 160, 80, 40, 20, 15 and 10 m; 30 kHz on 6 and 2 m, 20 kHz on 10 m, 6 kHz on HF; no SSB on 30 m; Basic's 250 W input, 560 W PEP, 190 W carrier; Advanced's 2,250 W PEP; 100 W ERP on 60 m; Basic repeaters output at 29.5 MHz or above; models above 30 MHz; the operator in control sets the privileges.
+    You give your own call sign at the start, at least every 30 minutes, and at the end, in English or French. Tests count as transmissions too.
 
 </div>
 
 !!! tip "On the exam: two wordings to know"
-    The bank's answer for when you may transmit without identifying is "only to control a model craft." RBR-4 doesn't spell that exception out; it only limits model control to the bands above 30 MHz (section 5). Learn the bank's wording. And for the station's frequency-measurement requirement, the bank's answer is that every station must be able to measure **frequency**, whatever the mode.
+    The bank's answer for when you may transmit without identifying is "only to control a model craft." RBR-4 doesn't spell that exception out: section 9 requires identification for every transmission, and section 5 only limits model control to the bands above 30 MHz. That's the answer the exam expects, but there's no such exemption written in the regulation itself. And for the station's frequency-measurement requirement, the bank's answer is that every station must be able to measure **frequency**, whatever the mode.
 
 ---
 

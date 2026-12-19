@@ -9,7 +9,7 @@ description: "Why a ham transmitter shows up on a neighbour's TV or stereo: harm
 !!! abstract "Beginner"
     The first article in the **[Station & Safety](station_and_safety.md)** topic. Covers Basic exam section B-008 (Interference and Suppression), topics B-008-001, B-008-003 and B-008-004, and the audio rectification questions of B-008-002. Before this: [Diodes and LEDs](https://electronics.bradpenney.io/diodes_and_leds/), [Transistors](https://electronics.bradpenney.io/transistors/), [Modulation](modulation.md), and [Transmitters and Receivers](transmitters_and_receivers.md).
 
-A transmitter that works perfectly can still put a buzz in a neighbour's speakers, lines across a television picture, or garbled voices on a frequency its owner never touched. Interference complaints are the most common way an amateur station comes to the attention of the neighbours, and nearly all of them come down to one of a handful of mechanisms.
+A transmitter that works perfectly can still put a buzz in a neighbour's speakers, lines across a television picture, or garbled voices on a frequency its owner never touched. Interference complaints are a common way for an amateur station to come to the neighbours' attention, and nearly all of them come down to one of a handful of mechanisms.
 
 Every interference problem has three parts: a **source** (the transmitter), a **path** (the air, or the wires that carry RF, radio-frequency energy, from one to the other) and a **victim** (whatever misbehaves). This article asks one question of every case: which of the three is at fault? That answer decides where the fix goes, and the next article applies the fixes.
 
@@ -28,7 +28,7 @@ Every interference problem has three parts: a **source** (the transmitter), a **
 A transmitter is supposed to occupy only the frequencies its mode needs. The International Telecommunication Union (ITU) Radio Regulations call that the **necessary bandwidth**: "just sufficient to ensure the transmission of information at the rate and with the quality required." Anything outside it is an **unwanted emission**, and the regulations split those into two kinds by where they come from:
 
 - **Out-of-band emissions** sit "immediately outside the necessary bandwidth" and result "from the modulation process": the signal's own edges, spread too wide.
-- **Spurious emissions** are "outside the necessary bandwidth and the level of which may be reduced without affecting the corresponding transmission of information." They include harmonics, parasitic oscillations, and the products of mixing. A spurious emission carries nothing useful, so it can always be filtered out without losing anything.
+- **Spurious emissions** are "outside the necessary bandwidth and the level of which may be reduced without affecting the corresponding transmission of information." They include harmonics, parasitic oscillations, and the products of mixing. A spurious emission carries nothing useful, so, as the definition says, it can be reduced without affecting the wanted transmission.
 
 (The definitions are in Article 1 of the ITU Radio Regulations, reproduced word for word in the US [47 CFR 2.1](https://www.ecfr.gov/current/title-47/part-2/section-2.1), which is the easiest place to read them.)
 
@@ -73,7 +73,7 @@ A transmitter's metal case is part of its filtering. Inside, oscillators, mixers
 !!! danger "Covers Stay On, Power Stays Off"
     The case also stands between you and the voltages inside. A solid-state 100 W transceiver runs from 13.8 V but can deliver an RF burn from its output stage; a vacuum-tube linear amplifier runs its tubes at thousands of volts, enough to kill. Its filter capacitors can hold that charge long after the power switch is off. Never operate with a cover removed, and leave the inside of tube equipment to someone trained to discharge it safely.
 
-Every fault in this section lives inside the transmitter, so every cure does too. The second family is different: the transmitter is clean, and it's still the cause.
+Every fault in this section starts at the sending station, inside the transmitter or at its key, so every cure does too. The second family is different: the transmitter is clean, and it's still the cause.
 
 ---
 
@@ -125,7 +125,7 @@ The mixing doesn't have to happen in a receiver at all. A corroded joint in a fe
 
 ### Audio Rectification
 
-Some victims have no radio in them at all. A stereo amplifier, a public address system, a telephone, or a set of computer speakers can still reproduce an amateur's transmission, because every transistor and diode contains a **junction**, and a junction is a [diode](https://electronics.bradpenney.io/diodes_and_leds/). RF picked up by a speaker lead or a microphone cable reaches the first junction it meets, which **rectifies** it: it passes the RF one way more than the other and recovers the signal's envelope, the same job a crystal radio's detector does.
+Some victims have no radio in them at all. A stereo amplifier, a public address system, a telephone, or a set of computer speakers can still reproduce an amateur's transmission, because every transistor and diode contains a **junction**, and a junction is a [diode](https://electronics.bradpenney.io/diodes_and_leds/). RF picked up by a speaker lead or a microphone cable reaches the first junction it meets, which **rectifies** it: it passes the RF one way more than the other and recovers the signal's envelope, the outline traced by the peaks of the RF wave as its strength changes, the same job a crystal radio's detector does.
 
 <figure markdown>
   ![Audio rectification. RF picked up by a speaker or microphone lead reaches a semiconductor junction, which detects its envelope. SSB voice, whose envelope follows the speech, comes out as distorted, muffled speech. CW, a carrier switched on and off, comes out as clicks or a hum in time with the keying. FM has a constant envelope, so it gives a thump at key-up and key-down and little else. The volume control can't help when the RF gets in after it, at the power amplifier.](images/why_interference_happens/rectification.svg){ width="900" }
@@ -164,7 +164,7 @@ Every mechanism in this article leaves a different fingerprint, and the fastest 
   <figcaption>The pattern of the complaint points to the mechanism, and the mechanism to the fix.</figcaption>
 </figure>
 
-That's the opening puzzle answered. A neighbour's television shows lines whenever you transmit, on any band: overload, a victim problem, and a high-pass filter at the TV is the first thing to try. The lines appear on channel 3 only while you're on 15 m: a harmonic, a source problem, and the filter belongs at your transmitter.
+That explains the television in the opening paragraph. A neighbour's television shows lines whenever you transmit, on any band: overload, a victim problem, and a high-pass filter at the TV is the first thing to try. The lines appear on channel 3 only while you're on 15 m: a harmonic, a source problem, and the filter belongs at your transmitter.
 
 ---
 
@@ -232,37 +232,37 @@ That's the opening puzzle answered. A neighbour's television shows lines wheneve
 
     ---
 
-    Every interference problem has all three. Decide which is at fault before fixing anything.
+    Every interference problem has a source, a path and a victim. Working out which one is at fault comes before fixing anything.
 
 -   **Unwanted emissions**
 
     ---
 
-    Out-of-band (from the modulation: splatter, key clicks) and spurious (harmonics, parasitics, mixing products). Fixed at the transmitter.
+    Out-of-band emissions, such as splatter and key clicks, come from the modulation; spurious emissions, such as harmonics, parasitics and mixing products, fall outside the signal altogether. Both are fixed at the transmitter.
 
 -   **Harmonics**
 
     ---
 
-    Multiples of the operating frequency, grown by overdriven stages. One channel, one band: suspect a harmonic.
+    Harmonics are whole-number multiples of the operating frequency, and an overdriven stage makes more of them. Interference on one TV channel, only while you're on one band, points to a harmonic.
 
 -   **Overload and desense**
 
     ---
 
-    A clean signal too strong for the receiver's front end. Overload follows you to every band; desense makes weak signals vanish.
+    Overload is a clean signal too strong for a receiver's front end, and it follows you to every band. Desense is its quieter form, where weak signals simply vanish.
 
 -   **Intermodulation**
 
     ---
 
-    Two strong signals mix in a non-linear device, often at 2f1 − f2, producing a signal neither sent.
+    When two strong signals mix in a non-linear device, often producing 2f₁ − f₂, a third signal appears that neither station sent.
 
--   **On the exam**
+-   **Audio rectification**
 
     ---
 
-    Overload: a very strong signal, interference on every band, a high-pass filter at the TV first. Desense: field day stations on one band, mobiles side by side. Intermod: signals mixing in a non-linear device, mixed modulations heard on your frequency, a filter at the receiver. Audio rectification: no RF parts, heard regardless of volume or across the dial; SSB distorted speech, CW clicking or humming; speaker leads act as antennas. Harmonics: multiples of the fundamental (15 m on channel 3, 7.125 MHz heard on 21.375 MHz, 56 MHz from 10 m), from overdriven stages. Out-of-band: just outside the necessary bandwidth; splatter from overmodulation; flat-topping from too much mic gain. Spurious: outside the band, more with covers off. Key clicks: too-sharp rise and decay; check the keying filter and later stages. Parasitics: unwanted positive feedback, above or below the operating frequency.
+    Equipment with no radio in it can still pick up RF on its leads and detect it at a semiconductor junction. SSB comes out as muffled speech and CW as clicks or hum, and the volume control can't help when the RF gets in after it.
 
 </div>
 

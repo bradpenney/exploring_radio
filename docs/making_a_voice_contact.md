@@ -43,11 +43,11 @@ The order is always the same: the call sign of the station you're calling, then 
 - **Calling CQ** ("calling any station"): say "CQ" three times, then "this is," then your call sign three times: "CQ CQ CQ, this is VA1XYZ VA1XYZ VA1XYZ," with at least one round spelled phonetically.
 - **Answering a CQ:** say the other station's call sign once, then "this is," then yours: "VA1XYZ, this is VE9ABC."
 - **Calling a specific station:** the same format: their call sign, "this is," your call sign.
-- **Identify as the rules require:** at the beginning and end of each exchange and at least every 30 minutes, as [What You May Transmit](what_you_may_transmit.md) explains.
+- **Identify as the rules require:** RBR-4 section 9 requires your call sign at the beginning and end of each exchange and at least every 30 minutes, as [What You May Transmit](what_you_may_transmit.md) explains.
 
 ### Which Sideband?
 
-On HF voice, the sideband is a convention, not a rule. By long-standing practice, **lower sideband** is used on the bands below 10 MHz, so a voice contact on 3,755 kHz in the 80 m band is on LSB, and **upper sideband** on the bands above, so 20 m voice is on USB. Use the other one and nobody tuned in will understand you, which is how conventions enforce themselves. How each sideband works is in [Modulation](modulation.md#ssb-one-sideband-no-carrier).
+HF voice is sent on single sideband (SSB), which transmits either the lower or the upper of a signal's two sidebands, and which one to use is a convention, not a rule. By long-standing practice, **lower sideband** is used on the bands below 10 MHz, so a voice contact on 3,755 kHz in the 80 m band is on LSB, and **upper sideband** on the bands above, so 20 m voice is on USB. Use the other one and nobody tuned in will understand you, which is why everyone keeps to the convention. How each sideband works is in [Modulation](modulation.md#ssb-one-sideband-no-carrier).
 
 ---
 
@@ -61,7 +61,7 @@ The first thing to do before transmitting on any frequency is **listen**, carefu
 </figure>
 
 - **Spacing.** Leave about **3 kHz** between your SSB signal and a contact in progress; CW needs only 150 to 500 Hz.
-- **Tuning up.** To adjust an antenna tuner before joining an SSB net, transmit 3 to 5 kHz away from the net frequency, not on it. For lengthy testing, use a **dummy load**, which absorbs your power instead of radiating it, so you can test or adjust without causing interference.
+- **Tuning up.** To adjust an antenna tuner before joining an SSB net (a scheduled on-air meeting, described below), transmit 3 to 5 kHz away from the net frequency, not on it. For lengthy testing, use a **dummy load**, which absorbs your power instead of radiating it, so you can test or adjust without causing interference.
 - **Power.** If the other station reports your signal extremely strong and perfectly readable, turn your power down to the minimum necessary.
 - **Nets.** A **net** is a scheduled on-air meeting run by a **net control station**. If a net is about to start on a frequency you're using, move as a courtesy. If you're net control and the usual frequency is busy just before the net, ask the occupants whether they'd change frequency; otherwise move to a clear one.
 - **Interference.** If propagation changes during a contact and interference from other stations grows, move to another frequency.
@@ -87,8 +87,8 @@ Every contact includes a report on how the other station is being received, in t
 
 The strength digit usually comes from the receiver's S-meter, where one S-unit is 6 dB, four times the power, as [Decibels](decibels.md#s-meters-decibels-on-your-receiver) explains: a station at S9 on 100 W would read S8 on 25 W.
 
-!!! tip "On the exam: \"fair\" versus \"fairly good\""
-    The ARRL's RST scale, as published in its operating aids, calls S4 "fair" and S5 "fairly good." The question bank describes "RST 459" as "fair strength." Learn the bank's wording for the exam; on the air, the number is what matters.
+!!! tip "On the exam: “fair” versus “fairly good”"
+    The ARRL's RST scale, as published in its operating aids, calls S4 "fair" and S5 "fairly good." The question bank describes "RST 459" as "fair strength," using "fair" for the strength digit 5. The two sources simply word the same scale differently; on the air, the number is what matters.
 
 ---
 
@@ -155,37 +155,31 @@ The strength digit usually comes from the receiver's S-meter, where one S-unit i
 
     ---
 
-    ITU alphabet: Alfa, Bravo, ... Zulu. Spell call signs with it.
+    Call signs are spelled with the ITU phonetic alphabet, Alfa, Bravo and so on to Zulu, so that letters can't be confused.
 
 -   **The order**
 
     ---
 
-    CQ: "CQ" ×3, "this is," your call ×3. Answer: their call once, "this is," yours.
+    To call CQ, say "CQ" three times, then "this is" and your call sign three times. To answer, give their call sign once, "this is," and yours.
 
 -   **Sidebands**
 
     ---
 
-    By convention: LSB below 10 MHz (80 m, 40 m), USB above (20 m and up).
+    By convention, voice uses lower sideband below 10 MHz, on 80 m and 40 m, and upper sideband from 20 m up.
 
 -   **Sharing**
 
     ---
 
-    Listen first. 3 kHz for SSB, 150–500 Hz for CW. Tune up 3–5 kHz off a net or into a dummy load. Minimum power. Move for nets and interference.
+    Listen before transmitting, leave about 3 kHz between SSB signals and 150–500 Hz between CW signals, and tune up 3–5 kHz away from a net or into a dummy load. Use the least power that works, and move for nets and to avoid interference.
 
 -   **RST**
 
     ---
 
-    Readability 1–5, strength 1–9, tone 1–9 (CW only). "5 9 plus 20 dB": 20 dB over S9.
-
--   **On the exam**
-
-    ---
-
-    Use ITU phonetics for call signs: A Alfa, B Bravo, D Delta, E Echo, G Golf, I India, L Lima, P Papa, R Romeo. Voice CQ: CQ three times, "this is," call three times; answer: their call once, "this is," yours; calling a station: their call, "this is," yours. 20 m voice: USB; 3,755 kHz: LSB. Listen before transmitting. Strong signal: minimum power. Tune 3–5 kHz from a net; dummy load to avoid interference. Net control: ask occupants to move, else move. Move for nets and interference. SSB separation about 3 kHz. Band plan: a voluntary division. RST: signal reception; readability, strength, tone. 57: perfectly readable, moderately strong; 33: considerable difficulty, weak; 11: unreadable, barely perceptible; 59+20: 20 dB over S9. CW 579: perfectly readable, moderately strong, perfect tone; 459: quite readable, fair strength, perfect tone. 1 1 on voice: unreadable, barely perceptible.
+    A signal report rates readability from 1 to 5, strength from 1 to 9, and, for CW only, tone from 1 to 9. "5 9 plus 20 dB" means 20 dB over S9.
 
 </div>
 

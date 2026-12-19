@@ -14,7 +14,7 @@ An operator on 7.150 MHz says they're "on 40 metres." A handheld on 146.520 MHz 
 Two ideas cover it:
 
 1. **A radio wave is alternating current that has left the wire.** The same back-and-forth that [AC vs DC](https://electronics.bradpenney.io/ac_dc/) describes in a circuit, but travelling through space as electric and magnetic fields, at the speed of light.
-2. **Frequency and wavelength are one number in two units.** Because every radio wave travels at the same speed, the faster it alternates, the shorter each wave. Wavelength in metres is 300 divided by the frequency in megahertz.
+2. **Frequency and wavelength are one number in two units.** Because radio waves in free space all travel at the same speed, the faster one alternates, the shorter each wave. Wavelength in metres is 300 divided by the frequency in megahertz.
 
 ---
 
@@ -37,13 +37,13 @@ At radio frequencies, something happens that doesn't at 60 Hz. A current in a wi
 
 ## Idea Two: One Number, Two Units
 
-**Wavelength** is the distance a wave travels during one complete cycle: crest to crest, or any point to the same point on the next cycle. In one second a wave travels 300 million metres and completes *f* cycles, so each cycle covers 300 million ÷ *f* metres.
+**Wavelength** is the distance a wave travels during one complete cycle: crest to crest, or any point to the same point on the next cycle. In one second a wave in **free space** (a vacuum, and very nearly air) travels 300 million metres and completes *f* cycles, so each cycle covers 300 million ÷ *f* metres.
 
 $$
 \lambda = \frac{c}{f} \quad\Longrightarrow\quad \lambda\ (\text{metres}) = \frac{300}{f\ (\text{MHz})}
 $$
 
-The second form is the one to remember. The millions cancel: divide 300 by the frequency in megahertz and the answer is in metres.
+The second form is the one to use in practice, and it gives the **free-space wavelength**. The millions cancel: divide 300 by the frequency in megahertz and the answer is in metres.
 
 <figure markdown>
   ![Bars on a logarithmic scale showing wavelength equals 300 divided by frequency in megahertz, for six amateur frequencies: 1.9 megahertz in the 160 metre band, 158 metres; 7.15 megahertz in the 40 metre band, 42 metres; 14.2 megahertz in the 20 metre band, 21 metres; 28.8 megahertz in the 10 metre band, 10.4 metres; 146 megahertz in the 2 metre band, 2.05 metres; 440 megahertz in the 70 centimetre band, 68 centimetres. Double the frequency and the wavelength halves.](images/what_is_a_radio_wave/wavelength_bars.svg){ width="760" }
@@ -62,7 +62,7 @@ A few worked examples:
 
 The relationship is inverse. **As frequency increases, wavelength decreases**; as wavelength gets shorter, frequency rises. Double one and the other halves. That's why the bands named in metres run the opposite way to the bands named in megahertz: 160 m is the lowest-frequency band a Basic with Honours holder commonly uses, and 70 cm is far higher. The band names are wavelengths rounded to a convenient figure, as the [table of Canadian bands](what_you_may_transmit.md#where-the-bands) shows.
 
-Wavelength matters because antennas are built to it. A half-wave dipole for 7.150 MHz is about 20 metres long, and one for 146 MHz is about a metre. That's a topic of its own, but the starting number is always 300 ÷ f.
+Wavelength matters because antennas are built to it. A half-wave dipole for 7.150 MHz is about 20 metres long, and one for 146 MHz is about a metre. That's a topic of its own: real antennas come out a few percent shorter than the free-space figure, as [Dipoles and Verticals](dipoles_and_verticals.md) explains, but the starting number is 300 ÷ f.
 
 ---
 
@@ -77,12 +77,16 @@ The International Telecommunication Union (ITU) divides the spectrum into bands 
 
 | Band | Name | Frequency | Wavelength |
 |---|---|---|---|
+| VLF | Very Low Frequency | 3 to 30 kHz | 100 km to 10 km |
+| LF | Low Frequency | 30 to 300 kHz | 10 km to 1 km |
 | MF | Medium Frequency | 300 kHz to 3 MHz | 1 km to 100 m |
 | HF | High Frequency | 3 to 30 MHz | 100 m to 10 m |
 | VHF | Very High Frequency | 30 to 300 MHz | 10 m to 1 m |
 | UHF | Ultra High Frequency | 300 MHz to 3 GHz | 1 m to 10 cm |
+| SHF | Super High Frequency | 3 to 30 GHz | 10 cm to 1 cm |
+| EHF | Extremely High Frequency | 30 to 300 GHz | 1 cm to 1 mm |
 
-The 30 MHz line between HF and VHF is the same one that divides Basic from Basic with Honours privileges. The amateur bands below it are mostly HF; 160 m, at 1.8 to 2.0 MHz, is technically MF. A signal on 7,125 kHz, which is 7.125 MHz, is in the HF range.
+The 30 MHz line between HF and VHF is the same one that divides Basic from Basic with Honours privileges: a Basic pass opens the bands above it, and Honours, a mark of 80% or more, adds those below ([Getting Your Certificate](getting_your_certificate.md)). The amateur bands below it are mostly HF; 160 m, at 1.8 to 2.0 MHz, is technically MF. A signal on 7,125 kHz, which is 7.125 MHz, is in the HF range.
 
 Below the radio spectrum are **audio frequencies**, roughly 20 Hz to 20 kHz: the range the human ear can hear as sound. Your voice into a microphone is an audio-frequency signal. It's not a radio wave until a transmitter puts it onto a radio-frequency signal.
 
@@ -98,7 +102,7 @@ Two more terms describe how one wave relates to another.
 </figure>
 
 - **Phase** is the timing difference between two waves of the same frequency whose cycles don't start at the same instant. It's measured in degrees of a cycle: a wave that peaks a quarter-cycle after another is 90° behind it, and one that peaks exactly when the other dips is 180° out of phase.
-- **Harmonics** are whole-number multiples of a frequency. If the original, the **fundamental**, is 2 kHz, then 4 kHz is its second harmonic and 6 kHz its third. They matter to every transmitter operator: a transmitter on 7.1 MHz that isn't properly filtered also radiates a little at 14.2 MHz, 21.3 MHz, and above, where it can interfere with other stations.
+- **Harmonics** are whole-number multiples of a frequency. If the original, the **fundamental**, is 2 kHz, then 4 kHz is its second harmonic and 6 kHz its third. They matter whenever you transmit: a transmitter on 7.1 MHz that isn't properly filtered also radiates a little at 14.2 MHz, 21.3 MHz, and above, where it can interfere with other stations.
 
 ---
 
@@ -165,37 +169,31 @@ Two more terms describe how one wave relates to another.
 
     ---
 
-    AC set loose from the wire: electric and magnetic fields at right angles, travelling together.
+    A radio wave is alternating current set loose from the wire: an electric and a magnetic field at right angles to each other, travelling together.
 
 -   **The speed**
 
     ---
 
-    The speed of light: about 300,000 km/s in free space. Slower in cable.
+    In free space it moves at the speed of light, about 300,000 km/s. In a cable it travels more slowly.
 
 -   **Wavelength**
 
     ---
 
-    The distance travelled in one cycle. λ (m) = 300 ÷ f (MHz).
+    Wavelength is the distance the wave covers in one cycle. In metres, it's 300 divided by the frequency in megahertz.
 
 -   **Inverse**
 
     ---
 
-    Frequency up, wavelength down. Band names are rounded wavelengths.
+    As frequency goes up, wavelength goes down, which is why the band names in metres run the opposite way to the frequencies. The names themselves are rounded wavelengths.
 
 -   **The spectrum**
 
     ---
 
-    Decade bands: MF 0.3–3 MHz, HF 3–30 MHz, VHF 30–300 MHz, UHF 300–3,000 MHz. Audio is about 20 Hz to 20 kHz.
-
--   **On the exam**
-
-    ---
-
-    Frequency is cycles per second; 60 Hz is 60 cycles per second; household power is a sine wave. Humans hear about 20 Hz to 20 kHz. 7,125 kHz is HF. Wavelength is the distance travelled in one cycle; it falls as frequency rises. 25 MHz is 12 m; 2 MHz is 150 m. Radio waves travel at the speed of light, 300,000 km/s. Phase is a timing difference; a 4 kHz signal with a 2 kHz fundamental is a harmonic.
+    The ITU divides the spectrum into decade bands, each ten times the one below: MF is 0.3–3 MHz, HF 3–30 MHz, VHF 30–300 MHz and UHF 300–3,000 MHz. Audio, which sits far below them all, runs from about 20 Hz to 20 kHz.
 
 </div>
 

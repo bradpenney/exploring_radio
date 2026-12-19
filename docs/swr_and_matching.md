@@ -42,7 +42,7 @@ $$
   <figcaption>Below 1.5:1, 4% or less comes back.</figcaption>
 </figure>
 
-For a purely resistive mismatch, the SWR is simply the ratio of the two impedances, larger over smaller. A 100 Ω antenna on 50 Ω coax gives an SWR of 2:1, and (1 ÷ 3)² = 11% of the power is reflected. Below 1.5:1 is a fairly good match.
+For a purely resistive mismatch, the SWR is simply the ratio of the two impedances, larger over smaller. A 100 Ω antenna on 50 Ω coax gives an SWR of 2:1, and (1 ÷ 3)² = 11% of the power is reflected.
 
 ### Reading the Meter
 
@@ -77,7 +77,7 @@ Between two purely resistive impedances, the most power reaches the load when th
 
 ### The Antenna Tuner
 
-An **antenna tuner** matches a transceiver to a mismatched antenna system by **adding capacitive or inductive reactance**, cancelling the antenna's own reactance and transforming its resistance. The simplest form is the L-network: one inductor and one capacitor, both adjustable.
+An **antenna tuner** matches a transceiver to a mismatched antenna system by **adding capacitive or inductive reactance** (the frequency-dependent opposition of capacitors and coils), cancelling the antenna's own reactance and transforming its resistance. The simplest form is the L-network: one inductor and one capacitor, both adjustable.
 
 <figure markdown>
   ![An L-network antenna tuner: from the transceiver's 50 ohm output, a variable inductor in series, then a variable capacitor from the junction to ground, then on to the feedline and antenna.](images/schematics/l_network.svg){ width="560" }
@@ -111,7 +111,7 @@ The [balun](feedlines.md#balanced-and-unbalanced-the-balun) is a close relative:
 - **"Reflected power burns up the transmitter."** Modern rigs fold back their power; the real cost is extra line loss.
 - **"A low SWR in the shack proves the antenna is good."** Line loss lowers the reading.
 - **"A tuner at the radio fixes the antenna."** It fixes what the radio sees; the feedline still carries the mismatch.
-- **"An SWR of 1.5:1 needs fixing."** It reflects 4%; it's a fairly good match.
+- **"An SWR of 1.5:1 needs fixing."** It reflects 4%, little enough that most transceivers deliver full power into it.
 - **"Change the coax length to fix SWR."** On a correctly matched antenna, length has no effect; on a mismatched one it changes the reading, not the problem.
 
 ---
@@ -170,37 +170,31 @@ The [balun](feedlines.md#balanced-and-unbalanced-the-balun) is a close relative:
 
     ---
 
-    A mismatch reflects power; forward and reflected waves form a fixed pattern on the line. SWR = Vmax ÷ Vmin.
+    When a load doesn't match the line, part of the power is reflected, and the forward and reflected waves form a fixed pattern along the line. SWR is the ratio of the highest voltage in that pattern to the lowest.
 
 -   **Reflected power**
 
     ---
 
-    ((SWR − 1) ÷ (SWR + 1))². 1.5:1 reflects 4%, 2:1 reflects 11%, 3:1 reflects 25%.
+    The fraction reflected is ((SWR − 1) ÷ (SWR + 1))²: 4% at 1.5:1, 11% at 2:1, and 25% at 3:1.
 
 -   **Meters**
 
     ---
 
-    An SWR meter measures forward and reflected voltage. An analyzer shows SWR across a range of frequencies.
+    An SWR meter compares forward and reflected voltage at one frequency. An antenna analyzer shows the SWR across a range of frequencies, which is what you need to adjust an antenna's length.
 
 -   **The cost**
 
     ---
 
-    Extra line loss and less power to the antenna. Line loss also flatters the shack reading.
+    A high SWR adds loss in the line and leaves less power for the antenna. Line loss also hides some of the reflection, so a lossy cable makes the reading in the shack look better than it is.
 
 -   **Matching**
 
     ---
 
-    Tuners add inductive or capacitive reactance; transformers match over wide bandwidths. Match at the antenna for least loss.
-
--   **On the exam**
-
-    ---
-
-    1:1 is the best match; below 1.5:1 is fairly good. Erratic readings: intermittent connection. High SWR: an open or short; main effect, increased line loss. Mismatch produces standing waves and less energy to the antenna. SWR meter: forward and reflected voltage. Analyzer: SWR over a range of frequencies, for adjusting antenna length. Line loss lowers the station SWR reading. Solid-state rigs reduce power on excessive mismatch. Tuner: matches by adding reactance; lets the rig deliver rated power; near the feed point, less line loss. Maximum power: load equals source. Match at the line-antenna junction; then line length doesn't matter. Transformers: wide bandwidth; EFHW. 300 Ω folded dipole on 50 Ω: 6:1.
+    A tuner cancels the antenna system's reactance with inductance or capacitance of its own, and a transformer matches over a wide bandwidth. Matching at the antenna, not in the shack, keeps the line's loss lowest.
 
 </div>
 

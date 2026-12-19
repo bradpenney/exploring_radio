@@ -9,7 +9,7 @@ description: "How amateurs handle emergencies on the air: MAYDAY and SOS, the pr
 !!! abstract "Beginner"
     The fifth article in the **[On the Air](on_the_air.md)** topic, after [Morse Code and Q-Codes](morse_and_q_codes.md). Covers Basic exam section B-002 (Operating and Procedures), topic B-002-008. Before this: [What You May Say](what_you_may_say.md), which covers the law, and [Repeaters and Simplex](repeaters_and_simplex.md).
 
-When the power is out, the cell towers are on battery, and the roads are closed, an amateur station with a charged battery and a wire antenna still works. That's why many local emergency management organizations in Canada work with amateur radio groups, and why the Basic exam asks what to do when someone on the air needs help. The law behind it, including the right of a station in distress to use any means at its disposal, is in [What You May Say](what_you_may_say.md#emergencies). This article is about the procedure.
+When the power is out, the cell towers are on battery, and the roads are closed, an amateur station with a charged battery and a wire antenna still works. That's why amateur radio groups train to support emergency services, as Radio Amateurs of Canada's program, described below, does nationally, and why the Basic exam asks what to do when someone on the air needs help. The law behind it, including the right of a station in distress to use any means at its disposal, is in [What You May Say](what_you_may_say.md#emergencies). This article is about the procedure.
 
 Two ideas cover it:
 
@@ -22,20 +22,20 @@ Transmitting needs an Amateur Radio Operator Certificate, but a station in distr
 
 ## Idea One: Distress Comes First
 
-Traffic on the air has an order of priority.
+Traffic on the air has an order of priority. Amateur practice, as the question bank teaches it, uses three levels; the guidance other radio services follow adds a fourth, covered below.
 
 <figure markdown>
-  ![Three levels of priority. Distress comes first, always: a life in immediate danger, signalled MAYDAY three times on voice or SOS on CW, on any frequency by any means. Urgent or emergency traffic comes after distress: help is needed but there's no immediate risk to life, such as being stranded, injured or lost, and relief and agency traffic. Routine traffic, ordinary contacts and nets, gives way to both.](images/emergencies_on_the_air/priorities.svg){ width="760" }
-  <figcaption>A distress message comes before an emergency message, and both before everything else.</figcaption>
+  ![Three levels of priority. Distress comes first, always: a life in immediate danger, signalled MAYDAY three times on voice or SOS on CW (Morse code), on any frequency by any means. Urgent or emergency traffic comes after distress: help is needed but there's no immediate risk to life, such as being stranded, injured or lost, and relief and agency traffic. Routine traffic, ordinary contacts and nets, gives way to both.](images/emergencies_on_the_air/priorities.svg){ width="760" }
+  <figcaption>A distress message comes before an urgent one, and both before everything else.</figcaption>
 </figure>
 
 - **Distress** is for a life-threatening situation. On voice, the distress signal is **MAYDAY**, spoken three times; in Morse it's **SOS**. Use them only when a life is in immediate danger: a false distress call is an offence under the Radiocommunication Act.
-- **Urgent** traffic is a call for help without an immediate risk to life: stranded in a remote place with a broken vehicle, for example. It still takes priority over routine traffic, but a distress message comes before it.
+- **Urgent** traffic (the question bank also calls it *emergency* traffic) is about someone's safety when there's no immediate risk to life: stranded in a remote place with a broken vehicle, for example. Help is needed soon rather than this minute. It still takes priority over routine traffic, but a distress message comes before it.
 - **Routine** traffic, ordinary contacts and nets, gives way to both.
 
 ### Making the Call
 
-A distress call should say three things clearly, so that whoever hears it can act: who and where you are, what has happened, and what help you need. On a repeater in use, don't wait for the conversation to end: **break in between transmissions**, state your call sign, and state your situation. Every station on the repeater should immediately make way.
+A distress call should say three things clearly, so that whoever hears it can act: who and where you are, what has happened, and what help you need. On a repeater in use, don't wait for the conversation to end: **break in between transmissions**, state your call sign, and state your situation. Other stations on the repeater should then stand by and keep the frequency clear, unless they can help.
 
 ### Hearing One
 
@@ -51,7 +51,7 @@ A distress call should say three things clearly, so that whoever hears it can ac
 
 Amateur emergency nets mostly speak plain language, but the aircraft, ships and land mobile stations you might relay for use a fixed set of procedure words. Innovation, Science and Economic Development Canada (ISED) publishes Radiocommunication Information Circular [RIC-22, *General Radio Operating Procedures*](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/ric-22-general-radio-operating-procedures), which sets them out for every Canadian radio operator. It's guidance, not law: these circulars state that they "have no status in law." The one legal rule underneath it is the Act's ban on a false distress signal.
 
-RIC-22 ranks traffic in four levels rather than three: distress, then **urgency**, then **safety**, then everything else.
+RIC-22 ranks traffic in four levels rather than amateur practice's three: distress, then **urgency** (what amateurs call urgent traffic), then **safety**, then everything else.
 
 | Signal | Level | Meaning in RIC-22 |
 |---|---|---|
@@ -80,7 +80,7 @@ The station that helps in an emergency is the one that still works when everythi
 
 - **Power without the grid.** The point of preparing to operate without commercial AC power is to provide communications during an outage. A 12 V battery runs most mobile and base transceivers; solar panels or a generator recharge it.
 - **Batteries for the handheld.** In an emergency, an adequate supply of charged batteries is what keeps a handheld on the air. A radio with a flat battery is no help to anyone.
-- **A portable HF antenna.** A **dipole or a vertical** is a good choice for an emergency HF station: simple, light, quick to put up, and easy to make resonant, as [Dipoles and Verticals](dipoles_and_verticals.md) explains. Keep it clear of power lines, which may still be live, or come back to life without warning.
+- **A portable HF antenna.** For the high-frequency (HF) bands, 3 to 30 MHz, that reach beyond local range, a **dipole or a vertical** is a good choice for an emergency station: simple, light, quick to put up, and easy to make resonant, as [Dipoles and Verticals](dipoles_and_verticals.md) explains. Keep it clear of power lines, which may still be live, or come back to life without warning.
 - **Practice.** Section 48 of the Radiocommunication Regulations explicitly covers simulated emergencies, so exercises are legal and encouraged. Nets and drills are where procedures become habit.
 
 In Canada, Radio Amateurs of Canada organizes this work through its [Auxiliary Communications Service (ACS)](https://www.rac.ca/acs/), which replaced its earlier Amateur Radio Emergency Service program. ACS trains amateurs to a common standard to supplement communications for local emergency management and non-government organizations, through teams that work with the local emergency management coordinator.
@@ -158,43 +158,37 @@ In Canada, Radio Amateurs of Canada organizes this work through its [Auxiliary C
 
     ---
 
-    Distress first, then urgent, then routine.
+    Distress traffic comes first, urgent traffic second, and routine traffic last.
 
 -   **Signals**
 
     ---
 
-    MAYDAY three times on voice; SOS on CW. Life-threatening only; false distress is an offence.
+    The distress signal is MAYDAY three times on voice, or SOS in Morse. It's for a threat to life only, and a false distress call is an offence.
 
 -   **Making the call**
 
     ---
 
-    Who and where, what happened, what help. On a repeater, break in between transmissions.
+    A distress call says who and where you are, what has happened, and what help you need. On a busy repeater, break in between transmissions rather than waiting.
 
 -   **Hearing one**
 
     ---
 
-    Acknowledge, get the location and the need. If you can't help, tell the authorities and keep watch.
+    If you hear a distress call, acknowledge it and find out where the station is and what it needs. If you can't help directly, tell the authorities and keep listening in case you're needed.
 
 -   **Prowords**
 
     ---
 
-    RIC-22 (guidance, not law): MAYDAY distress, MAYDAY RELAY, PAN PAN urgency, SECURITE safety, SEELONCE MAYDAY silence, SEELONCE FEENEE distress over.
+    ISED's RIC-22, which is guidance rather than law, sets out the words other services use: MAYDAY and MAYDAY RELAY for distress, PAN PAN for urgency, SECURITE for safety, and SEELONCE MAYDAY and SEELONCE FEENEE to impose and lift silence.
 
 -   **Ready**
 
     ---
 
-    Power without the grid, charged batteries, a dipole or vertical, and practice. In Canada: RAC's ACS.
-
--   **On the exam**
-
-    ---
-
-    SOS or MAYDAY: only in life-threatening distress. Stranded, no risk to life: urgent. Voice distress: MAYDAY three times; Morse: SOS. On a repeater: break in between transmissions with call sign and situation. Preparing without AC power: communications during an outage. Handheld: charged batteries. Emergency HF antenna: dipole or vertical. Distress breaking in: acknowledge, determine location and assistance needed. Distress comes before emergency. Can't help: contact authorities and maintain watch.
+    A station that works without grid power needs charged batteries, a simple antenna such as a dipole or vertical, and practice. In Canada, RAC's Auxiliary Communications Service organizes that preparation.
 
 </div>
 

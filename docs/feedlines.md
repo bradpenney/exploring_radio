@@ -9,11 +9,11 @@ description: "How the cable between a radio and its antenna works: characteristi
 !!! abstract "Beginner"
     The first article in the **[Antennas & Feedlines](antennas_and_feedlines.md)** topic. Covers Basic exam section B-006 (Feedlines and Antenna Systems), topics B-006-001 to B-006-004. Before this: [Reactance and Impedance](reactance_and_impedance.md), [Decibels](decibels.md), and [What Is a Radio Wave?](what_is_a_radio_wave.md).
 
-Between every transmitter and its antenna is a cable, and the cable isn't just a wire. Thirty metres of the wrong coax on the 70 cm band can turn 100 W from the radio into 15 W at the antenna. The right coax on 10 MHz loses barely a tenth. A feedline is a component with its own impedance, speed, and loss, and choosing it is part of designing the station.
+Between every transmitter and its antenna is a cable, and the cable isn't just a wire. Thirty metres of the wrong coax at 400 MHz, just below the 70 cm band, turns 100 W from the radio into about 15 W at the antenna. The right coax at 10 MHz loses only about an eighth. A feedline is a component with its own impedance, speed, and loss, and choosing it is part of designing the station.
 
 Two ideas cover it:
 
-1. **A transmission line has a characteristic impedance set by its geometry.** The sizes and spacing of its conductors, and the insulation between them, fix a number in ohms that doesn't change with length. Coax made for amateur radio is 50 Ω.
+1. **A transmission line has a characteristic impedance set by its geometry.** The sizes and spacing of its conductors, and the insulation between them, fix a number in ohms that doesn't change with length. Transmitting coax for amateur radio is 50 Ω; 75 Ω coax, made for television, also turns up in amateur stations.
 2. **Every line loses some power, and the loss grows with length and frequency.** It's measured in decibels per unit length, so it adds up exactly like the gains and losses in [Decibels](decibels.md).
 
 Transmitting requires an Amateur Radio Operator Certificate with the right qualification for the band; choosing and installing a feedline doesn't.
@@ -22,7 +22,7 @@ Transmitting requires an Amateur Radio Operator Certificate with the right quali
 
 ## Idea One: Impedance From Geometry
 
-A **transmission line** carries RF energy from the transceiver to the antenna. Amateurs use three main kinds.
+A **transmission line** carries radio-frequency (RF) energy from the transceiver, the combined transmitter and receiver at the heart of most stations, to the antenna. Amateurs use three main kinds.
 
 <figure markdown>
   ![Three kinds of transmission line. Coaxial cable, cut back in layers: a jacket, a braid shield, a dielectric, and a centre conductor; it is unbalanced, with the shield grounded. Window line or twin-lead: two wires embedded side by side in insulation with windows cut out; it is balanced. Open-wire or ladder line: two bare wires held apart by insulated spreaders; also balanced.](images/feedlines/line_types.svg){ width="760" }
@@ -88,8 +88,8 @@ From Belden's datasheets, 100 W fed into 30 m (100 ft) of each cable:
 Three rules follow:
 
 - **Use only the length you need.** If the antenna is 15 m away, a 60 m coil of RG-58 loses four times the dB of a 15 m run. Cut off the excess.
-- **Go thicker as frequency rises.** RG-58 is acceptable for a short run on HF; on the 70 cm band (430–450 MHz) its loss is excessive, and changing from RG-213 to RG-58 means less power radiated from the antenna.
-- **Open-wire line has the lowest loss on HF.** It also tolerates a high standing wave ratio without excessive loss, which is why it's used with multiband antennas fed through a tuner.
+- **Go thicker as frequency rises.** RG-58 is acceptable for a short run on HF; at 400 MHz, just below the 70 cm band (430–450 MHz), it loses over 85% of the power in 30 m, and changing from RG-213 to RG-58 means less power radiated from the antenna.
+- **Open-wire line has the lowest loss on HF.** It also tolerates a high standing wave ratio (SWR, a measure of how far the antenna is from matching the line, covered in [SWR and Matching](swr_and_matching.md)) without excessive loss, which is why it's used with multiband antennas fed through a tuner.
 
 ---
 
@@ -109,7 +109,7 @@ Coax dominates amateur stations because it's usable almost anywhere. Its field i
 
     ---
 
-    Designed to be moisture resistant, with a constant impedance through the connector; preferred outdoors and at UHF.
+    Designed to be moisture resistant, with a constant impedance through the connector; a common choice outdoors and at UHF.
 
 -   **BNC**
 
@@ -125,7 +125,7 @@ Coax dominates amateur stations because it's usable almost anywhere. Its field i
 
 </div>
 
-Clean and tighten connectors regularly to keep their contact resistance low. Outdoors, water in a connector is the usual way a good feedline goes bad.
+Clean and tighten connectors regularly to keep their contact resistance low. Outdoors, water getting into a connector is a common way for a good feedline to go bad.
 
 ---
 
@@ -158,10 +158,10 @@ A simple and effective form is the **choke balun**: coax wound through a ferrite
 
 ??? question "1. Cut in Half"
 
-    A 20 m piece of 52 Ω line has 10 m cut off. What's the impedance of what's left?
+    A 20 m piece of RG-58 (51.5 Ω) has 10 m cut off. What's the impedance of what's left?
 
     ??? tip "Solution"
-        **52 Ω.** Characteristic impedance doesn't depend on length.
+        **51.5 Ω.** Characteristic impedance doesn't depend on length.
 
 ??? question "2. Same Impedance, Different Sizes"
 
@@ -208,37 +208,31 @@ A simple and effective form is the **choke balun**: coax wound through a ferrite
 
     ---
 
-    Coax (centre wire, dielectric, shield), window line, open-wire line.
+    Amateurs use three kinds of line: coax, with a centre wire, dielectric and shield; window line; and open-wire line.
 
 -   **Characteristic impedance**
 
     ---
 
-    Set by geometry: coax by the ratio of diameters and the dielectric; open wire by spacing and wire diameter. Independent of length.
+    A line's impedance is set by its geometry, not its length: for coax, the ratio of the two diameters and the dielectric between them; for open wire, the spacing and the wire's thickness.
 
 -   **Velocity factor**
 
     ---
 
-    Set mainly by the dielectric: about 0.66 for polyethylene; foam is faster and lower-loss.
+    Signals travel more slowly in a cable, mainly because of the dielectric: about 0.66 of free-space speed in solid polyethylene. Foam dielectrics are faster and lose less.
 
 -   **Loss**
 
     ---
 
-    In dB per unit length. Doubles with length; rises with frequency. Open wire lowest on HF.
+    Loss is stated in dB per unit length, so twice the cable loses twice the dB, and it rises with frequency. On HF, open-wire line loses least.
 
 -   **Connectors**
 
     ---
 
-    PL-259 on HF rigs, N for moisture resistance, BNC for low power and test gear, SMA on handhelds.
-
--   **On the exam**
-
-    ---
-
-    A transmission line connects the radio to the antenna. Impedance set by conductor dimensions and positions: coax by the ratio of diameters, open wire by spacing and diameter; length doesn't change it. A matched resistive 50 Ω load shows 50 Ω at the input; a mismatched load gives an input impedance that depends on line length. Velocity factor: the dielectric. Balun: balanced to unbalanced, between coax and dipole; coax to window line. Unbalanced: one conductor grounded. Coax: near metal, buried, icing; solid shield shields best; foam has lower loss; solid dielectric for chokes. RG-58 on 70 cm: excess loss. Open wire: lowest HF loss, tolerates high SWR. Loss in dB per length, up with length and frequency.
+    The PL-259 is the usual connector on HF radios, the Type N resists moisture, the BNC suits low power and test gear, and the SMA turns up on handhelds.
 
 </div>
 

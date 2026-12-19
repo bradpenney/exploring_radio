@@ -58,9 +58,9 @@ A CW contact uses the same order as voice, compressed. (The call signs below are
 
 - **Calling CQ:** send "CQ" three times, then "DE," then your call sign three times, ending with K.
 - **Answering a CQ:** send the other station's call sign twice, then "DE," then your call sign twice.
-- **Speed:** send CQ at a speed you can reliably receive, because whoever answers will usually match your speed.
-- **Spacing:** leave 150 to 500 Hz between your signal and a CW contact already in progress.
-- **Reports:** CW reports use all three RST digits, so 599 means perfectly readable, extremely strong, and a perfect tone, as [Making a Voice Contact](making_a_voice_contact.md#signal-reports) explains.
+- **Speed:** send CQ at a speed you can reliably receive, because whoever answers is likely to reply at the speed you sent.
+- **Spacing:** leave 150 to 500 Hz, the question bank's range, between your signal and a CW contact already in progress.
+- **Reports:** CW reports use all three digits of the RST system (readability, strength, tone), so 599 means perfectly readable, extremely strong, and a perfect tone, as [Making a Voice Contact](making_a_voice_contact.md#signal-reports) explains.
 
 The abbreviations that hold it together:
 
@@ -84,9 +84,9 @@ A few signals are sent as a single character with no gap between the letters, an
 | <span style="text-decoration: overline">AS</span> | ·–··· | Wait | Stand by. M.1677-1 asks for the reason and the probable duration if the wait will exceed ten minutes. |
 | <span style="text-decoration: overline">SK</span> | ···–·– | End of work | The end of the contact, sent in the last transmission, usually with 73. |
 | <span style="text-decoration: overline">KN</span> | –·––· | (not in M.1677-1) | Amateur convention: go ahead, **only the station I'm working**. Plain K invites anyone to reply. |
-| Eight dots | ········ | Error | An error: the last word was wrong and is about to be sent again. Two H's run together give exactly eight dots, which is why many operators think of it as <span style="text-decoration: overline">HH</span>. |
+| Eight dots | ········ | Error | An error: the last word was wrong and is about to be sent again. Two H's run together give exactly eight dots, which is why it's often written <span style="text-decoration: overline">HH</span>. |
 
-So the end of a contact might go "TNX FER QSO 73 <span style="text-decoration: overline">SK</span>" (thanks for the contact, best regards, end of work), with the station call signs in between, while a mid-contact turnover to one station ends with <span style="text-decoration: overline">KN</span> to tell anyone listening that the conversation isn't open to a third station yet.
+So the end of a contact might go "TNX FER QSO 73 <span style="text-decoration: overline">SK</span>" (thanks for the contact, best regards, end of work; QSO is the Q-code for a contact), with the station call signs in between, while a mid-contact turnover to one station ends with <span style="text-decoration: overline">KN</span> to tell anyone listening that the conversation isn't open to a third station yet.
 
 ### Q-Codes
 
@@ -184,37 +184,31 @@ QRM and QRN are worth keeping apart: QRM is man-made interference, other station
 
     ---
 
-    Dash = 3 dots; 1 dot within a letter, 3 between letters, 7 between words (ITU-R M.1677-1).
+    A dash lasts three dots. The gap is one dot within a letter, three between letters, and seven between words (ITU-R M.1677-1).
 
 -   **Procedure**
 
     ---
 
-    CQ ×3, DE, call ×3, K. Answer: their call ×2, DE, yours ×2. Send at a speed you can receive.
+    A CW call is CQ three times, DE, your call sign three times, then K. The answer is their call twice, DE, and yours twice. Send at a speed you can receive.
 
 -   **Abbreviations**
 
     ---
 
-    CQ calling any station; DE from; K go ahead; R received; DX distant station; 73 best regards. Prosigns run together: AR end of message, BT separator, AS wait, SK end of contact, KN go ahead (named station only, amateur custom), eight dots an error.
+    The everyday abbreviations are CQ (calling any station), DE (from), K (go ahead), R (received), DX (a distant station) and 73 (best regards). Prosigns are sent as one run-together character: AR ends a message, BT separates parts, AS means wait, SK ends the contact, KN invites only the named station, and eight dots mark an error.
 
 -   **Q-codes**
 
     ---
 
-    QRL? QRM QRN QRS QRX QRZ? QSB QSY QTH. A question mark turns a statement into a question.
+    Q-codes are three-letter abbreviations for fixed phrases, such as QRL? (is this frequency in use?), QRS (send more slowly) and QTH (my location). Adding a question mark turns a statement into a question.
 
 -   **Operating**
 
     ---
 
-    QSK hears between your dots and dashes. 150–500 Hz between CW signals.
-
--   **On the exam**
-
-    ---
-
-    CW CQ: CQ three times, DE, call three times. Answer: their call twice, DE, yours twice. Send at a speed you can receive. CQ: calling any station; DE: from; K: any station please reply; DX: distant station; 73: best regards; R: all received. QSK: receiving between dots and dashes. CW spacing: 150–500 Hz. QRS: send more slowly; QTH: my location; QRL?: frequency in use?; QSY: change frequency; QSB: fading; QRZ?: who is calling me; QRM: interference; QRN: static; QRX: I will call you again.
+    Full break-in, QSK, lets you hear the band between your own dots and dashes. Leave 150–500 Hz between your signal and other CW signals.
 
 </div>
 

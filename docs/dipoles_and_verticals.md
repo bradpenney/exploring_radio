@@ -9,7 +9,7 @@ description: "The two basic amateur antennas: half-wave dipoles (143 ÷ MHz) and
 !!! abstract "Beginner"
     The third article in the **[Antennas & Feedlines](antennas_and_feedlines.md)** topic, after [SWR and Matching](swr_and_matching.md). Covers Basic exam section B-006 (Feedlines and Antenna Systems), topics B-006-007, B-006-008, B-006-010, and B-006-012. Before this: [What Is a Radio Wave?](what_is_a_radio_wave.md), [Resonance and Tuned Circuits](resonance.md), and [SWR and Matching](swr_and_matching.md).
 
-A length of wire cut to the right size, hung between two trees and fed in the middle, is one of the best antennas an amateur can own. Stand a rod upright over a few more wires and you have the other. Almost every antenna on the air is one of these two, or a refinement of them, and both start from one number: the wavelength.
+A length of wire cut to the right size, hung between two trees and fed in the middle, is one of the best antennas an amateur can own. Stand a rod upright over a few more wires and you have the other. A great many antennas on the air are one of these two, or a refinement of them, and both start from one number: the wavelength.
 
 Two ideas cover them:
 
@@ -19,7 +19,7 @@ Two ideas cover them:
 Putting up and transmitting through an antenna needs an Amateur Radio Operator Certificate for the band you transmit on; building one and listening with it doesn't.
 
 !!! danger "Keep Every Antenna Clear of Power Lines"
-    Contact with overhead power lines is the leading cause of death in this hobby. Site every antenna, mast, and support so that if it falls, in any direction, it **cannot reach a power line**: the distance to the nearest line must be greater than the antenna's full height, plus a margin. Never throw a support line, raise a mast, or string a wire anywhere a line could be touched, and treat every overhead line as live.
+    Contact with an overhead power line is the most dangerous mistake you can make putting up an antenna, and it kills. Site every antenna, mast, and support so that if it falls, in any direction, it **cannot reach a power line**: the distance to the nearest line must be greater than the antenna's full height, plus a margin. Never throw a support line, raise a mast, or string a wire anywhere a line could be touched, and treat every overhead line as live.
 
 ---
 
@@ -42,7 +42,7 @@ $$
 |---|---|---|---|
 | Half-wave dipole | 3.75 MHz | 143 ÷ 3.75 | 38.13 m |
 | Half-wave dipole | 28.150 MHz | 143 ÷ 28.15 | 5.08 m |
-| Quarter-wave vertical | 21.125 MHz | 71.3 ÷ 21.125 | 3.37 m |
+| Quarter-wave vertical | 21.125 MHz | 71.3 ÷ 21.125 | 3.38 m |
 
 These lengths are starting points. Cut a little long, measure with an [antenna analyzer](swr_and_matching.md#reading-the-meter), and trim. The rules for trimming are the rules of any resonant circuit:
 
@@ -52,7 +52,7 @@ These lengths are starting points. Cut a little long, measure with an [antenna a
 - **Insulators set where it ends.** The insulators at the ends of a suspended wire limit its electrical length to the wire you measured, instead of continuing into the supports.
 
 !!! tip "On the exam: the 223 MHz half-wave"
-    For a half-wave antenna on 223 MHz, the question bank's answer is 67 cm, which is the free-space half wavelength, 150 ÷ 223. The 143 rule gives 64 cm. The other choices are far off (32, 105, 135 cm), so pick 67 cm, and remember that real antennas come out a little shorter.
+    For a half-wave antenna on 223 MHz, the question bank's answer is 67 cm, which is the free-space half wavelength, 150 ÷ 223. The 143 rule gives 64 cm. The other choices are far off (32, 105, 135 cm), so 67 cm is the one that fits. The bank is asking for the free-space figure; a real antenna for 223 MHz, cut by the 143 rule, comes out a few centimetres shorter.
 
 ---
 
@@ -68,8 +68,8 @@ No real antenna radiates equally in every direction. The reference for comparing
 ### The Half-Wave Dipole
 
 - **Pattern:** in free space, a **torus**, a donut shape around the wire. It radiates most broadside to the wire and almost nothing off its ends. A horizontal dipole with its ends pointing north and south radiates mostly **east and west**, ignoring the effect of the ground.
-- **Feed impedance:** about **73 Ω** in free space, close enough to 50 Ω coax for a usable match, and closer still once the ground and the height of the wire come into play.
-- **Gain:** about 2.15 dB over isotropic, the reference for dBd.
+- **Feed impedance**, the impedance the feedline sees where it connects: about **73 Ω** in free space, close enough to 50 Ω coax for a usable match, and closer still once the ground and the height of the wire come into play.
+- **Gain:** about 2.15 dB over isotropic, written **2.15 dBi**, which is why a dipole is the reference for dBd.
 
 ### Height Above Ground: The Takeoff Angle
 
@@ -108,7 +108,7 @@ An antenna's **polarization** is the orientation of its electric field relative 
 - **Horizontal polarization:** the electric lines of force are parallel to the Earth's surface. A dipole, or a Yagi with its elements, parallel to the ground is horizontally polarized.
 - **Vertical polarization:** the electric lines of force are perpendicular to the Earth's surface. A half-wave antenna mounted vertically, a dipole stood on end, and a whip are all vertically polarized.
 
-On VHF and UHF, where signals travel in straight lines or along the ground, the polarization arrives as it left: a vertically polarized wave arriving by ground wave is still vertical. So the receiving antenna should match. A vertical antenna receives a vertically polarized wave at higher strength than a horizontal one, and a mobile station's vertical whip is best received on a vertical antenna, such as a ground plane.
+On VHF and UHF, where signals travel in straight lines or along the ground, the polarization arrives as it left: a vertically polarized wave arriving by ground wave usually arrives still vertical, though reflections off hills and buildings can twist it. So the receiving antenna should match. A vertical antenna receives a vertically polarized wave at higher strength than a horizontal one, and a mobile station's vertical whip is best received on a vertical antenna, such as a ground plane.
 
 ---
 
@@ -136,7 +136,7 @@ An HF mobile antenna can't be a quarter wave long on 80 m, which would be nearly
 
 Three common designs get several bands from one antenna:
 
-- **Trap dipoles.** A trap is a coil and capacitor in parallel, placed partway along each side; at its resonant frequency it cuts off the wire beyond, as [Resonance and Tuned Circuits](resonance.md#where-tuned-circuits-work) explains. The advantage is multi-band operation; the disadvantage is that a trap antenna may radiate harmonics more readily, since it's resonant on more than one frequency.
+- **Trap dipoles.** A trap is a coil and capacitor in parallel, placed partway along each side; at its resonant frequency it cuts off the wire beyond, as [Resonance and Tuned Circuits](resonance.md#where-tuned-circuits-work) explains. The advantage is multi-band operation; the disadvantage, as the question bank puts it, is that a trap antenna may radiate harmonics more readily, since it's resonant on more than one frequency.
 - **End-fed half-wave (EFHW).** A half-wave wire fed at one end, through a [transformer](swr_and_matching.md#transformers), works on the bands where it's a whole number of half waves long: it's capable of multi-band operation from a single feed point.
 - **Random wire.** A wire of no particular length, fed through a tuner. It's easy to put up, but much of the station's wiring becomes part of the antenna, and you may experience RF feedback in the station: hot equipment cases, distorted audio, or a tingle from the microphone.
 
@@ -167,7 +167,7 @@ Three common designs get several bands from one antenna:
     About how long is a quarter-wave vertical for 21.125 MHz?
 
     ??? tip "Solution"
-        71.3 ÷ 21.125 ≈ **3.37 m**.
+        71.3 ÷ 21.125 ≈ **3.38 m**.
 
 ??? question "3. Moving Down the Band"
 
@@ -214,37 +214,31 @@ Three common designs get several bands from one antenna:
 
     ---
 
-    Half-wave dipole ≈ 143 ÷ f m; quarter-wave ≈ 71.3 ÷ f m. Longer or a series coil: lower frequency.
+    A half-wave dipole is about 143 ÷ f metres long and a quarter-wave vertical about 71.3 ÷ f. Making either longer, or adding a coil in series, lowers its resonant frequency.
 
 -   **Dipole**
 
     ---
 
-    Torus pattern, broadside; about 73 Ω in free space; 2.15 dBi. Over ground, height in wavelengths sets the takeoff angle: sin θ = λ ÷ 4h. A quarter wave up goes straight up (NVIS); higher means lower angles and longer hops.
+    A dipole radiates in a donut-shaped pattern, a torus, strongest broadside to the wire, with about 73 Ω feed impedance in free space and 2.15 dBi of gain. Over the ground, its height in wavelengths sets the takeoff angle: a quarter wave up sends energy straight up, and higher means lower angles and longer hops.
 
 -   **Polarization**
 
     ---
 
-    The electric field's orientation to the ground; it lies along the element. Match transmit and receive on VHF/UHF.
+    Polarization is the orientation of the electric field to the ground, and it lies along the antenna's element. On VHF and UHF, transmitting and receiving antennas should match.
 
 -   **Vertical**
 
     ---
 
-    Omnidirectional; radials complete it. Horizontal radials ≈ 36 Ω, drooping ≈ 50 Ω. Ground radials cut losses; 5/8 wave has more gain.
+    A vertical radiates equally in all horizontal directions, and its radials complete it: horizontal radials give about 36 Ω, drooping ones about 50 Ω. Ground radials cut losses, and a 5/8-wave vertical has more gain than a quarter wave.
 
 -   **Multi-band**
 
     ---
 
-    Traps (may radiate harmonics), EFHW, random wire (RF in the shack).
-
--   **On the exam**
-
-    ---
-
-    Horizontal polarization: E field parallel to the Earth; vertical: perpendicular; set by the E field's orientation. Isotropic: hypothetical point source, a sphere. Longer or series inductance: lower frequency; shorter: higher. End insulators limit electrical length. Trap: L and C in parallel. Quarter wave: 71.3 ÷ f (21.125 MHz: 3.37 m). Half wave: 143 ÷ f (28.150: 5.08 m; 3.75: 38.13 m); 223 MHz half wave: 67 cm. 5/8 wave: more gain. Roof whip: all horizontal directions. Drooping radials: closer to 50 Ω; 50 Ω coax at the base. Loading coil: tunes out capacitive reactance. Ground radials reduce losses. Dipole: torus, 73 Ω, N–S ends radiate E–W. EFHW: multi-band. Random wire: RF feedback. Traps: multi-band, may radiate harmonics.
+    Traps, end-fed half-wave antennas and random wires all let one antenna cover several bands. Each has a cost: traps may radiate harmonics more readily, and a random wire can bring RF into the shack.
 
 </div>
 

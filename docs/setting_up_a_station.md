@@ -29,7 +29,7 @@ A typical HF station runs, in order: transceiver, low-pass filter, standing wave
 
 ### Low-Pass Filter: Closest to the Transmitter
 
-The low-pass filter's job is to stop the transmitter's **harmonics**, the unwanted multiples of its frequency that land in the very high frequency (VHF) range above HF. [Curing Interference](curing_interference.md#the-low-pass-filter-at-the-transmitter) covers how it works. Here the question is only where it goes, and the answer follows from the job: **as close as possible to the transmitter's output**, so that every harmonic the transmitter makes passes through it before it reaches a cable long enough to radiate.
+The low-pass filter's job is to stop the transmitter's **harmonics**, the unwanted multiples of its frequency. An HF low-pass filter passes everything below about 30 MHz and stops the harmonics that land in the very high frequency (VHF) range above it, where they'd reach television and FM broadcast receivers. A low harmonic can still fall inside HF, as 3.5 MHz's second harmonic does at 7 MHz. [Curing Interference](curing_interference.md#the-low-pass-filter-at-the-transmitter) covers how it works. Here the question is only where it goes, and the answer follows from the job: **as close as possible to the transmitter's output**, so that every harmonic the transmitter makes passes through it before it reaches a cable long enough to radiate.
 
 - **With an external amplifier**, the filter goes **as close as possible to the amplifier's output**. An amplifier makes harmonics of its own, so the filter has to follow the last stage that can create them.
 - **Modern transceivers have a low-pass filter built in**, on the output, for the same reason: to reduce harmonic emissions at the source. An external one adds attenuation where a neighbour's television needs more.
@@ -106,12 +106,12 @@ The keyer helps form good characters **by regulating the lengths of the dits and
 On receive, the audio ends at a speaker or headphones. Headphones help most with weak signals in a noisy room, and before either, the receiver has two different tools for noise.
 
 <figure markdown>
-  ![Two receiver noise tools, for two kinds of noise. A noise blanker handles short, strong pulses such as ignition noise and electric fences: each pulse is recognised and the receiver is muted for it, so the output is the signal with gaps where the pulses were. DSP noise reduction handles steady hiss and static: it analyses the noise and signal and partly removes the noise; some always remains. Illustrative waveforms.](images/setting_up_a_station/noise_tools.svg){ width="760" }
+  ![Two receiver noise tools, for two kinds of noise. A noise blanker handles short, strong pulses such as ignition noise and electric fences: each pulse is recognized and the receiver is muted for it, so the output is the signal with gaps where the pulses were. DSP noise reduction handles steady hiss and static: it analyses the noise and signal and partly removes the noise; some always remains. Illustrative waveforms.](images/setting_up_a_station/noise_tools.svg){ width="760" }
   <figcaption>Match the tool to the kind of noise.</figcaption>
 </figure>
 
-- **Noise blanker:** recognises **high-amplitude, short-duration pulses** and blanks the receiver for each one. It's most effective against **impulse noise**: vehicle ignition, electric fences, some power-line arcing. Against steady noise it does nothing, and on a crowded band strong signals can fool it into adding distortion of its own.
-- **Digital signal processing (DSP) noise reduction:** **analyses the characteristics of the noise and the signal** and removes part of the noise. It works on steady hiss and static. It can't separate noise from signal perfectly, so turned up hard it makes voices sound watery.
+- **Noise blanker:** recognizes **high-amplitude, short-duration pulses** and blanks the receiver for each one. It's most effective against **impulse noise**: vehicle ignition, electric fences, some power-line arcing. Against steady noise it does nothing, and on a crowded band strong signals can fool it into adding distortion of its own.
+- **Digital signal processing (DSP) noise reduction:** **analyzes the characteristics of the noise and the signal** and removes part of the noise. It works on steady hiss and static. It can't separate noise from signal perfectly, so turned up hard it makes voices sound watery.
 
 ---
 
@@ -166,7 +166,7 @@ On receive, the audio ends at a speaker or headphones. Headphones help most with
     A neighbour's electric fence puts a regular tick-tick-tick on 80 m. Which receiver control helps most?
 
     ??? tip "Solution"
-        **The noise blanker.** The fence makes short, strong pulses, exactly what a blanker recognises and removes.
+        **The noise blanker.** The fence makes short, strong pulses, exactly what a blanker recognizes and removes.
 
 ---
 
@@ -178,43 +178,37 @@ On receive, the audio ends at a speaker or headphones. Headphones help most with
 
     ---
 
-    Transceiver, low-pass filter, SWR meter, tuner, antenna switch, antennas or dummy load. One job per box.
+    An HF station runs from the transceiver through a low-pass filter, an SWR meter, a tuner and an antenna switch to the antennas or a dummy load, with one job for each box.
 
 -   **Placement**
 
     ---
 
-    Low-pass filter at the transmitter's output, or the amplifier's. SWR meter right after the filter.
+    The low-pass filter goes right at the transmitter's output, or the amplifier's if there is one, and the SWR meter goes just after the filter.
 
 -   **Tuner and load**
 
     ---
 
-    The tuner lets an antenna work off its design band and needs retuning with frequency on solid-state rigs. The dummy load turns power into heat.
+    A tuner lets an antenna work away from its design band, and with a solid-state transmitter it needs retuning when you change frequency. A dummy load turns the transmitter's power into heat instead of radiating it.
 
 -   **Microphones**
 
     ---
 
-    Dynamic: built like a loudspeaker. Set the microphone gain before first use. A speech processor raises average power and intelligibility.
+    A dynamic microphone is built like a small loudspeaker. Set the microphone gain before you first transmit; a speech processor raises average power and makes the voice easier to understand.
 
 -   **Switching and keying**
 
     ---
 
-    T/R switching shares one antenna. VOX transmits when you speak. A keyer times the dits and dahs.
+    Transmit/receive switching lets one antenna serve both, VOX switches to transmit when you speak, and an electronic keyer times Morse dots and dashes.
 
 -   **Noise**
 
     ---
 
-    Noise blanker: short, strong pulses. DSP noise reduction: steady noise, partly removed.
-
--   **On the exam**
-
-    ---
-
-    Low-pass filter: as close as possible to the transceiver output, or to the external amplifier's output; built-in to reduce harmonics. SWR meter: checks the match, inserted right after the low-pass filter. Antenna switch: selects antenna or dummy load. Tuner: use an antenna off its band; adjust on frequency change with a solid-state final. Dummy load: dissipates RF, prevents radiation. Electronic keyer: regulates dit and dah lengths. Set microphone gain before first use. Speech processor: improves intelligibility; at 100% modulation, increases average power. VOX: transmits when you speak. T/R switching: one antenna for transmit and receive. Dynamic microphone: like a loudspeaker. Noise blanker: high-amplitude short-duration impulse noise. DSP noise reduction: analyses noise and signal, partly removes noise.
+    A noise blanker removes short, strong pulses. DSP noise reduction works on steady noise, and removes part of it rather than all.
 
 </div>
 

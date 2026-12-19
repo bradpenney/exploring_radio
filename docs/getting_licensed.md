@@ -6,9 +6,11 @@ description: "The Getting Licensed articles in reading order: how to get your Ca
 
 # Getting Licensed
 
-Every transmission on the amateur bands in Canada rests on one document: the Amateur Radio Operator Certificate. This topic covers how to earn it, what each qualification allows, and the rules in RBR-4 that every transmission has to follow. It's also section B-001 of the Basic exam, a quarter of the questions.
+Every transmission on the amateur bands in Canada rests on one document: the Amateur Radio Operator Certificate. This topic covers how to earn it, what each qualification allows, and the rules in RBR-4 that every transmission has to follow. It's also section B-001 of the Basic exam, a quarter of the questions: 25 of the 100, as the [question-bank deck page](tools/ised_basic_anki_deck.md) breaks down.
 
-No prior knowledge is needed; the articles quote ISED's own documents and name the issue of each.
+No prior knowledge is needed; the articles quote ISED's own documents and name the issue of each. Most people call this getting licensed, though the document itself is a certificate.
+
+A few names recur below. **ISED** (Innovation, Science and Economic Development Canada) is the federal department that regulates radio, and **RBR-4** is its standard for operating an amateur station. The **ITU**, the United Nations agency for telecommunications, sets the international rules; **CEPT** and **IARP** are the European and Inter-American permit systems for operating abroad. For antennas, **CPC-2-0-03** is ISED's siting procedure, **Safety Code 6** is Health Canada's limit on exposure to radio-frequency (RF) energy, and **EMCAB-2** is ISED's bulletin for settling interference complaints.
 
 <figure class="transit-map">
 --8<-- "docs/images/landing/getting_licensed.svg"

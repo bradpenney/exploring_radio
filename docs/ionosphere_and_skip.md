@@ -20,7 +20,7 @@ Two ideas explain HF propagation:
 
 ## Idea One: The Sun Builds the Ionosphere
 
-The ionosphere forms when solar radiation ionizes the outer atmosphere: extreme ultraviolet light and X-rays knock electrons free from atoms and molecules, between about 80 and 600 km up, according to [NOAA's Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/ionosphere). The question bank names ultraviolet as the type of radiation most responsible. Those free electrons are what bend radio waves.
+The ionosphere forms when solar radiation ionizes the outer atmosphere: extreme ultraviolet light and X-rays knock electrons free from atoms and molecules, between about 80 and 600 km up, according to [NOAA's Space Weather Prediction Center](https://www.spaceweather.gov/phenomena/ionosphere). By day the lowest region reaches a little further down, to about 60 km. The question bank names ultraviolet as the type of radiation most responsible. Those free electrons are what bend radio waves.
 
 <figure markdown>
   ![The ionosphere's regions by day and night, heights approximate. By day: the D region at about 60 to 90 kilometres, which absorbs low HF; the E region at about 90 to 150 kilometres; and the F region split into F1 and F2, which gives the longest skip. By night: the D region is gone, the E region is weak, and F1 and F2 merge into a single F region.](images/ionosphere_and_skip/regions.svg){ width="760" }
@@ -43,14 +43,15 @@ The D region explains a pattern every operator learns. In daylight it absorbs th
 
 ## Idea Two: Frequency, Angle, and Skip
 
-A radio wave entering the ionosphere is gradually **refracted**, bent, by the increasing density of free electrons, the way light bends entering water. If it bends enough before it reaches the top of the ionization, it curves back down to Earth as a sky wave. That's what causes **skip**.
+A radio wave entering the ionosphere is gradually **refracted**, bent, by the increasing density of free electrons, the way light bends entering water. If it bends enough before it reaches the top of the ionization, it curves back down to Earth as a **sky wave**, the name for any signal returned by the ionosphere (a **ground wave**, by contrast, follows the Earth's surface, as [Ground Wave and Line of Sight](ground_and_line_of_sight.md) explains). That's what causes **skip**, a signal leaping over the ground between where it leaves and where it lands.
 
 <figure markdown>
   ![A transmitter on the curved Earth with the F region above. A ground wave covers a short distance along the surface. Beyond it lies the skip zone, where nothing is heard: too far for the ground wave, too close for the sky wave. Sky waves going up at different angles are refracted back by the F region and land farther away; the first one lands at the end of the skip zone.](images/ionosphere_and_skip/skip.svg){ width="760" }
   <figcaption>The skip zone sits between the end of the ground wave and the first returning sky wave.</figcaption>
 </figure>
 
-- **Skip distance** is the minimum distance reached by a signal after one refraction by the ionosphere.
+- **Skip distance** is the shortest distance at which a signal comes back down after one refraction by the ionosphere: the far edge of the skip zone. Waves sent up more steeply than that pass through the ionosphere instead of returning.
+- **Hop distance** is how far any one returning wave travels before it lands, which depends on the angle it left at.
 - **The skip zone** is the area too distant for the ground wave but too close for the sky wave: the gap between where the ground wave ends and where the first refracted wave comes down. Stations there hear nothing, or only scatter.
 
 ### How Far One Hop Goes
@@ -62,7 +63,7 @@ The geometry of a hop is simple triangles.
   <figcaption>Lower angles and higher regions both stretch the hop.</figcaption>
 </figure>
 
-- **A higher radiation angle shortens the skip distance;** the skip is greatest when the angle between the ground and the radiated wave is smallest. That's why low-angle antennas are prized for long-distance work.
+- **A higher radiation angle shortens the hop;** the hop is longest when the angle between the ground and the radiated wave is smallest. That's why low-angle antennas are prized for long-distance work. The question bank uses "skip distance" for this hop length too, which is why it says skip distance is greatest at the lowest angle; the strict skip distance is simply the shortest hop the ionosphere will return.
 - **A higher refracting region lengthens it,** at the same angle.
 - **The limit:** even a wave leaving right along the horizon can only go so far before the Earth curves away. Working that out for a region at height *h* above an Earth of radius 6,371 km gives about 2,350 km for the E region at 110 km and 3,840 km for F2 at 300 km. Operators round these to the figures the exam uses: about **2,000 km per hop off the E region** and **4,000 km off F2**.
 
@@ -88,7 +89,7 @@ Whether a wave comes back depends on its frequency: the higher the frequency, th
 
 The MUF varies with the amount of solar radiation the ionosphere receives, so it rises every morning as ultraviolet increases and falls at night. Some practical consequences:
 
-- **20 m is the reliable daytime band.** It usually supports worldwide daytime propagation at any point in the solar cycle.
+- **20 m is the reliable daytime band.** It usually supports long-distance daytime propagation even near the bottom of the solar cycle, when the higher bands are closed.
 - **10 m needs a high MUF.** Listening for 10 m beacon stations, low-power transmitters that send their call signs continuously, is a quick test of whether a path to western Europe is open on 28 MHz.
 - **On the low bands, the MUF isn't the problem.** It's D-region absorption by day.
 
@@ -98,8 +99,8 @@ The MUF varies with the amount of solar radiation the ionosphere receives, so it
 
 HF signals rarely hold steady. A signal arriving by more than one path, a one-hop and a two-hop path for example, varies in strength as small changes in the ionosphere shift the paths' relative timing, the HF version of the [multipath fading](ground_and_line_of_sight.md#when-two-paths-arrive) heard on VHF.
 
-- **Selective fading** happens when different frequencies within one signal fade differently, because of phase differences between the signal's components at the receiver. It's more pronounced on **wide-bandwidth** signals, which is one reason HF voice is SSB, not FM: AM and wideband modes come out garbled as different parts of the signal fade at different moments.
-- **Polarization doesn't hold.** Refraction, reflection, and Faraday rotation in the ionosphere all change a wave's polarization along the way. That's why matching polarization matters on VHF and UHF but much less on HF.
+- **Selective fading** happens when different frequencies within one signal fade differently, because of phase differences between the signal's components at the receiver. It's more pronounced on **wide-bandwidth** signals, which is one reason HF voice is single sideband (SSB, explained in [Modulation](modulation.md)), not FM: AM and wideband modes come out garbled as different parts of the signal fade at different moments. The other main reason is space: an SSB signal needs about 3 kHz, half an AM signal's width and a fraction of FM's, and HF bands are narrow.
+- **Polarization rarely survives the trip.** Refraction, reflection, and Faraday rotation (a twisting of the wave's polarization by the Earth's magnetic field as it passes through the charged gas) all change a wave's polarization along the way. That's why matching polarization matters on VHF and UHF but much less on HF.
 
 ---
 
@@ -114,7 +115,7 @@ HF signals rarely hold steady. A signal arriving by more than one path, a one-ho
 
 ## Practice
 
-??? question "1. What Makes It"
+??? question "1. What Forms the Ionosphere"
 
     What causes the ionosphere to form?
 
@@ -137,10 +138,10 @@ HF signals rarely hold steady. A signal arriving by more than one path, a one-ho
 
 ??? question "4. Raising the Angle"
 
-    With the same refracting height, what does a higher radiation angle do to skip distance?
+    With the same refracting height, what does a higher radiation angle do to the length of a hop (what the question bank calls skip distance)?
 
     ??? tip "Solution"
-        It **decreases** it.
+        It **decreases** it: a steeper wave comes back down closer to the transmitter.
 
 ??? question "5. MUF"
 
@@ -166,37 +167,37 @@ HF signals rarely hold steady. A signal arriving by more than one path, a one-ho
 
     ---
 
-    Solar UV and X-rays ionize the upper atmosphere, about 80–600 km. Most ionized at midday, least before dawn.
+    Ultraviolet light and X-rays from the sun ionize the upper atmosphere, from about 60 km up by day to about 600 km. It's most ionized at midday and least just before dawn.
 
 -   **Regions**
 
     ---
 
-    D (absorbs, gone at night), E (below F), F (F1 and F2 by day). F2, the highest, gives the longest hops.
+    The D region absorbs low HF signals by day and fades away at night. The E region sits below the F region, which splits into F1 and F2 in daylight; F2, the highest, gives the longest hops.
 
 -   **Skip**
 
     ---
 
-    Refraction returns the wave. Skip zone: between ground wave and first sky wave. Lower angle or higher region: longer hop.
+    Refraction bends a wave back to Earth. Between the end of the ground wave and the first returning sky wave lies the skip zone, where nothing is heard. A lower angle or a higher region makes each hop longer.
 
 -   **Distances**
 
     ---
 
-    About 2,000 km per E hop, 4,000 km per F2 hop; farther needs multi-hop, with Earth reflections between.
+    One hop reaches about 2,000 km off the E region and 4,000 km off F2. Anything farther needs several hops, with the signal reflecting off the Earth in between.
 
 -   **MUF**
 
     ---
 
-    Critical frequency: vertical. MUF: highest that reaches a destination; varies with the sun. Optimum working frequency slightly lower.
+    The critical frequency is the highest one that returns from straight overhead; a slanting path returns much higher frequencies, up to the MUF. The MUF moves with the sun, and the most reliable frequency sits a little below it.
 
 -   **On the exam**
 
     ---
 
-    Ionosphere: solar radiation, mainly UV. D: closest, least useful, absorbs low HF by day (160/80 m and AM broadcast). F splits into F1 and F2 by day; E below F; F2 highest, longest range. Most ionized midday, least before dawn. Skip zone: too far for ground wave, too near for sky wave. Skip distance: minimum distance after one refraction; caused by refraction; greatest at the lowest angle; higher angle shorter; higher region longer. Hops: F2 4,000 km, E 2,000 km; 5,000 km: multi-hop; Earth reflection between hops. NVIS: medium-range HF in difficult terrain. Critical frequency: highest at vertical incidence. MUF varies with solar radiation, rises with UV. Below the MUF: bent back. Oblique angle: above the critical frequency. 10 m beacons test the MUF. 20 m: worldwide daytime at any point in the cycle. 80 m: worst in summer daytime. Optimum working frequency: slightly lower than the MUF. Multipath on HF: fading and signal-strength variations; selective fading worse at wide bandwidths; ionosphere changes polarization.
+    The question bank uses "skip distance" for the length of a hop as well as for the shortest distance a sky wave returns. That's why its answers say skip distance is greatest at the lowest angle; [How Far One Hop Goes](#how-far-one-hop-goes) shows how the two meanings fit together.
 
 </div>
 

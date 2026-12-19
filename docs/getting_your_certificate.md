@@ -9,7 +9,7 @@ description: "How to get a ham radio licence in Canada: the Basic Qualification 
 !!! abstract "Beginner"
     This article opens the **Getting Licensed** topic. No prior knowledge required. Covers Basic exam section B-001 (Regulations and Policies), topics B-001-002, B-001-004, and B-001-022, and touches B-001-013, B-001-015, and B-001-017.
 
-In Canada, the right to transmit on the amateur bands never expires, and the government charges nothing for it. There's no licence to renew and no annual fee: one 100-question multiple-choice exam, written in front of a volunteer examiner, earns an **Amateur Radio Operator Certificate** that lasts for life, along with a call sign of your own. People commonly call it a ham radio licence; the formal name is the certificate, and it's the only authorization an amateur station needs.
+In Canada, the right to transmit on the amateur bands never expires, and the government charges nothing for the first certificate and call sign. There's no licence to renew and no annual fee: one 100-question multiple-choice exam, written in front of a volunteer examiner, earns an **Amateur Radio Operator Certificate** that lasts for life, along with a call sign of your own. People commonly call it a ham radio licence; the formal name is the certificate, and it's the only authorization an amateur station needs.
 
 Two ideas shape everything about it:
 
@@ -69,7 +69,7 @@ RIC-3 section 4.5 summarizes the privileges, and RBR-4 sets the details:
 |---|---|---|
 | **Basic** | 70% on the 100-question Basic exam | Every amateur band above 30 MHz. Up to 250 W DC input power. Build commercially designed transmitter kits; reprogram radios by software (no circuit changes). Operate cross-band repeaters. |
 | **Basic with Honours** | 80% or more on the same exam | Everything in Basic, plus every amateur band below 30 MHz |
-| **Morse Code (5 w.p.m.)** | Send and receive Morse at 5 words per minute for three minutes, 100% pass mark | With Basic: every amateur band, including HF |
+| **Morse Code (5 words per minute)** | Send and receive Morse at 5 words per minute for three minutes, 100% pass mark | With Basic: every amateur band, including HF |
 | **Advanced** | 70% on a separate 50-question exam | Every band below 30 MHz (with Basic), up to 1,000 W DC input, build and modify transmitters, set up repeaters and club stations, remote control of stations |
 
 Basic's power limit has a precise form in RBR-4 section 10.2: 250 W of direct-current input "to the anode or collector circuit of the transmitter stage that supplies radio frequency energy to the antenna", or, measured as output, 560 W peak envelope power for single-sideband transmitters and 190 W carrier power for everything else. Later articles unpack those terms; for now, a typical handheld radio puts out a few watts, so the limit is generous.
@@ -221,48 +221,42 @@ A few beliefs about the Canadian certificate come from older rules or from the U
 
     ---
 
-    Free to issue, never renewed. Keep your mailing address current within 30 days.
+    The certificate is free to issue and never needs renewing. The one ongoing duty is to tell ISED within 30 days if your mailing address changes.
 
 -   **70% and 80%**
 
     ---
 
-    70% earns Basic, every band above 30 MHz. 80% earns Honours, adding the HF bands below 30 MHz.
+    A mark of 70% earns Basic, which opens every band above 30 MHz. A mark of 80% earns Basic with Honours, which adds the HF bands below 30 MHz.
 
 -   **More qualifications, any order**
 
     ---
 
-    Morse Code (5 w.p.m.) and Advanced add privileges, but Basic must come first.
+    The Morse Code (5 words per minute) and Advanced qualifications add privileges, and can be earned in either order once you hold Basic.
 
 -   **A public exam**
 
     ---
 
-    100 questions, one per topic area, from a published bank of 984. No time limit, unlimited retakes.
+    The exam has 100 questions, one from each topic area of a published bank of 984. There's no time limit, no age limit, and no limit on retakes.
 
 -   **Accredited examiners**
 
     ---
 
-    In person or by video, anywhere in Canada. They may charge a fee; ISED doesn't.
+    Volunteer examiners hold the exam in person or by video anywhere in Canada. ISED charges nothing, though an examiner may charge a fee to cover costs.
 
 -   **Your call sign**
 
     ---
 
-    Prefix by where you live, suffix by your choice, assigned for life. Two-letter suffixes need five years.
-
--   **On the exam**
-
-    ---
-
-    Certificate valid for life; first certificate free; $60 to change a call sign; 30 days to report a new address; 48 hours to show your certificate to an inspector; no age limit; Basic first, others in any order; Morse at 5 w.p.m.; no exemptions for disability; examiners may charge a fee to recover costs.
+    The prefix and region digit come from where you live, and you choose the suffix. It's assigned for life; changing it costs $60, and two-letter suffixes need five years with Basic.
 
 </div>
 
 !!! tip "On the exam: the station-copy questions"
-    Two questions in the bank ask where the certificate should be kept: one expects "at the station", the other "at the address provided to ISED". The regulations themselves only require you to show it, or a copy, within 48 hours of an inspector's request. Learn both answers as the bank words them.
+    Two questions in the bank ask where the certificate should be kept: one expects "at the station", the other "at the address provided to ISED". The regulations themselves only require you to show it, or a copy, within 48 hours of an inspector's request. The two answers fit together: a copy at the station and the original at your registered address both let you meet that 48-hour rule, which is why the bank accepts each in its own question.
 
 ---
 

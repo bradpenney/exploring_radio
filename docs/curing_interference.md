@@ -9,13 +9,15 @@ description: "How hams cure interference: low-pass, high-pass, band-pass and not
 !!! abstract "Beginner"
     The second article in the **[Station & Safety](station_and_safety.md)** topic, after [Why Interference Happens](why_interference_happens.md). Covers Basic exam section B-008 (Interference and Suppression), topic B-008-005 and the cures in B-008-001 and B-008-002. Before this: [Why Interference Happens](why_interference_happens.md), [Reactance and Impedance](reactance_and_impedance.md), and [Feedlines](feedlines.md).
 
-Most interference complaints end with a filter costing less than a tank of gas and a neighbour who's glad to have their television back. The ones that turn sour usually went wrong in the order of events: a filter fitted at the wrong end, a neighbour's equipment opened without asking, or a station that was never shown to be clean before anyone else was asked to do anything.
+Many interference complaints end with an inexpensive filter and a neighbour who's glad to have their television back. The ones that turn sour usually went wrong in the order of events: a filter fitted at the wrong end, a neighbour's equipment opened without asking, or a station that was never shown to be clean before anyone else was asked to do anything.
 
 [Why Interference Happens](why_interference_happens.md) sorted every case by where the fault lives: a signal that's wrong is fixed at the source, and a signal that's right but too strong is fixed at the victim. This article follows the same rule, in the order the work should go:
 
 1. **At the source:** make your own station clean, with a low-pass filter, ferrites, and a few habits.
 2. **At the victim:** stop RF (radio-frequency energy) from getting in, with the filter or choke that matches how it gets in.
 3. **Between people:** work the complaint through with the neighbour, and know where Innovation, Science and Economic Development Canada (ISED) fits.
+
+The terms below come from that article. The **fundamental** is the signal you mean to send, and **harmonics** are its whole-number multiples; **splatter** is a voice signal spread too wide by overmodulation. **Overload** is a clean signal too strong for a receiver, and **intermodulation** is two strong signals mixing into a third. **Field strength**, in volts per metre, is how strong a signal is at a given place, and HF means the 3 to 30 MHz bands, VHF the 30 to 300 MHz range above them.
 
 ---
 
@@ -116,7 +118,7 @@ Intermodulation gets the same treatment. Two strong signals can't mix in a front
 Audio equipment rectifies RF picked up on its leads, so the cure is to stop the leads acting as antennas:
 
 - **Ferrite cores** on the speaker leads, power cord, and interconnects, with the cable wound through several times.
-- **Shorter leads.** A shorter wire is a poorer antenna at HF. Coiled-up surplus length on a speaker lead is still an antenna.
+- **Shorter leads.** At HF, a lead that's only a small fraction of a wavelength long is a poor antenna, so shortening it helps. Coiled-up surplus length on a speaker lead is still an antenna.
 - **Shielded audio cable** in place of bare speaker wire, and, if those don't do it, an audio filter at the speaker terminals.
 
 ISED's own [self-help page for audio equipment](https://ised-isde.canada.ca/site/spectrum-management-telecommunications/en/safety-and-compliance/cutting-through-interference-audio-recording-and-stereo-equipment) (modified 2025-10-24) gives an owner the same steps, plus a test that finds the entry point: disconnect every accessory and reconnect one at a time, and if the volume control has no effect, disconnect the speaker wires and listen on headphones. If the interference disappears, it was coming in on the speaker leads.
@@ -235,37 +237,31 @@ That's how the opening's good endings happen: a clean station first, the right f
 
     ---
 
-    Low-pass passes below the cutoff, high-pass above, band-pass a range; band-reject and notch stop a range or one frequency.
+    Filters are named for what they let through: a low-pass passes below its cutoff, a high-pass above it, and a band-pass a range between. A band-reject filter stops a range, and a notch stops a single frequency.
 
 -   **At the source**
 
     ---
 
-    A low-pass filter after the transmitter for harmonics; covers on; drive and gain by the meters; antenna away from the house; less power; a log.
+    A clean station has a low-pass filter after the transmitter to stop harmonics, its covers on, drive and microphone gain set by the meters, and its antenna away from the house. Lower power and a log of what happened help too.
 
 -   **Ferrites**
 
     ---
 
-    Choke common-mode RF on a cable while the differential-mode signal passes. Several turns raise the impedance.
+    A ferrite choke stops common-mode RF travelling on the outside of a cable while the wanted signal inside passes. Several turns through the core raise its impedance.
 
 -   **At the victim**
 
     ---
 
-    High-pass at a TV for overload; band-pass or notch at receivers; ferrites and short leads for audio; a plug-in filter at the phone. The owner installs.
+    A high-pass filter at a TV cures overload, a band-pass or notch filter helps other receivers, ferrites and shorter leads cure audio equipment, and a plug-in filter goes at the telephone. The equipment's owner is the one who installs them.
 
 -   **The order**
 
     ---
 
-    Your own home first, a clean station, test together, filters at their end. ISED for harmful interference; EMCAB-2 decides responsibility.
-
--   **On the exam**
-
-    ---
-
-    Ideal notch: attenuate one frequency, pass all others. Attenuates below 60 MHz: high-pass; above 40 MHz: low-pass; above and below a range: band-pass. Match a filter's impedance to the line to avoid reflection. SDR hearing higher-frequency stations: low-pass. AC line filter: low-pass. Signal very close: notch. Field day per-band receivers, and 2 m overloaded by adjacent land mobile: band-pass. 31 m broadcaster into 40 m and 30 m: band-reject. TV overload: high-pass at the TV first; intermod: a suitable filter at the receiver. Home entertainment and audio wires: coils on ferrite cores; speaker leads act as antennas, so shorten them or wrap them around a ferrite core. Telephone: a modular plug-in RFI filter close to the phone.
+    Check your own home first, make your station clean, then test together with the neighbour before filters go on their equipment. ISED steps in for harmful interference, and EMCAB-2 decides who is responsible.
 
 </div>
 

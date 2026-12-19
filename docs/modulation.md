@@ -50,7 +50,7 @@ Voice for radio is trimmed to about 300 to 3,000 Hz, enough to understand speech
 
 An AM signal has three parts: the **carrier** and **two sidebands**, one above and one below. Each sideband reaches as far from the carrier as the highest audio frequency. With voice up to 3 kHz, the upper sideband runs to 3 kHz above the carrier and the lower to 3 kHz below, so AM occupies **twice the highest audio frequency: 6 kHz**.
 
-AM is simple but wasteful. Both sidebands carry the same information, mirror images of each other, and the carrier carries none at all. Even at full modulation, the carrier holds two-thirds of the transmitted power. RBR-4 section 11 also caps AM: "An amateur station transmitting amplitude modulation is limited to no more than 100% modulation." Past that, the envelope collapses to zero on every dip, the audio distorts, and the signal throws energy far outside its 6 kHz.
+AM is simple but wasteful. Both sidebands carry the same information, mirror images of each other, and the carrier carries none at all. Even at full modulation, the carrier holds two-thirds of the transmitted power: at 100% each sideband carries a quarter of the carrier's power, so together they add only half as much again. RBR-4 section 11 also caps AM: "An amateur station transmitting amplitude modulation is limited to no more than 100% modulation." Past that, the envelope collapses to zero on every dip, the audio distorts, and the signal throws energy far outside its 6 kHz.
 
 ### SSB: One Sideband, No Carrier
 
@@ -65,13 +65,13 @@ Because there's no carrier, the RF output follows the audio exactly. With the di
 
 Three consequences of that design show up on the exam and on the air:
 
-- **Tune accurately.** The receiver has to reinsert the missing carrier at the right frequency to recover the voice. Be off by more than about 100 Hz and voices sound high-pitched or growly. SSB is the mode where tuning accuracy matters most.
+- **Tune accurately.** The receiver has to reinsert the missing carrier at the right frequency to recover the voice. The question bank's figure is about 100 Hz: off by more than that, voices sound high-pitched or growly. SSB is the mode where tuning accuracy matters most.
 - **Peak envelope power.** An SSB signal's power rises and falls with the voice, so its power is stated as **peak envelope power (PEP)**: the average power during one RF cycle at the crest of the modulation envelope. RBR-4's limit for Basic holders is 560 W PEP, as [What You May Transmit](what_you_may_transmit.md#how-strong-power) explains.
 - **Linear amplification.** Every stage after the modulator must amplify in proportion, a linear amplifier. A nonlinear one distorts the envelope, and SSB voice through it is unintelligible.
 
 ### FM: Deviation and Width
 
-In FM, the amount the carrier frequency swings away from its centre is the **deviation**. A louder input produces a larger excursion, so audio level is set by deviation. Amateur VHF and UHF FM voice, including most repeaters, commonly uses 5 kHz.
+In FM, the amount the carrier frequency swings away from its centre is the **deviation**. A louder input produces a larger excursion, so audio level is set by deviation. Amateur VHF and UHF FM voice, repeaters included, commonly uses 5 kHz.
 
 FM spreads the widest. A widely used estimate, Carson's rule, puts the bandwidth at about twice the deviation plus the highest audio frequency:
 
@@ -98,7 +98,7 @@ Each mode has a characteristic fault, and each one widens the signal or degrades
   <figcaption>Overdriven SSB doesn't get louder for long; it gets wider.</figcaption>
 </figure>
 
-- **SSB: splatter.** Too much microphone gain, or too much speech processing, **overmodulates** the transmitter. The signal distorts and spreads into the frequencies on either side, interfering with stations nearby. The **automatic level control (ALC)** limits audio peaks so the transmitter isn't overdriven, and the ALC meter is the guide: set the microphone gain so voice peaks never take it past its range. RBR-4 section 11 requires every voice station to have "a means of… indicating or preventing overmodulation."
+- **SSB: splatter.** Too much microphone gain, or too much speech processing, **overmodulates** the transmitter. The signal distorts and spreads into the frequencies on either side, interfering with stations nearby. The **automatic level control (ALC)** limits audio peaks so the transmitter isn't overdriven, and the ALC meter is the guide: set the microphone gain so voice peaks never take it past its range. RBR-4 section 11 requires a station with a voice (radiotelephone) transmitter to be equipped with "a means of… indicating or preventing overmodulation."
 - **FM: overdeviation and underdeviation.** Speaking too loudly into the microphone deviates the signal too far, and other stations hear it loud but distorted, though on frequency. Set too low, say 2.5 kHz into a repeater expecting 5 kHz, and your audio sounds weak. And if the microphone fails, an FM transmitter keeps sending a carrier with nothing on it: an unmodulated carrier.
 - **CW: chirp.** **Chirp** is a small shift in the transmitter's frequency each time a dit or dah is sent, heard as a "tweep" on every element. It usually means the oscillator's supply voltage sags when the transmitter keys; the fix is a power supply that holds its voltage steady under changing load.
 
@@ -181,37 +181,31 @@ A receiver needs a filter about as wide as the signal it's copying. Too wide let
 
     ---
 
-    Changing a carrier to carry information: on and off (CW), amplitude (AM, SSB), or frequency (FM).
+    Modulation changes a carrier so it carries information: switching it on and off (CW), varying its strength (AM and SSB), or varying its frequency (FM).
 
 -   **Sidebands**
 
     ---
 
-    Modulation creates them, and they carry the information. Bandwidth is set by them.
+    Modulating a carrier creates sidebands, and the sidebands carry the information. How far they spread sets the signal's bandwidth.
 
 -   **AM**
 
     ---
 
-    Carrier plus two sidebands; twice the highest audio, 6 kHz. Limited to 100% modulation.
+    AM sends a carrier and two sidebands, twice as wide as the highest audio frequency: 6 kHz for voice. RBR-4 limits it to 100% modulation.
 
 -   **SSB**
 
     ---
 
-    One sideband, no carrier, 2–3 kHz. LSB below the dial frequency, USB above. Measured in PEP; needs linear amplifiers and accurate tuning.
+    SSB sends one sideband and no carrier, in 2–3 kHz. Lower sideband sits below the dial frequency and upper sideband above it; power is measured as PEP, and both amplifiers and tuning have to be accurate.
 
 -   **FM**
 
     ---
 
-    Frequency swings by the deviation; about 16 kHz at 5 kHz deviation. Good audio from weak signals; capture effect. Not below 28 MHz.
-
--   **On the exam**
-
-    ---
-
-    Narrowest to widest: CW, SSB, FM. CW is an interrupted carrier; chirp is a frequency shift on each element, prevented by steady supply voltage. AM varies amplitude: carrier and two sidebands, 6 kHz for 3 kHz audio. SSB: 2–3 kHz, tune within 100 Hz, PEP, linear amplifier; too much mic gain or processing causes splatter; set mic gain by the ALC meter; a balanced modulator suppresses the carrier; LSB at 7,100 kHz with 1 kHz tone is 7,099 kHz. FM: deviation; 10–20 kHz at 5 kHz deviation; louder audio, bigger excursion; related to phase modulation; capture effect; no microphone means an unmodulated carrier; too loud means distortion. Too narrow a receiver filter loses information: 2.4 kHz for SSB, 250 Hz for CW.
+    In FM the carrier's frequency swings by the deviation, giving a signal about 16 kHz wide at 5 kHz deviation. It delivers clean audio from weak signals and the capture effect, but it's too wide for the bands below 28 MHz.
 
 </div>
 

@@ -9,7 +9,7 @@ description: "Where Canada's amateur radio rules come from, what an ISED radio i
 !!! abstract "Beginner"
     This article is in the **Getting Licensed** topic, after [Across Borders](across_borders.md). Covers Basic exam section B-001 (Regulations and Policies), topics B-001-001 and B-001-003.
 
-Most amateurs never meet a radio inspector. The bands are largely self-policing: operators who hear a problem usually sort it out between themselves. But behind that courtesy is real law, with inspectors who can seize equipment, a Minister who can suspend a certificate, and fines that reach $50,000 for repeat violations.
+Plenty of amateurs operate for years without meeting a radio inspector. Operators who hear a problem on the air can often sort it out between themselves. But behind that courtesy is real law, with inspectors who can seize equipment, a Minister who can suspend a certificate, and fines that reach $50,000 for repeat violations.
 
 Two ideas cover the machinery:
 
@@ -82,11 +82,11 @@ The Act has two separate penalty systems.
 - **Prosecution.** Section 10(1) makes several acts offences "punishable on summary conviction": operating without an authorization (section 4), a false distress signal (section 9(1)(a)), interfering "without lawful excuse" (section 9(1)(b)), ignoring a Minister's interference order, or breaking a regulation that has no penalty of its own. An individual faces "a fine not exceeding five thousand dollars or … imprisonment for a term not exceeding one year, or … both." Section 10(2) adds a fine of up to $5,000 for obstructing or misleading an inspector.
 - **Administrative monetary penalties.** Section 15.1 makes a contravention of section 4(1), among others, a **violation**: an individual is liable to a penalty "not exceeding $25,000 and, for a subsequent contravention, a penalty not exceeding $50,000." No court is involved; ISED issues a notice of violation. Section 15.11(2) says the purpose "is to promote compliance with this Act and not to punish."
 
-Section 4(1) is the one most relevant to an amateur: no one may operate radio apparatus "except under and in accordance with a radio authorization." Your certificate is that authorization, and it covers the amateur bands only. Transmitting outside them is operating outside your authorization, and the person responsible is the control operator.
+Section 4(1) is the one most relevant to an amateur: no one may operate radio apparatus "except under and in accordance with a radio authorization." Your certificate is that authorization, and it covers the amateur bands only. Transmitting outside them is operating outside your authorization, and the person responsible is the control operator, the certificate holder in charge of the station while it transmits.
 
 ### False Signals
 
-The Act's term is a "false or fraudulent distress signal, message, call or radiogram of any kind" (section 9(1)(a)). A fake "MAYDAY" is the obvious case, but the exam's broader rule is simply that transmitting false information is never permitted: not as a joke, not to hide your identity, and not to exaggerate an emergency so help comes faster.
+The Act's term is a "false or fraudulent distress signal, message, call or radiogram of any kind" (section 9(1)(a)). A fake "MAYDAY" is the obvious case. The question bank states a broader rule, that transmitting false information is never permitted: not as a joke, not to hide your identity, and not to exaggerate an emergency so help comes faster. The section quoted here covers distress traffic only; the bank's rule is wider than that wording.
 
 ---
 
@@ -134,7 +134,7 @@ The Act's term is a "false or fraudulent distress signal, message, call or radio
     You transmit just outside an amateur band for a quick test at low power. Is that allowed?
 
     ??? tip "Solution"
-        **No.** It's operating outside your authorization (section 4(1)); there's no exception for low power or short tests, and the control operator is responsible.
+        **No.** It's operating outside your authorization (section 4(1)); section 4(1) makes no exception for low power or short tests, and the control operator is responsible.
 
 ??? question "6. The Maximum"
 
@@ -153,43 +153,43 @@ The Act's term is a "false or fraudulent distress signal, message, call or radio
 
     ---
 
-    The Radiocommunication Act creates the offences and penalties and delegates the details.
+    The Radiocommunication Act creates the offences and penalties, and hands the details to the Regulations and the Minister's standards.
 
 -   **Two branches**
 
     ---
 
-    Cabinet makes the Regulations, which define the amateur service. The Minister sets standards like RBR-4 and runs the system through ISED.
+    Cabinet makes the Regulations, which define the amateur service. The Minister sets standards such as RBR-4, and ISED, the Minister's department, runs the system day to day.
 
 -   **Inspectors**
 
     ---
 
-    May enter most places at a reasonable time; a home only with consent, a warrant, or exigent circumstances. Force only with a peace officer and a warrant authorizing it.
+    An inspector may enter most places at a reasonable time, but a home only with consent, a warrant, or in exigent circumstances. Force needs both a peace officer and a warrant that authorizes it.
 
 -   **Your duties**
 
     ---
 
-    Assist, answer reasonable requests, don't obstruct or mislead. Show your certificate within 48 hours.
+    You must help an inspector, answer reasonable questions, and neither obstruct nor mislead them. You have 48 hours to show your certificate.
 
 -   **Suspension**
 
     ---
 
-    With consent; after notice and a chance to respond; or on notice alone for unpaid fees. Never with no notice.
+    A certificate can be suspended with your consent, after notice and a chance to respond, or on notice alone for unpaid fees. It can't be suspended without any notice at all.
 
 -   **Penalties**
 
     ---
 
-    Prosecution: up to $5,000 and a year. Administrative: up to $25,000, then $50,000.
+    A prosecution can bring up to $5,000 and a year in prison. An administrative monetary penalty, with no court involved, can reach $25,000, then $50,000 for a repeat.
 
 -   **On the exam**
 
     ---
 
-    The Act authorizes the Regulations and the standards (RBR-4) and states the offences and penalties. ISED administers the Act. The Regulations define the amateur radio service. False distress and interference: up to $5,000, one year, or both. A fake MAYDAY is a "false or fraudulent" message. Transmitting off the amateur bands is prohibited and the control operator can be penalized. False information is never permitted. No suspension without notice. No home entry without consent or a warrant.
+    The question bank asks which document states the offences and penalties; the answer is the Act, since the Regulations and RBR-4 sit under it. It also states a wider rule against transmitting false information than the distress provision quoted here.
 
 </div>
 
@@ -201,7 +201,7 @@ The Act's term is a "false or fraudulent distress signal, message, call or radio
 
 ## What's Next
 
-The most common reason an amateur deals with ISED isn't an inspection; it's an antenna. [Antennas and Neighbours](antennas_and_neighbours.md) covers putting one up, keeping RF exposure within Safety Code 6, and settling interference complaints.
+An amateur is more likely to deal with ISED over an antenna than an inspection. [Antennas and Neighbours](antennas_and_neighbours.md) covers putting one up, keeping exposure to radio-frequency (RF) energy within Health Canada's Safety Code 6 limits, and settling interference complaints.
 
 ---
 

@@ -6,7 +6,9 @@ description: "Station & Safety in reading order: how an HF station fits together
 
 # Station & Safety
 
-A station is more than a radio and an antenna. It shares a neighbourhood with televisions, stereos, and telephones, and it has to keep its operator safe from the voltages and fields it creates. This topic covers both. It starts with the station itself, then two articles that together are the whole of section B-008 of the Basic exam, Interference and Suppression.
+A station is more than a radio and an antenna. It shares a neighbourhood with televisions, stereos, and telephones, and it has to keep its operator safe from the voltages and fields it creates. This topic covers both. It starts with the station itself, then two articles that together cover section B-008 of the Basic exam, which ISED's question bank calls Interference and Suppression.
+
+The summaries below assume a few terms. **HF** is the 3 to 30 MHz range; **SWR** measures how well the antenna matches the line; a **dummy load** absorbs a transmitter's power instead of radiating it; **VOX** switches to transmit when you speak; **intermodulation** (intermod) is two strong signals mixing into a third; and **parasitics** are unwanted oscillations inside a transmitter. **ISED** is the federal department that regulates radio.
 
 <figure class="transit-map">
 --8<-- "docs/images/landing/station_and_safety.svg"

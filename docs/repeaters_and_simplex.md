@@ -9,7 +9,7 @@ description: "How amateur repeaters work: input and output frequencies, the 600 
 !!! abstract "Beginner"
     The second article in the **[On the Air](on_the_air.md)** topic, after [The Amateur's Code](amateurs_code.md). Covers Basic exam section B-002 (Operating and Procedures), topic B-002-001 and the simplex questions of B-002-003. Before this: [Ground Wave and Line of Sight](ground_and_line_of_sight.md) and [Modulation](modulation.md).
 
-Most new Canadian amateurs make their first contact through a repeater: a handheld radio, a few watts, and a machine on a hilltop or tower that hears them across a city and passes the signal on. A 5 W handheld in a valley can't reach a friend on the far side of the hill. The repeater on top can reach both.
+Many new amateurs make their first contact through a repeater: a handheld radio, a few watts, and a machine on a hilltop or tower that hears them across a city and passes the signal on. A 5 W handheld in a valley can't reach a friend on the far side of the hill. The repeater on top can reach both.
 
 Two ideas cover local VHF and UHF operating:
 
@@ -29,15 +29,15 @@ A repeater is a receiver and a transmitter connected together, on a high site. I
   <figcaption>You transmit on the input; everyone hears you on the output.</figcaption>
 </figure>
 
-The difference between the two frequencies is the **offset**. On the 2 m band, the standard difference between a repeater's transmit and receive frequencies is **600 kHz**. Your radio handles it automatically once the offset is programmed: you listen on the output and transmit 600 kHz away, on the input.
+The difference between the two frequencies is the **offset**. On the 2 m band, the standard difference between a repeater's transmit and receive frequencies is **600 kHz**. On 70 cm it's **5 MHz**: the [Radio Amateurs of Canada (RAC) 70 cm band plan](https://www.rac.ca/432-mhz-70-cm-page/) puts repeater outputs at 442–445 MHz and their inputs 5 MHz higher, at 447–450 MHz. Once the offset is programmed into a memory channel, the radio does the switching: you listen on the output and it transmits on the input.
 
 ### The Band Plan
 
-Repeaters, simplex channels, satellites, and weak-signal modes all share 144–148 MHz. Who goes where is set by a **band plan**, a voluntary division of the band that keeps incompatible modes from interfering with each other. In Canada, Radio Amateurs of Canada (RAC) publishes it.
+Repeaters, simplex channels, satellites, and weak-signal modes (SSB and CW contacts on very faint signals) all share 144–148 MHz. Who goes where is set by a **band plan**, a voluntary division of the band that keeps incompatible modes from interfering with each other. In Canada, RAC publishes it.
 
 <figure markdown>
   ![The 2 metre band from 144 to 148 megahertz, laid out according to the Radio Amateurs of Canada band plan approved in 2020. APRS is at 144.390 megahertz. Repeater outputs are at 145.100 to 145.500 and 146.610 to 147.390 megahertz; repeater inputs at 146.010 to 146.370 and 147.600 to 147.990 megahertz; satellites at 145.800 to 146.000; FM simplex at 146.400 to 146.595, with 146.520 the national calling frequency. Inputs and outputs are paired 600 kilohertz apart.](images/repeaters_and_simplex/band_plan.svg){ width="760" }
-  <figcaption>The band edges are law; the segments inside are a gentlemen's agreement.</figcaption>
+  <figcaption>The band edges are law; the segments inside are a convention everyone follows.</figcaption>
 </figure>
 
 From the [RAC 2 m band plan](https://www.rac.ca/?p=4072), approved in October 2020:
@@ -45,7 +45,7 @@ From the [RAC 2 m band plan](https://www.rac.ca/?p=4072), approved in October 20
 | Segment | Use | Status |
 |---|---|---|
 | 144.000–148.000 MHz | The 2 m band | Law (RBR-4 Schedule I) |
-| 144.390 MHz | National APRS frequency | Band-plan convention |
+| 144.390 MHz | National APRS (Automatic Packet Reporting System, for positions and short messages) frequency | Band-plan convention |
 | 146.010–146.370 MHz | Repeater inputs, 600 kHz below outputs 146.610–146.970 | Band-plan convention |
 | 146.400–146.595 MHz | FM simplex | Band-plan convention |
 | 146.520 MHz | National FM calling frequency | Band-plan convention |
@@ -57,7 +57,7 @@ From the [RAC 2 m band plan](https://www.rac.ca/?p=4072), approved in October 20
 
 Two features control who gets through a repeater and for how long:
 
-- **CTCSS (Continuous Tone-Coded Squelch System).** A steady sub-audible tone, below the voice band, sent along with your audio. A receiver set for CTCSS activates its audio output only when that tone is present. Many repeaters require the right tone before they'll pass a signal, which keeps out interference and signals meant for other repeaters on the same channel.
+- **CTCSS (Continuous Tone-Coded Squelch System).** Squelch is the circuit that keeps a receiver silent until a signal arrives; CTCSS adds a key to it. It's a steady sub-audible tone, below the voice band, sent along with your audio. A receiver set for CTCSS activates its audio output only when that tone is present. Many repeaters require the right tone before they'll pass a signal, which keeps out interference and signals meant for other repeaters on the same channel.
 - **Time-out timer.** A repeater interrupts lengthy transmissions. If you talk too long without a break, it stops repeating you until you let go of the microphone.
 
 <figure markdown>
@@ -157,37 +157,31 @@ A repeater may cover a whole region, so everyone in range shares it. The convent
 
     ---
 
-    Receive on the input, retransmit on the output, from a high site. Extend the range of portable and mobile stations.
+    A repeater on a high site receives on its input frequency and retransmits on its output, extending the range of portable and mobile stations.
 
 -   **Offsets and plans**
 
     ---
 
-    2 m offset: 600 kHz. Band plans are voluntary; coordination recommends frequencies to avoid interference.
+    The offset between input and output is 600 kHz on 2 m and 5 MHz on 70 cm. Band plans are voluntary, and frequency coordination recommends repeater frequencies so that repeaters don't interfere with each other.
 
 -   **Tones and timers**
 
     ---
 
-    CTCSS: a sub-audible tone that opens the receiver. Time-out timers cut off long transmissions.
+    Many repeaters open only for a signal carrying the right CTCSS tone, a sub-audible tone below the voice band. A time-out timer cuts off any transmission that runs too long.
 
 -   **Etiquette**
 
     ---
 
-    Their call, then yours. Join in a break. Pause, keep it short, use plain language.
+    To call a station, give their call sign, then yours, and join a conversation by giving your call sign in a break. Pause between transmissions, keep them short, and use plain language.
 
 -   **Simplex**
 
     ---
 
-    Same frequency, no repeater. Check the input first; avoid repeater inputs; 146.520 to call, then move.
-
--   **On the exam**
-
-    ---
-
-    Contact on a repeater: their call sign, then yours. Main purpose: range for portable and mobile stations. Frequency coordination: recommending frequencies to minimize interference. Time-out timer: interrupts lengthy transmissions. CTCSS: sub-audible tone that activates receiver audio. Pause to listen for others; keep it short for emergencies; join with your call sign in a break; "Where are you?". 2 m offset: 600 kHz. Simplex: same frequency; use it when signals are reliable without the repeater; VHF/UHF for local; avoid repeater inputs; test by listening on the repeater input; move off a repeater frequency. Signal report through a repeater: quality as heard through the repeater.
+    Simplex means both stations on one frequency, with no repeater. Check whether you can hear the other station on the repeater's input first, stay off repeater inputs, and after calling on 146.520 MHz, move to another frequency.
 
 </div>
 
@@ -199,7 +193,7 @@ A repeater may cover a whole region, so everyone in range shares it. The convent
 
 ## What's Next
 
-Repeaters carry most local talk; the rest of the bands are reached by calling and answering directly. [Making a Voice Contact](making_a_voice_contact.md) covers phonetics, calling CQ, sharing a busy band, and signal reports.
+Repeaters carry a lot of local talk; the rest of the bands are reached by calling and answering directly. [Making a Voice Contact](making_a_voice_contact.md) covers phonetics, calling CQ, sharing a busy band, and signal reports.
 
 ---
 

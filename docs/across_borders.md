@@ -33,7 +33,7 @@ Article 25 of the Radio Regulations is the amateur service's international ruleb
 
 - **25.1, contact is allowed by default:** "Radiocommunication between amateur stations of different countries shall be permitted unless the administration of one of the countries concerned has notified that it objects to such radiocommunications." If a country has filed an objection, you may not contact its amateurs.
 - **25.2, what you may say internationally:** transmissions between amateur stations of different countries "shall be limited to communications incidental to the purposes of the amateur service" and "remarks of a personal character." That matches the Canadian rules in [What You May Say](what_you_may_say.md), applied across borders.
-- **25.5, Morse code is each country's call:** "Administrations shall determine whether or not a person seeking a licence to operate an amateur station shall demonstrate the ability to send and receive texts in Morse code signals." Canada made it optional; some countries still require it.
+- **25.5, Morse code is each country's call:** "Administrations shall determine whether or not a person seeking a licence to operate an amateur station shall demonstrate the ability to send and receive texts in Morse code signals." Canada made it optional, and each country still makes its own choice.
 - **25.9B, visitors are each country's call too:** an administration "may determine whether or not to permit a person who has been granted a licence to operate an amateur station by another administration to operate an amateur station while that person is temporarily in its territory."
 
 ### The Three ITU Regions
@@ -60,7 +60,7 @@ A **third party** is someone without an amateur certificate who takes part in a 
   <figcaption>The operators are amateurs; everyone else on the link is a third party.</figcaption>
 </figure>
 
-The ITU starting point, No. 25.3, is strict: international third-party messages only "in case of emergencies or disaster relief." But it lets each country decide: "An administration may determine the applicability of this provision to amateur stations under its jurisdiction." Canada decided generously. RBR-4 section 6, in full:
+The ITU starting point, No. 25.3, is strict: international third-party messages only "in case of emergencies or disaster relief." But it lets each country decide: "An administration may determine the applicability of this provision to amateur stations under its jurisdiction." Canada permits it, with one limit set by the other country. RBR-4 section 6, in full:
 
 > Any foreign administration may permit its amateur stations to communicate on behalf of third parties without having to enter into any special arrangements with Canada. Canada does not prohibit international communications on behalf of third parties. In cases of emergencies or disaster relief, international third-party communications are expressly permitted unless specifically prohibited by a foreign administration.
 
@@ -70,7 +70,7 @@ So from Canada's side, third-party traffic is allowed with any amateur station. 
 
 ## Idea Two: Visitors to Canada
 
-Section 42 of the Regulations lists who may operate in the amateur service. Besides Canadian certificate holders, it includes two kinds of visitor: a holder of a United States amateur licence who is a United States citizen, and a citizen of another country holding that country's amateur authorization, if "a reciprocal arrangement that allows similar privileges to Canadians exists between that other country and Canada."
+Section 42 of the Regulations lists who may operate in the amateur service. Besides Canadian certificate holders, it includes two kinds of visitor: a holder of a United States amateur licence who is a United States citizen, and a citizen of another country holding that country's amateur authorization, if "a reciprocal arrangement that allows similar privileges to Canadians exists between that other country and Canada." A third route, for holders of a licence under the European CEPT system (described below), comes from ISED's licensing circular rather than section 42, so visitors arrive in three ways:
 
 <figure markdown>
   ![Three kinds of visitor operating in Canada. From the United States: no permit is needed; they use their FCC call sign plus "portable" or "mobile" and the Canadian prefix for where they are, under RBR-4 section 9, and must be United States citizens. With a CEPT licence: privileges equal to a Canadian with Basic and Advanced, under RIC-3 section 8.2.1, but no more than their own licence. From other countries: they must be citizens of the issuing country, which must give Canadians similar privileges, under section 42(i) of the Regulations.](images/across_borders/visitors.svg){ width="760" }
@@ -93,7 +93,7 @@ Going the other way, RBR-4 section 7 puts it plainly: amateurs outside Canada "a
 </figure>
 
 - **The United States.** Basic is enough and no permit is needed. RIC-3: "Canadian amateurs operating in the U.S. have the same privileges as they have in Canada, and are limited by U.S. band edges and mode restrictions." The FCC requires a Canadian to put the United States call-area indicator after the call sign ([47 CFR 97.119(g)](https://www.ecfr.gov/current/title-47/part-97/section-97.119)). By voice, that's your call sign, "portable" or "mobile," then the United States call area, plus your location by city and state at least once per contact. That applies offshore too: a station 7 kilometres off Florida is inside United States territorial waters, which extend 12 nautical miles (about 22 kilometres) from the coast under the [United Nations Convention on the Law of the Sea](https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf), Article 3, so United States band limits apply.
-- **CEPT countries.** A permit under T/R 61-01 lets you operate in participating countries, mostly in Europe. RIC-3 requires both Basic and Advanced, with your call sign on your certificate, and Radio Amateurs of Canada (RAC) issues the permits on ISED's behalf. You identify with the host country's prefix, a stroke, then your call sign: in the United Kingdom, a Canadian whose call sign is the made-up VA1XYZ would send "M/VA1XYZ."
+- **CEPT countries.** A permit under T/R 61-01 lets you operate in participating countries: the European members, plus the non-European countries, Canada among them, that have joined. RIC-3 requires both Basic and Advanced, with your call sign on your certificate, and Radio Amateurs of Canada (RAC) issues the permits on ISED's behalf. You identify with the host country's prefix, a stroke, then your call sign: in the United Kingdom, a Canadian whose call sign is the made-up VA1XYZ would send "M/VA1XYZ."
 - **International Amateur Radio Permit (IARP) countries.** The IARP comes from an Inter-American convention among countries of the Organization of American States. RAC issues it in two classes. Class 2, for holders of Basic, covers "all the amateur allocations above 30 MHz." Class 1, which RIC-3 lists for Basic with Morse Code (12 w.p.m.), adds every amateur band.
 - **Anywhere else.** Contact the country's administration "well in advance," as RIC-3 puts it, and follow whatever conditions it sets.
 
@@ -142,7 +142,7 @@ A permit issued for travel "has no legal status in Canada," RIC-3 notes for both
 
 ??? question "5. A Trip to France"
 
-    You hold Basic with Honours. Can you get a CEPT permit for France?
+    You hold Basic with Honours (80% on the Basic exam, which adds the bands below 30 MHz). Can you get a CEPT permit for France?
 
     ??? tip "Solution"
         **No.** RIC-3 requires both Basic and Advanced for a CEPT T/R 61-01 permit.
@@ -164,43 +164,37 @@ A permit issued for travel "has no legal status in Canada," RIC-3 notes for both
 
     ---
 
-    The ITU Radio Regulations bind Canada; ISED administers the Act, Regulations, and RBR-4 inside them.
+    Canada is bound by the ITU Radio Regulations, an international treaty. Inside that framework, ISED administers the Act, the Regulations and RBR-4.
 
 -   **Article 25**
 
     ---
 
-    International contacts are allowed unless a country objects. Content limited to amateur purposes and personal remarks. Each country decides on Morse and on visitors.
+    International contacts are allowed unless a country objects, and they're limited to amateur purposes and personal remarks. Each country decides for itself whether to test Morse and how to treat visitors.
 
 -   **Three regions**
 
     ---
 
-    Region 1: Europe, Africa, the Middle East, the former Soviet Union. Region 2: the Americas, including Canada. Region 3: the rest of Asia and Oceania.
+    Canada is in Region 2, with the rest of the Americas. Region 1 covers Europe, Africa, the Middle East and the former Soviet Union; Region 3 covers the rest of Asia and Oceania.
 
 -   **Third parties**
 
     ---
 
-    Canada allows international third-party traffic with any station. The other country decides for its end. Emergencies: expressly permitted unless a foreign administration prohibits it.
+    Canada allows international third-party traffic with any station, but the other country decides for its end. In emergencies it's permitted unless a foreign administration specifically prohibits it.
 
 -   **Visitors to Canada**
 
     ---
 
-    Americans: no permit, own call sign plus "portable" and the Canadian prefix. CEPT holders: Basic plus Advanced privileges. Others: a reciprocal arrangement and home citizenship.
+    American citizens with a United States licence need no permit and add "portable" and the Canadian prefix to their own call sign. CEPT licence holders get Basic-plus-Advanced privileges, and other visitors need a reciprocal arrangement and their home country's citizenship.
 
 -   **Canadians abroad**
 
     ---
 
-    United States: Basic, no permit, United States band edges. CEPT: Basic plus Advanced. IARP: Basic, above 30 MHz for Class 2. Elsewhere: ask first.
-
--   **On the exam**
-
-    ---
-
-    Canada is in Region 2; Europe and Africa are Region 1; Australia, Japan, and Southeast Asia are Region 3. In the United States you follow United States band limits, including 7 km offshore. CEPT needs Advanced; identify as host prefix, "stroke," your call sign. In the United States, your call sign, "portable" or "mobile," then the United States call area. Americans in Canada give their location by city and province at least once per contact. Third-party traffic: personal and non-commercial only.
+    In the United States, Basic is enough and United States band edges apply. A CEPT permit needs Basic and Advanced, an IARP needs only Basic, and anywhere else you check with that country first.
 
 </div>
 

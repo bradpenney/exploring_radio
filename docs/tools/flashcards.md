@@ -11,7 +11,7 @@ description: "Free Anki flashcards for each article on Exploring Radio. Add an a
 
 Reading an article once leaves very little behind a month later. Spaced repetition fixes that by showing each card again just before you'd forget it, at gaps that grow from days to months. Anki is the free app that does the scheduling.
 
-Articles on this site end with a small deck of their own, usually 5 to 15 cards, just after the Quick Recap. You add an article's cards when you finish reading it, and they join every card you've already added. Over months the collection grows into one deck, built in the order you learned it.
+Articles on this site end with a small deck of their own, usually 5 to 15 cards, in a Flashcards section just after the Quick Recap, the summary near each article's end. You add an article's cards when you finish reading it, and they join every card you've already added. Over months the collection grows into one deck, built in the order you learned it.
 
 ## Article Cards and the Exam-Prep Deck
 
@@ -29,7 +29,7 @@ This site offers two kinds of Anki deck, built for two different jobs, and they 
 
     ---
 
-    **For the test.** All 984 questions in ISED's Basic Qualification bank, worded exactly as the exam words them, in one deck. It's useful only as a whole, so it's one download.
+    **The exam's own questions.** All 984 questions in ISED's Basic Qualification bank, worded exactly as the exam words them, in one deck. It's useful only as a whole, so it's one download.
 
 </div>
 
@@ -43,12 +43,12 @@ The article flashcards come in two kinds, because radio needs both the ideas and
 
 **Problem cards** carry a green *Problem* label. They give you a calculation to work before you flip the card, usually in your head with the methods the article teaches. The back shows the worked solution.
 
-!!! tip "Grade yourself honestly"
+!!! tip "Grade the method, not the answer"
     On a problem card, press *Again* if any step was wrong, even when the final number matched. The method is what you're training, and a lucky answer will fail you the next time.
 
 ## How the Deck Grows
 
-Every article's cards go under one parent deck, organised by topic and then by article:
+Every article's cards go under one parent deck, organized by topic and then by article:
 
 ```text title="Deck layout in Anki" linenums="1"
 Exploring Radio
@@ -63,13 +63,13 @@ Studying the top-level *Exploring Radio* deck reviews everything due across all 
 
 ## Adding an Article's Cards
 
-The button at the end of an article downloads its `.apkg` file. To add it:
+The download button in each article's Flashcards section gets its `.apkg` file. To add it:
 
 1. Download the article's `.apkg` file.
 2. In Anki, choose **File → Import** and select the file. On a phone, open the downloaded file and choose Anki.
 3. The new cards appear under *Exploring Radio*, next to every article you've already added.
 
-Re-importing is always safe. Every card has a permanent identity, so if an article's cards are corrected later, importing the file again updates those cards in place and keeps your review history. It never creates duplicates.
+Re-importing is safe. Every card has a permanent identity, so if an article's cards are corrected later, importing the file again updates those cards in place and keeps your review history, without creating duplicates. The exception is a card whose identity changes, for example one replaced by a new card rather than corrected: that arrives as a new card, and the old one stays until you delete it.
 
 !!! warning "Suspend cards, don't delete them"
     If a card isn't useful to you, **suspend** it (right-click in the browser, then *Toggle Suspend*). A deleted card comes back the next time you import its article, but a suspended card stays out of your reviews permanently.

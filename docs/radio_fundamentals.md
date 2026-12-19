@@ -8,7 +8,7 @@ description: "The Radio Fundamentals articles in reading order: frequency and wa
 
 Everything an antenna, a feedline, or a receiver does comes down to a few ideas about signals: how fast they alternate, how long each wave is, and how strong they are compared with something else. This topic covers that theory, the radio-specific part of the Basic exam's sections B-004 and B-005.
 
-It starts where [Start Here](start_here.md) leaves off. The electricity underneath, from voltage to capacitors and inductors, lives on [Exploring Electronics](https://electronics.bradpenney.io/); these articles link to it rather than repeat it.
+It starts where [Start Here](start_here.md) leaves off. The electricity underneath, from voltage to capacitors and inductors, lives on [Exploring Electronics](https://electronics.bradpenney.io/); these articles link to it rather than repeat it. Two short forms appear throughout: **AC**, alternating current, which reverses direction many times a second, and **RF**, radio frequency, AC fast enough to radiate as a radio wave. An **S-unit** is a step on a receiver's signal-strength meter.
 
 <figure class="transit-map">
 --8<-- "docs/images/landing/radio_fundamentals.svg"

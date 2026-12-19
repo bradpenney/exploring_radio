@@ -9,12 +9,12 @@ description: "Why radio measures gain and loss in decibels: 3 dB doubles power, 
 !!! abstract "Beginner"
     The second article in the **[Radio Fundamentals](radio_fundamentals.md)** topic, after [What Is a Radio Wave?](what_is_a_radio_wave.md). Covers Basic exam section B-005 (Basic Electronics and Theory), topic B-005-008, plus the S-meter questions in B-002-006 and the dBi questions in B-006. Before this: [Ohm's Law and Power](https://electronics.bradpenney.io/ohms_law/).
 
-A transmitter makes 100 watts. The coax loses some of it, an amplifier adds some, the antenna focuses it, the path to a distant station loses almost all of it, and that station's receiver picks up a few hundred-billionths of a milliwatt. Writing that chain in watts means multiplying and dividing numbers that span twelve powers of ten. Writing it in decibels means adding and subtracting small numbers.
+A transmitter makes 100 watts. The coax loses some of it, an amplifier adds some, the antenna focuses it, the path to a distant station loses almost all of it, and that station's receiver picks up a faint signal of a few hundred-billionths of a milliwatt. Writing that chain in watts means multiplying and dividing numbers that span twelve powers of ten. Writing it in decibels means adding and subtracting small numbers.
 
 Two ideas make that work:
 
 1. **A decibel is a ratio, not an amount.** It says how many times bigger or smaller one power is than another, on a scale where equal steps are equal multiplications.
-2. **On that scale, multiplying becomes adding.** Gains and losses in a chain simply add up in dB. Two anchors, +3 dB doubles power and +10 dB multiplies it by ten, are enough to work out every exam question by hand.
+2. **On that scale, multiplying becomes adding.** Gains and losses in a chain simply add up in dB. Two anchors, +3 dB doubles power and +10 dB multiplies it by ten, are enough to work out most decibel problems by hand. Two fixed values, 2.15 dB for a dipole and 6 dB per S-unit, cover the rest.
 
 Ratios of power come straight from [Ohm's Law and Power](https://electronics.bradpenney.io/ohms_law/) on Exploring Electronics; everything here is about comparing those powers.
 
@@ -37,11 +37,11 @@ The logarithm counts powers of ten. A ratio of 10 is one power of ten, so 10 dB;
 
 - **Gains are positive, losses negative.** +3 dB doubles the power; −3 dB halves it. 0 dB means no change.
 - **The two anchors.** +3 dB is ×2 and +10 dB is ×10. Everything else on the ruler is built from them, because adding decibels multiplies ratios: 6 dB is 3 + 3, so ×2 × 2 = ×4. 9 dB is 3 + 3 + 3, so ×8. 13 dB is 10 + 3, so ×20. 20 dB is 10 + 10, so ×100.
-- **Why radio uses it.** Real signals span enormous ranges. A transmitter's 100 W and a received signal at S9 on HF differ by about 123 dB, a number you can hold in your head.
+- **Why radio uses it.** Real signals span enormous ranges. A transmitter's 100 W and a strong received signal on HF, one reading S9 on the receiver's signal-strength meter (explained below), differ by about 123 dB, a number you can hold in your head.
 
 ### When the Decibel Has a Reference
 
-A decibel on its own is a ratio. Add a fixed reference and it becomes an amount. The most common is **dBm**, decibels relative to one milliwatt: 0 dBm is 1 mW, +30 dBm is 1 W, and +50 dBm is 100 W. Receivers deal in negative dBm. The International Amateur Radio Union's Region 1 standard for S-meters, described below, puts S9 on the HF bands at −73 dBm, about 50 billionths of a milliwatt.
+A decibel on its own is a ratio. Add a fixed reference and it becomes an amount. The most common is **dBm**, decibels relative to one milliwatt: 0 dBm is 1 mW, +30 dBm is 1 W, and +50 dBm is 100 W. Receivers deal in negative dBm. The S-meter standard of the International Amateur Radio Union (IARU) Region 1, its branch for Europe, Africa and the Middle East, described below, puts S9 on the HF bands at −73 dBm, about 50 billionths of a milliwatt: a strong signal next to the faint one in the opening example.
 
 Voltages compare differently. Power goes as the square of voltage, so the decibel for a voltage ratio uses 20 instead of 10: doubling the voltage is 6 dB, because it quadruples the power.
 
@@ -61,9 +61,9 @@ Two exam-style examples:
 - **An amplifier on a handheld.** A 9 dB amplifier is 3 + 3 + 3 dB, so ×2 × 2 × 2 = ×8. A 2 W handheld becomes 16 W.
 - **A lossy feedline.** A feedline with 6 dB of loss is −3 − 3 dB, so ÷2 ÷ 2 = ÷4. A 100 W transmitter delivers 25 W to the antenna. Three-quarters of the power warms the coax.
 
-The same reasoning runs backward. An amplifier that takes 5 W to 50 W multiplies by 10, so its gain is 10 dB. Going from 1 W to 2 W is 3 dB, and so is going from 100 W to 200 W: the decibel cares only about the ratio. A device marked "Gain = 10 dB" is almost certainly an amplifier.
+The same reasoning runs backward. An amplifier that takes 5 W to 50 W multiplies by 10, so its gain is 10 dB. Going from 1 W to 2 W is 3 dB, and so is going from 100 W to 200 W: the decibel cares only about the ratio. A device marked "Gain = 10 dB" is most likely an amplifier; an antenna's gain is usually quoted in dBi or dBd, covered below.
 
-The Canadian rules use the same idea. RBR-4 section 10.1 says an amplifier installed at an amateur station "shall not be capable of exceeding by more than 3 dB" the power limits for your qualification: it may be built to reach no more than twice the limit, as [What You May Transmit](what_you_may_transmit.md#how-strong-power) explains.
+The Canadian rules use the same idea. RBR-4, ISED's standard for operating an amateur station, says in section 10.1 an amplifier installed at an amateur station "shall not be capable of exceeding by more than 3 dB" the power limits for your qualification: it may be built to reach no more than twice the limit, as [What You May Transmit](what_you_may_transmit.md#how-strong-power) explains.
 
 ---
 
@@ -86,7 +86,7 @@ The IARU Region 1 standard sets **one S-unit at 6 dB**, a factor of 4 in power. 
 | 150 W → 15 W | ÷10, −10 dB | "20 dB over S9" → "10 dB over S9" |
 | 100 W → 0.1 W | ÷1,000, −30 dB | "30 dB over S9" → S9 |
 
-The last row is a courtesy lesson as much as arithmetic. A local station reading you 30 dB over S9 on 2 m simplex would hear you perfectly well at a tenth of a watt, and the extra 99.9 W only spreads your signal further over everyone else on the frequency.
+The last row is a courtesy lesson as much as arithmetic. A local station reading you 30 dB over S9 on 2 m simplex (direct, without a repeater) would hear you perfectly well at a tenth of a watt, and the extra 99.9 W only spreads your signal further over everyone else on the frequency.
 
 ---
 
@@ -101,7 +101,7 @@ An antenna can't create power, but it can concentrate it in some directions at t
 
 - **dBi** compares the antenna with an **isotropic** radiator: an ideal point that radiates equally in every direction. It can't be built, but it's the cleanest reference.
 - **dBd** compares it with a **half-wave dipole**. An ideal dipole has 2.15 dB of gain over isotropic, so **dBi = dBd + 2.15**. An antenna quoted at 4.1 dBi has about 2.0 dB of gain over a dipole.
-- **Two antennas, twice the power.** Stacking two identical antennas, correctly phased, ideally doubles the forward gain: +3 dB. Two 10 dBi Yagis stacked give about 13 dBi.
+- **Two antennas, twice the power.** Stacking two identical antennas, correctly phased (fed so their signals add in step), ideally doubles the forward gain: +3 dB. Two 10 dBi Yagis (directional beam antennas, covered in [Beam Antennas](beam_antennas.md)) stacked give about 13 dBi.
 
 ---
 
@@ -169,37 +169,31 @@ An antenna can't create power, but it can concentrate it in some directions at t
 
     ---
 
-    dB = 10 log₁₀(P₂ ÷ P₁). It compares two powers; it isn't an amount.
+    A decibel compares two powers: dB = 10 log₁₀(P₂ ÷ P₁). It describes a ratio, not an amount.
 
 -   **Two anchors**
 
     ---
 
-    +3 dB = ×2, +10 dB = ×10. Negative dB divides: −3 dB halves, −6 dB quarters.
+    Adding 3 dB doubles the power and adding 10 dB multiplies it by ten. Negative decibels divide, so −3 dB halves the power and −6 dB leaves a quarter.
 
 -   **Chains add**
 
     ---
 
-    Add the dB of every stage, then convert once.
+    For a chain of gains and losses, add the decibels of every stage and convert to watts once, at the end.
 
 -   **References**
 
     ---
 
-    dBm: relative to 1 mW. dBi: relative to isotropic. dBd: relative to a dipole. dBi = dBd + 2.15.
+    A fixed reference turns a ratio into an amount: dBm is relative to 1 mW, dBi to an isotropic radiator, and dBd to a half-wave dipole. Since a dipole has 2.15 dB of gain over isotropic, dBi = dBd + 2.15.
 
 -   **S-meters**
 
     ---
 
-    One S-unit = 6 dB = ×4 power (IARU). Above S9, readings are in dB over S9.
-
--   **On the exam**
-
-    ---
-
-    The decibel measures the ratio of two signals. ×2 = 3 dB; ÷2 = −3 dB; ×4 = 6 dB; 5 W to 50 W = 10 dB. 2 W + 9 dB = 16 W. 100 W − 6 dB = 25 W. 200 W at S9+10 dropped to 20 W reads S9; 100 W at S9+30 needs only 0.1 W for S9. S9 at 100 W reads S8 at 25 W. dBi's "i" is isotropic; 4.1 dBi ≈ 2.0 dBd; two stacked 10 dBi Yagis ≈ 13 dBi.
+    By the IARU standard one S-unit is 6 dB, four times the power. Above S9 the meter reads in decibels over S9 instead.
 
 </div>
 

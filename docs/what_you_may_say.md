@@ -11,10 +11,10 @@ description: "The Canadian rules for what goes over the air: no music, business,
 
 A Canadian amateur may talk to someone on another continent about antennas, the weather, or the dog, for hours, at no cost. The same operator may not play a song, sell a car, take a dollar for passing a message, or speak in a code only their friend understands. And in a disaster, when phone lines are down, the same radio may carry messages for the Red Cross, but only to other amateur stations.
 
-Those rules aren't arbitrary. Two ideas explain all of them:
+Those rules aren't arbitrary. Two ideas explain most of them:
 
-1. **Amateur radio is open talk between amateurs, for its own sake.** The Regulations define the service as being for "self-training, intercommunication or technical investigation" by people interested in radio "solely with a personal aim and without pecuniary interest." Everything that isn't open, personal, and unpaid falls outside it.
-2. **Someone qualified is always responsible.** Every transmission has a certificate holder in control of it, and the law holds that person, and the station's owner, to account.
+1. **Amateur radio is open talk between amateurs, for its own sake.** The Regulations define the service as being for "self-training, intercommunication or technical investigation" by people interested in radio "solely with a personal aim and without pecuniary interest," that is, without making money from it. Everything that isn't open, personal, and unpaid falls outside it.
+2. **Someone qualified is always responsible.** A certificate holder must be in control of every transmission, and the law holds that person, and the station's owner, to account.
 
 The sources are the [Radiocommunication Act](https://laws-lois.justice.gc.ca/eng/acts/r-2/FullText.html) and the [Radiocommunication Regulations](https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-484/FullText.html), both current to September 21, 2026, and RBR-4 (Issue 3, July 2022).
 
@@ -34,7 +34,7 @@ Section 47 of the Regulations sets out what an amateur station may do, and it's 
 Each part has a reason:
 
 - **Only other amateur stations.** Amateurs talk to amateurs; the police, ships, and aircraft have services of their own. Transmitting to the general public is broadcasting, which is a different, separately licensed service. One-way transmissions inside the amateur service, like a beacon that sends its call sign so others can test reception, are a different matter.
-- **No secret codes.** Anyone listening must be able to understand what's sent, which is what keeps the bands self-policing. Codes that aren't secret are fine: Q-codes like QTH ("my location is"), standard abbreviations, and digital modes whose encoding is published.
+- **No secret codes.** Anyone listening must be able to understand what's sent, which lets other amateurs hear what's happening on their bands and speak up about problems. Codes that aren't secret are fine: Q-codes (three-letter abbreviations beginning with Q, each standing for a fixed phrase) like QTH ("my location is"), standard abbreviations, and digital modes whose encoding is published.
 - **No music, recordings, or broadcast programming.** Those are what broadcasting is for. The rule includes accidents: a radio playing in the background of your shack can be picked up by your microphone, so turn it down before you transmit.
 - **No business.** Not a sale, not an appointment for your dental office, not a club's business planning. Communication "in support of industrial, business or professional activities" is out, every time.
 
@@ -65,7 +65,7 @@ Section 39 of the Regulations lets a person "install, place in operation, modify
 
 ### What Needs Advanced
 
-Some installations are reserved for the Advanced Qualification. Section 44 of the Regulations requires it to "install or operate a transmitter or a radio frequency amplifier that is not commercially manufactured," or to install a repeater that retransmits within the same band, or a club station. RIC-3 adds remote control of a station. According to the question bank, a Basic holder may still assemble commercially available transmitter kits of professional design, and operate cross-band repeaters.
+Some installations are reserved for the Advanced Qualification, the highest qualification, earned with its own exam. Section 44 of the Regulations requires it to "install or operate a transmitter or a radio frequency amplifier that is not commercially manufactured," or to install a repeater that retransmits within the same band, or a club station. RIC-3 adds remote control of a station. According to the question bank, a Basic holder may still assemble commercially available transmitter kits of professional design, and operate cross-band repeaters.
 
 ---
 
@@ -112,7 +112,7 @@ Radio is easy to overhear, so the law controls what you may do with what you hea
 The Act puts numbers on these. Section 10(1): operating without authority (section 4), a false distress call, or interfering without lawful excuse can bring a fine of up to $5,000, up to a year in prison, or both. Section 9.1: intercepting and divulging others' radiocommunications can bring up to $25,000, up to a year in prison, or both.
 
 !!! tip "On the exam: divulging amateur traffic"
-    The question bank's answer is that radiocommunications may be divulged if they were "transmitted by an amateur radio station." I couldn't find that exception written in the Act or in section 54 of the Regulations; the closest reasoning is that amateur traffic can't be secret (section 47) and is meant for any amateur to hear. Learn the bank's answer, and treat everyone else's radio traffic as private.
+    The question bank's answer is that radiocommunications may be divulged if they were "transmitted by an amateur radio station." Neither the Act nor section 54 of the Regulations states that exception. The closest reasoning is that amateur traffic can't be secret (section 47) and is meant for any amateur to hear. So the exam expects the bank's answer, while the law as written still treats every other kind of radio traffic as private.
 
 ---
 
@@ -179,49 +179,43 @@ The Act puts numbers on these. Section 10(1): operating without authority (secti
 
     ---
 
-    Only other amateur stations. No broadcasting to the public; beacons are fine.
+    Amateur stations talk only to other amateur stations, with no broadcasting to the public. Beacons, one-way transmissions that let other amateurs test reception, are allowed.
 
 -   **Nothing secret, nothing for sale**
 
     ---
 
-    No secret codes. No music, recordings, broadcast programming, or business. No payment of any kind.
+    Messages can't be in secret codes, and can't carry music, recordings, broadcast programming or business. Nobody may be paid for passing a message, in any form.
 
 -   **Equipment stays in its service**
 
     ---
 
-    Amateur radios transmit only on amateur bands. No amplifiers on licence-exempt devices.
+    Amateur radios transmit only on amateur bands, and amplifiers can't be added to licence-exempt devices.
 
 -   **A qualified person in control**
 
     ---
 
-    Guests operate only with a holder present. The person in control sets the privileges; owner and operator share responsibility.
+    A guest without a certificate may operate only with a holder present and supervising. The privileges are those of the person in control, and the station's owner shares the responsibility.
 
 -   **Working for others**
 
     ---
 
-    Install or repair someone's amateur station only if they hold a certificate.
+    The question bank says you may install or repair an amateur station for someone else only if they hold a certificate too. Section 39 of the Regulations, written for station licences, doesn't map exactly onto certificates, so this is the bank's reading of it.
 
 -   **Sharing**
 
     ---
 
-    Secondary users mustn't interfere and aren't protected. Between amateurs, equal rights; never interfere deliberately.
+    On bands where amateurs are secondary users, they must not interfere with the primary service and aren't protected from it. Between amateurs, everyone has equal rights to a frequency, and deliberate interference is never acceptable.
 
 -   **Emergencies**
 
     ---
 
-    Distress: any means. Disaster relief: amateur stations only, for people, governments, and relief agencies.
-
--   **On the exam**
-
-    ---
-
-    Install or repair for others only if both hold certificates; business never permitted; secret codes never; Q-codes fine; Advanced for same-band repeaters, club stations, homebrew transmitters and remote control; control operator at the control point while transmitting; harmful interference defined; secondary users on 430–450 and 902–928 MHz; no payment for messages; divulging non-broadcast traffic to the media is an offence.
+    A station in distress may use any means at all. Disaster relief is different: messages for people, governments and relief agencies still travel only between amateur stations.
 
 </div>
 

@@ -50,7 +50,7 @@ The bank's size is misleading until you see how the exam is assembled. ISED's RI
 | B-008 Interference and Suppression | 55 | 5 | 11.0 |
 | **Total** | **984** | **100** | |
 
-Regulations and station practice together make up 46 of the 100 exam questions, almost half. A pass is 70%, and 80% earns **Basic with Honours**, which adds the bands below 30 MHz.
+Regulations and station practice together make up 46 of the 100 exam questions, almost half. A pass is 70%, and 80% earns **Basic with Honours**, which adds the bands below 30 MHz, as [Getting Your Certificate](../getting_your_certificate.md) explains.
 
 ---
 
@@ -90,7 +90,7 @@ Anki runs on every major platform, and the deck imports the same way on each:
 
 To study on several devices, import on one and sync through a free [AnkiWeb](https://ankiweb.net/) account.
 
-**Updating:** each card's identity comes from its question ID. When ISED publishes a new bank and this deck is rebuilt, importing the new file updates the existing cards in place and keeps your review history.
+**Updating:** each card's identity comes from its question ID. When ISED publishes a new bank and this deck is rebuilt, importing the new file updates the existing cards in place and keeps your review history. To check that the deck is current, compare the bank date in the reproduction notice below with the one on [ISED's downloads page](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads).
 
 ---
 
@@ -126,7 +126,7 @@ The cross-check found **11 questions where ISED's two official files disagree**.
 If a study guide or practice test words one of these differently, this is why.
 
 !!! info "Reproduction notice"
-    Questions reproduced from *Basic Qualification Question Bank for Amateur Radio Operator Certificate Examinations* (15 July 2025), Innovation, Science and Economic Development Canada. This is a copy of the version available at [ised-isde.canada.ca](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads), reproduced for non-commercial use under ISED's terms, and is **not an official version**. The deck is free.
+    Questions reproduced from *Basic Qualification Question Bank for Amateur Radio Operator Certificate Examinations* (15 July 2025), Innovation, Science and Economic Development Canada. This is a copy of the version available at [ised-isde.canada.ca](https://ised-isde.canada.ca/site/amateur-radio-operator-certificate-services/en/downloads), reproduced for non-commercial use under [ISED's terms and conditions](https://ised-isde.canada.ca/site/ised/en/terms-and-conditions), and is **not an official version**. The deck is free.
 
 ---
 
