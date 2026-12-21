@@ -62,12 +62,7 @@ Six of the seven topics are published, in the order below; [Start Here](start_he
 
 ## Part of the BradPenney.io Network
 
-This site is part of a family of progressive technical learning resources:
-
-- [Exploring Electronics](https://electronics.bradpenney.io) — Electronics and physical computing from first principles (the circuit theory behind radio lives here)
-- [Exploring CNC](https://cnc.bradpenney.io) — Hobby CNC machining with an open-source workflow
-- [Exploring Linux](https://linux.bradpenney.io) — Linux for developers and platform engineers
-- [Exploring Computer Science](https://cs.bradpenney.io) — CS theory for working engineers
+--8<-- "snippets/network.md"
 
 ## Subscribe by RSS
 
