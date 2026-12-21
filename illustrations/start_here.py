@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Figure for docs/start_here.md: the path from electricity to radio drawn as a
-transit map. Three Exploring Electronics lines (foundations, AC and fields,
-components) meet at the Radio Fundamentals interchange, and the radio line runs
+transit map. Two Exploring Electronics lines (Circuit Foundations, then
+Components and Power, in that site's own reading order) meet at the Radio Fundamentals interchange, and the radio line runs
 on from there.
 
 Every stop is a link, so the SVG is inlined into the page with
@@ -26,13 +26,14 @@ E = "https://electronics.bradpenney.io/"
 
 # (key, colour, label, site)
 LINES = {
-    "dc": ("#f59e0b", "Foundations line", "Exploring Electronics"),
-    "ac": ("#9f7aea", "AC and fields line", "Exploring Electronics"),
-    "parts": ("#48bb78", "Components line", "Exploring Electronics"),
+    "dc": ("#f59e0b", "Circuit Foundations line", "Exploring Electronics"),
+    "parts": ("#48bb78", "Components and Power line", "Exploring Electronics"),
     "radio": ("#4299e1", "Radio line", "Exploring Radio"),
 }
 
 # (number, label lines, url or None, x, y, label side)
+# The numbers follow Exploring Electronics' own reading order: Circuit
+# Foundations, then Components, then Power.
 STOPS = {
     "dc": [
         (1, ["Conductors"], E + "conductors_and_insulators/", 60, 130, "up"),
@@ -42,21 +43,19 @@ STOPS = {
         (5, ["Resistance"], E + "resistance/", 500, 130, "up"),
         (6, ["Ohm's Law"], E + "ohms_law/", 610, 130, "up"),
         (7, ["Fuses"], E + "open_short_fuses/", 720, 130, "up"),
-        (8, ["Series &", "Parallel"], E + "series_and_parallel/", 830, 130, "up"),
-        (9, ["Batteries"], E + "batteries/", 940, 130, "up"),
-    ],
-    "ac": [
-        (10, ["AC vs DC"], E + "ac_dc/", 520, 260, "down"),
-        (11, ["Magnetism"], E + "magnetism/", 400, 260, "down"),
-        (12, ["Capacitors"], E + "capacitors/", 280, 260, "down"),
-        (13, ["Inductors"], E + "inductors/", 160, 260, "down"),
+        (8, ["AC vs DC"], E + "ac_dc/", 700, 260, "down"),
+        (9, ["Magnetism"], E + "magnetism/", 580, 260, "down"),
+        (10, ["Series &", "Parallel"], E + "series_and_parallel/", 460, 260, "down"),
+        (11, ["Capacitors"], E + "capacitors/", 340, 260, "down"),
+        (12, ["Inductors"], E + "inductors/", 220, 260, "down"),
     ],
     "parts": [
-        (14, ["Resistor Types"], E + "resistor_types/", 830, 210, "right"),
-        (15, ["Diodes & LEDs"], E + "diodes_and_leds/", 830, 262, "right"),
-        (16, ["Transistors"], E + "transistors/", 830, 314, "right"),
-        (17, ["Vacuum Tubes"], E + "vacuum_tubes/", 830, 366, "right"),
-        (18, ["Regulators"], E + "voltage_regulators/", 830, 418, "right"),
+        (13, ["Resistor Types"], E + "resistor_types/", 900, 170, "right"),
+        (14, ["Diodes & LEDs"], E + "diodes_and_leds/", 900, 222, "right"),
+        (15, ["Transistors"], E + "transistors/", 900, 274, "right"),
+        (16, ["Vacuum Tubes"], E + "vacuum_tubes/", 900, 326, "right"),
+        (17, ["Batteries"], E + "batteries/", 900, 378, "right"),
+        (18, ["Regulators"], E + "voltage_regulators/", 900, 430, "right"),
     ],
     "radio": [
         (None, ["Antennas &", "Feedlines"], "../antennas_and_feedlines/", 610, 580, "down"),
@@ -68,9 +67,8 @@ STOPS = {
 
 # Track geometry: each line's path, drawn before the stops.
 TRACKS = {
-    "dc": "M60,130 L940,130",
-    "ac": "M610,130 L610,240 Q610,260 590,260 L100,260 Q80,260 80,280 L80,450 Q80,470 100,470 L400,470",
-    "parts": "M830,130 L830,450 Q830,470 810,470 L600,470",
+    "dc": "M60,130 L780,130 Q800,130 800,150 L800,240 Q800,260 780,260 L100,260 Q80,260 80,280 L80,450 Q80,470 100,470 L400,470",
+    "parts": "M900,150 L900,450 Q900,470 880,470 L600,470",
     "radio": "M500,490 L500,560 Q500,580 520,580 L935,580",
 }
 HUB = (500, 470)
@@ -135,7 +133,7 @@ def stop(key, num, lines, url, x, y, side):
         # Not written yet: an open ring, no link.
         return ([f'<circle cx="{x}" cy="{y}" r="11" fill="#1a202c" stroke="{color}" stroke-width="4"/>']
                 + label(x, y, lines, side, MUTED))
-    fg = "#ffffff" if key == "ac" else "#1a1a1a"
+    fg = "#1a1a1a"
     aria = f"{num}. {name}, on {site}" if num else f"{name}, on {site}"
     parts = [f'<a class="tm-stop" href={quoteattr(url)} aria-label={quoteattr(aria)}>',
              f"<title>{escape(aria)}</title>",
@@ -166,27 +164,27 @@ def hub():
 def legend():
     x, y = 40, 520
     out = [text(x, y, "Exploring Electronics", 13, MUTED, anchor="start", weight="bold")]
-    rows = [("dc", y + 22), ("ac", y + 44), ("parts", y + 66)]
+    rows = [("dc", y + 22), ("parts", y + 44)]
     for key, yy in rows:
         color, name, _ = LINES[key]
         out.append(f'<line x1="{x}" y1="{yy - 5}" x2="{x + 34}" y2="{yy - 5}" stroke="{color}" stroke-width="8" stroke-linecap="round"/>')
         out.append(text(x + 46, yy, name, 13, TEXT, anchor="start"))
-    out.append(text(x, y + 94, "Exploring Radio", 13, MUTED, anchor="start", weight="bold"))
-    out.append(f'<line x1="{x}" y1="{y + 111}" x2="{x + 34}" y2="{y + 111}" stroke="{LINES["radio"][0]}" stroke-width="8" stroke-linecap="round"/>')
-    out.append(text(x + 46, y + 116, LINES["radio"][1], 13, TEXT, anchor="start"))
+    out.append(text(x, y + 72, "Exploring Radio", 13, MUTED, anchor="start", weight="bold"))
+    out.append(f'<line x1="{x}" y1="{y + 89}" x2="{x + 34}" y2="{y + 89}" stroke="{LINES["radio"][0]}" stroke-width="8" stroke-linecap="round"/>')
+    out.append(text(x + 46, y + 94, LINES["radio"][1], 13, TEXT, anchor="start"))
     return out
 
 
 def transit_map():
-    w, h = 1000, 670
-    desc = ("A transit map of the path from electricity to radio. The amber Foundations line on Exploring "
-            "Electronics runs through stops 1 to 9: conductors, prefixes, voltage, current, resistance, Ohm's law, "
-            "fuses, series and parallel, and batteries. At Ohm's law the purple AC and fields line branches off "
-            "through stops 10 to 13: AC vs DC, magnetism, capacitors, and inductors. At series and parallel the "
-            "green Components line branches off through stops 14 to 18: resistor types, diodes and LEDs, "
-            "transistors, vacuum tubes, and voltage regulators. The purple and green lines meet at the Radio Fundamentals interchange, where the blue "
-            "Radio line on this site begins, running on to antennas and feedlines, propagation, on the air, and "
-            "station and safety. Every stop, and the interchange, is a link to its article or topic.")
+    w, h = 1080, 670
+    desc = ("A transit map of the path from electricity to radio, in Exploring Electronics' reading order. "
+            "The amber Circuit Foundations line runs through stops 1 to 12: conductors, prefixes, voltage, "
+            "current, resistance, Ohm's law, fuses, AC vs DC, magnetism, series and parallel, capacitors, and "
+            "inductors. The green Components and Power line runs through stops 13 to 18: resistor types, diodes "
+            "and LEDs, transistors, vacuum tubes, batteries, and voltage regulators. The two lines meet at the "
+            "Radio Fundamentals interchange, where the blue Radio line on this site begins, running on to "
+            "antennas and feedlines, propagation, on the air, and station and safety. Every stop, and the "
+            "interchange, is a link to its article or topic.")
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
              f'style="max-width:100%;height:auto" role="group" aria-labelledby="tm-title tm-desc" '
              f'font-family="{FONT}">',
@@ -196,7 +194,7 @@ def transit_map():
     parts.append(f'<rect x="15" y="15" width="{w - 30}" height="{h - 30}" rx="14" fill="url(#tm-panel)" '
                  f'stroke="#4a5568" stroke-opacity="0.6"/>')
     parts.append(text(w / 2, 52, "Click any stop to open its article", 13, MUTED, italic=True))
-    for key in ("ac", "parts", "radio", "dc"):
+    for key in ("parts", "radio", "dc"):
         parts += track(TRACKS[key], LINES[key][0])
     parts += hub()
     for key, stops in STOPS.items():
