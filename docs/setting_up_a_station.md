@@ -220,7 +220,7 @@ On receive, the audio ends at a speaker or headphones. Headphones help most with
 
 ## What's Next
 
-A clean, well-built station still has to live with its neighbours. [Why Interference Happens](why_interference_happens.md) follows the signal past your antenna, into televisions, stereos and telephones, and sorts each problem by where its fix belongs.
+A station full of power supplies and transmitters needs rules about who touches what. [Shack Safety](shack_safety.md) covers keeping others off your transmitter, the shock hazards inside the equipment, and what to do if someone is caught on a live circuit.
 
 ---
 

@@ -188,6 +188,7 @@ nav:
   - Station & Safety:
       - Overview: station_and_safety.md
       - Setting Up a Station: setting_up_a_station.md
+      - Shack Safety: shack_safety.md
       - Why Interference Happens: why_interference_happens.md
       - Curing Interference: curing_interference.md
 # - Digital Modes & SDR:
