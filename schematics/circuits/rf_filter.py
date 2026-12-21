@@ -6,11 +6,11 @@ and shunted to ground while audio passes. Used in docs/reactance_and_impedance.m
 
 import schemdraw.elements as elm
 
-from style import dark_drawing
+from style import site_drawing
 
 
 def build(path):
-    with dark_drawing(file=str(path)) as d:
+    with site_drawing(file=str(path)) as d:
         d.config(margin=0.6)
         d.add(elm.Dot(open=True).label("audio + stray RF in", loc="left"))
         d.add(elm.Line().right(1.0))

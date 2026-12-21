@@ -134,7 +134,7 @@ def antenna_gain():
     parts.append(text(w / 2, 48, "Antenna gain needs a reference: isotropic (dBi) or dipole (dBd)", 16, AMBER_LIGHT, weight="bold"))
     # isotropic: circle pattern
     cx1, cy = 230, 220
-    parts.append(f'<circle cx="{cx1}" cy="{cy}" r="95" fill="{shade(TEAL, -0.5)}" stroke="{TEAL}" stroke-width="3"/>')
+    parts.append(f'<circle cx="{cx1}" cy="{cy}" r="95" fill="{shade(TEAL, 0.78)}" stroke="{TEAL}" stroke-width="3"/>')
     parts.append(f'<circle cx="{cx1}" cy="{cy}" r="6" fill="#ffffff"/>')
     parts.append(text(cx1, 335, "isotropic radiator: 0 dBi", 14, TEAL, weight="bold"))
     parts.append(text(cx1, 353, "an ideal point, equal in every direction", 12, MUTED, italic=True))
@@ -150,7 +150,7 @@ def antenna_gain():
 
     cx2 = 640
     pts = lobe(cx2, 1) + lobe(cx2, -1)[::-1]
-    parts.append(f'<polygon points="{" ".join(pts)}" fill="{shade(AMBER, -0.45)}" stroke="{AMBER}" stroke-width="3"/>')
+    parts.append(f'<polygon points="{" ".join(pts)}" fill="{shade(AMBER, 0.75)}" stroke="{AMBER}" stroke-width="3"/>')
     parts.append(f'<circle cx="{cx2}" cy="{cy}" r="95" fill="none" stroke="{TEAL}" stroke-width="2" stroke-dasharray="6 5"/>')
     parts.append(f'<line x1="{cx2}" y1="{cy - 45}" x2="{cx2}" y2="{cy + 45}" stroke="#ffffff" stroke-width="5"/>')
     parts.append(text(cx2 + 132, cy - 6, "+2.15 dB", 14, AMBER_LIGHT, "start", weight="bold"))

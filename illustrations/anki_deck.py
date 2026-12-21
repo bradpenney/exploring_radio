@@ -17,6 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+from relight import relight  # noqa: E402  light-palette pass (Brad, 2026-12-21)
 from style3d import (AMBER, AMBER_LIGHT, GREEN, MUTED, RED, TEXT,  # noqa: E402
                      common_defs, panel, svg, text)
 
@@ -182,7 +183,7 @@ FIGURES = {
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, fn in FIGURES.items():
-        (OUT / name).write_text(fn())
+        (OUT / name).write_text(relight(fn()))
         print("wrote", OUT / name)
 
 

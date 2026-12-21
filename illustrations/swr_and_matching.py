@@ -52,7 +52,7 @@ def standing_waves():
             beta2 = 2 * 2 * math.pi * 1.5 * x
             v = math.hypot(1 + g * math.cos(beta2), g * math.sin(beta2))
             pts.append(f"{L + (R - L) * x:.1f},{base - v * 60:.1f}")
-        parts.append(f'<polyline points="{L},{base} {" ".join(pts)} {R},{base}" fill="{shade(col, -0.6)}" stroke="{col}" stroke-width="3"/>')
+        parts.append(f'<polyline points="{L},{base} {" ".join(pts)} {R},{base}" fill="{shade(col, 0.8)}" stroke="{col}" stroke-width="3"/>')
         parts.append(text(L - 15, base - 4, "radio", 11, MUTED, "end", italic=True))
         parts.append(text(R + 15, base - 4, "antenna", 11, MUTED, "start", italic=True))
         if swr > 1:

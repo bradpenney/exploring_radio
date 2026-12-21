@@ -171,8 +171,8 @@ def efficiency():
     parts.append(text(215, base - 200 * scale - 20, "200 W DC in", 15, TEXT, weight="bold"))
     parts += box3d(520, base, 120, 40, 125 * scale, GREEN)
     parts += box3d(520, base - 125 * scale, 120, 40, 75 * scale, RED, shadow=False)
-    parts.append(text(660, base - 125 * scale / 2, "125 W RF out", 14, GREEN, "start", weight="bold"))
-    parts.append(text(660, base - 125 * scale - 75 * scale / 2, "75 W heat", 14, RED, "start", weight="bold"))
+    parts.append(text(690, base - 125 * scale / 2, "125 W RF out", 14, GREEN, "start", weight="bold"))
+    parts.append(text(690, base - 125 * scale - 75 * scale / 2, "75 W heat", 14, RED, "start", weight="bold"))
     parts.append(text(w / 2, 310, "Efficiency = RF out ÷ DC in = 125 ÷ 200 = 62.5%. The rest warms the heat sink.", 13, TEXT))
     return svg(w, h, "\n".join(parts), "A final amplifier takes 200 watts of DC in and delivers 125 watts of RF out; the remaining 75 watts become heat. Efficiency is RF out divided by DC in: 125 divided by 200, 62.5 percent. The rest warms the heat sink.")
 

@@ -60,7 +60,7 @@ def grid():
     steps = [("FN", "field", "20° × 10°", PURPLE, 200), ("FN84", "square", "2° × 1°", BLUE, 130), ("FN84fp", "subsquare", "5′ × 2.5′", GREEN, 70)]
     for k, (code, name, size, col, sz) in enumerate(steps):
         x = 130 + k * 260
-        parts.append(f'<rect x="{x - sz / 2}" y="{230 - sz / 2}" width="{sz}" height="{sz * 0.6:.0f}" fill="{shade(col, -0.45)}" stroke="{col}" stroke-width="3"/>')
+        parts.append(f'<rect x="{x - sz / 2}" y="{230 - sz / 2}" width="{sz}" height="{sz * 0.6:.0f}" fill="{shade(col, 0.75)}" stroke="{col}" stroke-width="3"/>')
         parts.append(text(x, 230 - sz / 2 - 16, code, 20, "#ffffff", weight="bold"))
         parts.append(text(x, 330, name, 13, col, weight="bold"))
         parts.append(text(x, 350, size, 12, TEXT))

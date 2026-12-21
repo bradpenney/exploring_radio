@@ -6,11 +6,11 @@ impedance to 50 ohms. Used in docs/swr_and_matching.md.
 
 import schemdraw.elements as elm
 
-from style import dark_drawing
+from style import site_drawing
 
 
 def build(path):
-    with dark_drawing(file=str(path)) as d:
+    with site_drawing(file=str(path)) as d:
         d.config(margin=0.6)
         d.add(elm.Dot(open=True).label("from transceiver (50 Ω)", loc="left"))
         d.add(elm.Line().right(1.0))

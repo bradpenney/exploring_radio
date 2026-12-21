@@ -95,7 +95,7 @@ def patterns():
             t = math.radians(i)
             r = 120 * fn(t)
             pts.append(f"{cx + r * math.cos(t):.1f},{cy - r * math.sin(t):.1f}")
-        return f'<polygon points="{" ".join(pts)}" fill="{shade(col, -0.45)}" stroke="{col}" stroke-width="2.5"/>'
+        return f'<polygon points="{" ".join(pts)}" fill="{shade(col, 0.75)}" stroke="{col}" stroke-width="2.5"/>'
 
     cy = 215
     parts.append(text(227, 50, "Dipole: two equal lobes", 15, AMBER_LIGHT, weight="bold"))

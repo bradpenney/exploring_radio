@@ -126,7 +126,7 @@ def sc6_curve():
             return 22.06
         return 3.142 * f ** 0.3417
 
-    parts.append(f'<rect x="{X(48)}" y="{T}" width="{X(300) - X(48)}" height="{B - T}" fill="{shade(RED, -0.75)}"/>')
+    parts.append(f'<rect x="{X(48)}" y="{T}" width="{X(300) - X(48)}" height="{B - T}" fill="{shade(RED, 0.82)}"/>')
     parts.append(text((X(48) + X(300)) / 2, T + 18, "48–300 MHz: lowest limit", 12, RED, weight="bold"))
     for e in (0, 20, 40, 60):
         parts.append(f'<line x1="{L}" y1="{Y(e)}" x2="{R}" y2="{Y(e)}" stroke="#3a4250" stroke-width="1"/>')

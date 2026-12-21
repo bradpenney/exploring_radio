@@ -6,11 +6,11 @@ docs/resonance.md.
 
 import schemdraw.elements as elm
 
-from style import dark_drawing
+from style import site_drawing
 
 
 def build(path):
-    with dark_drawing(file=str(path)) as d:
+    with site_drawing(file=str(path)) as d:
         d.config(margin=0.6)
         src = d.add(elm.SourceSin().up().label("AC source", loc="left"))
         d.add(elm.Inductor2(loops=4).right().label("10 µH", loc="top"))

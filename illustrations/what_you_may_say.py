@@ -45,7 +45,7 @@ def allowed():
                                                                 "payment of any kind"])]
     for cx, title, col, lines in cols:
         parts.append(text(cx, 52, title, 16, shade(col, 0.2), weight="bold"))
-        parts += box3d(cx - 170, 395, 340, 30, 300, shade(col, -0.55), shadow=True)
+        parts += box3d(cx - 170, 395, 340, 30, 300, shade(col, 0.78), shadow=True)
         for k, line in enumerate(lines):
             y = 130 + k * 42
             if not line.startswith("  "):

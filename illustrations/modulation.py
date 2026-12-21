@@ -143,7 +143,7 @@ def splatter():
             tail = skirt * 0.45 * math.exp(-abs(u) * 1.2)
             v = max(core, tail)
             pts.append(f"{x0 + (u / 1.6) * width:.1f},{base - v * height:.1f}")
-        return f'<polygon points="{x0 - width:.1f},{base} {" ".join(pts)} {x0 + width:.1f},{base}" fill="{shade(col, -0.45)}" stroke="{col}" stroke-width="2.5"/>'
+        return f'<polygon points="{x0 - width:.1f},{base} {" ".join(pts)} {x0 + width:.1f},{base}" fill="{shade(col, 0.75)}" stroke="{col}" stroke-width="2.5"/>'
 
     for k, (title, skirt, col, verdict, vcol, alc) in enumerate([
         ("Gain set right", 0.0, PURPLE, "2.4–3 kHz, stays in its slot", GREEN, 0.55),

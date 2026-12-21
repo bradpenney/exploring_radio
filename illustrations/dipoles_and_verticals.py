@@ -86,7 +86,7 @@ def patterns():
         t = math.radians(i)
         r = 100 * abs(math.cos(t)) ** 1.3
         pts.append(f"{cx + r * math.cos(t):.1f},{cy - r * math.sin(t):.1f}")
-    parts.append(f'<polygon points="{" ".join(pts)}" fill="{shade(AMBER, -0.45)}" stroke="{AMBER}" stroke-width="2.5"/>')
+    parts.append(f'<polygon points="{" ".join(pts)}" fill="{shade(AMBER, 0.75)}" stroke="{AMBER}" stroke-width="2.5"/>')
     parts.append(f'<line x1="{cx}" y1="{cy - 70}" x2="{cx}" y2="{cy + 70}" stroke="{TEXT}" stroke-width="4"/>')
     for lab, dx, dy in (("N", 0, -100), ("S", 0, 112), ("E", 125, 5), ("W", -125, 5)):
         parts.append(text(cx + dx, cy + dy, lab, 13, MUTED, weight="bold"))

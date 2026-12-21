@@ -48,9 +48,9 @@ def curves():
     def Y(x):
         return B - (math.log10(x) - math.log10(x0)) / (math.log10(x1) - math.log10(x0)) * (B - T)
 
-    parts.append(f'<rect x="{L}" y="{T}" width="{X(20e3) - L:.1f}" height="{B - T}" fill="{shade(GREEN, -0.78)}"/>')
+    parts.append(f'<rect x="{L}" y="{T}" width="{X(20e3) - L:.1f}" height="{B - T}" fill="{shade(GREEN, 0.82)}"/>')
     parts.append(text((X(100) + X(20e3)) / 2, T + 18, "audio", 12, GREEN, weight="bold"))
-    parts.append(f'<rect x="{X(3e6):.1f}" y="{T}" width="{X(30e6) - X(3e6):.1f}" height="{B - T}" fill="{shade(RED, -0.78)}"/>')
+    parts.append(f'<rect x="{X(3e6):.1f}" y="{T}" width="{X(30e6) - X(3e6):.1f}" height="{B - T}" fill="{shade(RED, 0.82)}"/>')
     parts.append(text((X(3e6) + X(30e6)) / 2, T + 18, "HF", 12, RED, weight="bold"))
     for x in (1, 100, 10000, 1000000):
         parts.append(f'<line x1="{L}" y1="{Y(x):.1f}" x2="{R}" y2="{Y(x):.1f}" stroke="#3a4250" stroke-width="1"/>')
@@ -117,7 +117,7 @@ def impedance():
     parts.append(text(w / 2, 48, "Impedance: resistance and reactance combine at right angles", 16, AMBER_LIGHT, weight="bold"))
     ox, oy, s = 170, 330, 5.2
     rx, xy = 30 * s, 40 * s
-    parts.append(f'<polygon points="{ox},{oy} {ox + rx},{oy} {ox + rx},{oy - xy}" fill="{shade(PURPLE, -0.7)}"/>')
+    parts.append(f'<polygon points="{ox},{oy} {ox + rx},{oy} {ox + rx},{oy - xy}" fill="{shade(PURPLE, 0.75)}"/>')
     parts.append(f'<line x1="{ox}" y1="{oy}" x2="{ox + rx}" y2="{oy}" stroke="{GREEN}" stroke-width="7"/>')
     parts.append(f'<line x1="{ox + rx}" y1="{oy}" x2="{ox + rx}" y2="{oy - xy}" stroke="{AMBER}" stroke-width="7"/>')
     parts.append(f'<line x1="{ox}" y1="{oy}" x2="{ox + rx}" y2="{oy - xy}" stroke="{PURPLE}" stroke-width="7"/>')
