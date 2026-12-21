@@ -4,7 +4,7 @@ transit map. Three Exploring Electronics lines (foundations, AC and fields,
 components) meet at the Radio Fundamentals interchange, and the radio line runs
 on from there.
 
-Every written stop is a link, so the SVG is inlined into the page with
+Every stop is a link, so the SVG is inlined into the page with
 pymdownx.snippets rather than placed as an <img> (links inside an <img> are
 dead). That's also why every id here carries the "tm-" prefix: it shares the
 page's id namespace.
@@ -59,9 +59,10 @@ STOPS = {
         (18, ["Regulators"], E + "voltage_regulators/", 830, 418, "right"),
     ],
     "radio": [
-        (None, ["Antennas &", "Feedlines"], None, 620, 580, "down"),
-        (None, ["Propagation"], None, 760, 580, "down"),
-        (None, ["On the Air"], "../amateurs_code/", 900, 580, "down"),
+        (None, ["Antennas &", "Feedlines"], "../antennas_and_feedlines/", 610, 580, "down"),
+        (None, ["Propagation"], "../propagation/", 720, 580, "down"),
+        (None, ["On the Air"], "../on_the_air/", 830, 580, "down"),
+        (None, ["Station &", "Safety"], "../station_and_safety/", 935, 580, "down"),
     ],
 }
 
@@ -70,7 +71,7 @@ TRACKS = {
     "dc": "M60,130 L940,130",
     "ac": "M610,130 L610,240 Q610,260 590,260 L100,260 Q80,260 80,280 L80,450 Q80,470 100,470 L400,470",
     "parts": "M830,130 L830,450 Q830,470 810,470 L600,470",
-    "radio": "M500,490 L500,560 Q500,580 520,580 L900,580",
+    "radio": "M500,490 L500,560 Q500,580 520,580 L935,580",
 }
 HUB = (500, 470)
 
@@ -152,12 +153,14 @@ def hub():
     x, y = HUB
     w, h = 200, 44
     color = LINES["radio"][0]
-    return [f'<rect x="{x - w / 2 + 3}" y="{y - h / 2 + 5}" width="{w}" height="{h}" rx="22" fill="#000000" fill-opacity="0.4"/>',
+    aria = "Radio Fundamentals, on Exploring Radio"
+    return [f'<a class="tm-stop" href="../radio_fundamentals/" aria-label="{aria}">', f"<title>{aria}</title>",
+            f'<rect x="{x - w / 2 + 3}" y="{y - h / 2 + 5}" width="{w}" height="{h}" rx="22" fill="#000000" fill-opacity="0.4"/>',
             f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="22" fill="#1a202c" '
             f'stroke="{color}" stroke-width="4"/>',
             f'<rect x="{x - w / 2}" y="{y - h / 2}" width="{w}" height="{h}" rx="22" fill="url(#tm-gloss)" opacity="0.5"/>',
             text(x, y - 2, "Radio Fundamentals", 15, "#90cdf4", weight="bold"),
-            text(x, y + 14, "decibels, reactance, resonance", 11, MUTED, italic=True)]
+            text(x, y + 14, "decibels, reactance, resonance", 11, MUTED, italic=True), "</a>"]
 
 
 def legend():
@@ -169,8 +172,8 @@ def legend():
         out.append(f'<line x1="{x}" y1="{yy - 5}" x2="{x + 34}" y2="{yy - 5}" stroke="{color}" stroke-width="8" stroke-linecap="round"/>')
         out.append(text(x + 46, yy, name, 13, TEXT, anchor="start"))
     out.append(text(x, y + 94, "Exploring Radio", 13, MUTED, anchor="start", weight="bold"))
-    out.append(f'<circle cx="{x + 17}" cy="{y + 111}" r="7" fill="#1a202c" stroke="{LINES["radio"][0]}" stroke-width="3"/>')
-    out.append(text(x + 46, y + 116, "open stop: still being written", 13, TEXT, anchor="start"))
+    out.append(f'<line x1="{x}" y1="{y + 111}" x2="{x + 34}" y2="{y + 111}" stroke="{LINES["radio"][0]}" stroke-width="8" stroke-linecap="round"/>')
+    out.append(text(x + 46, y + 116, LINES["radio"][1], 13, TEXT, anchor="start"))
     return out
 
 
@@ -182,8 +185,8 @@ def transit_map():
             "through stops 10 to 13: AC vs DC, magnetism, capacitors, and inductors. At series and parallel the "
             "green Components line branches off through stops 14 to 18: resistor types, diodes and LEDs, "
             "transistors, vacuum tubes, and voltage regulators. The purple and green lines meet at the Radio Fundamentals interchange, where the blue "
-            "Radio line on this site begins, running on to antennas and feedlines, propagation, and on the air. "
-            "Every written stop is a link to its article.")
+            "Radio line on this site begins, running on to antennas and feedlines, propagation, on the air, and "
+            "station and safety. Every stop, and the interchange, is a link to its article or topic.")
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
              f'style="max-width:100%;height:auto" role="group" aria-labelledby="tm-title tm-desc" '
              f'font-family="{FONT}">',

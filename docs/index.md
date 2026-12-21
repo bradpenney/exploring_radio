@@ -26,7 +26,7 @@ Articles are grouped into **topics**, each of which maps to sections of the Basi
 
     ---
 
-    Radio is electricity that reverses millions of times a second. [Start Here](start_here.md) lists the electricity to learn first, in order, and which exam topics each piece covers.
+    Radio is electricity that reverses millions of times a second. [Start Here](start_here.md) maps every topic in reading order, and the electricity to learn first, with the exam topics each piece covers.
 
 -   :material-certificate: **Studying for the exam?**
 
@@ -38,7 +38,7 @@ Articles are grouped into **topics**, each of which maps to sections of the Basi
 
     ---
 
-    Listening needs no certificate. The receiver projects here are the best way to learn what the bands sound like before you ever transmit.
+    Listening needs no certificate, and a receiver is the best way to learn what the bands sound like before you ever transmit. [Repeaters and Simplex](repeaters_and_simplex.md) is a good first article to read with one beside you.
 
 </div>
 
@@ -46,15 +46,15 @@ Articles are grouped into **topics**, each of which maps to sections of the Basi
 
 ## Topics
 
-The seven topics below are being written. Each one will appear here as its first article is published.
+Six of the seven topics are published, in the order below; [Start Here](start_here.md) gives the same order with the exam sections each one covers.
 
 - **Getting Licensed**: the certificate, the exam, call signs, and what each qualification lets you do. [Explore Getting Licensed](getting_licensed.md): how to get your certificate and what it lets you transmit
 - **Radio Fundamentals**: frequency, wavelength, resonance, decibels, and modulation. [Explore Radio Fundamentals](radio_fundamentals.md): radio waves, decibels, reactance, resonance, modulation, and how transmitters and receivers work
 - **Antennas & Feedlines**: dipoles, verticals, coax, and standing wave ratio. [Explore Antennas & Feedlines](antennas_and_feedlines.md): coax, loss, baluns, SWR, matching, dipoles, verticals, and beams
 - **Propagation**: how signals travel, from line of sight to bouncing off the ionosphere. [Explore Propagation](propagation.md): ground wave, line of sight, the ionosphere, skip, and the sun
 - **On the Air**: repeaters, simplex, phonetics, and making your first contact. [Explore On the Air](on_the_air.md): conduct, repeaters, voice and CW procedure, emergencies, and logging
-- **Station & Safety**: power, grounding, lightning, RF exposure, and interference. [Explore Station & Safety](station_and_safety.md): setting up an HF station, why interference happens, and how to cure it
-- **Digital Modes & SDR**: FT8, APRS, and software-defined radio receivers
+- **Station & Safety**: power, grounding, lightning, RF exposure, and interference. [Explore Station & Safety](station_and_safety.md): setting up an HF station, shock and stored-charge safety, and why interference happens and how to cure it
+- **Digital Modes & SDR**: FT8, APRS, and software-defined radio receivers, beyond the exam. This topic will appear here once its first article is published.
 
 ## Practical Tools
 

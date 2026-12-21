@@ -1,7 +1,7 @@
 ---
 date: "2026-10-01 14:00"
 title: "Start Here: The Electricity Behind Amateur Radio"
-description: "Radio is electricity that changes direction millions of times a second. The electricity you need first, in order, mapped to the Canadian Basic Qualification syllabus."
+description: "Where to start with amateur radio in Canada: every topic in reading order, mapped to the Basic Qualification exam, and the electricity worth learning first."
 ---
 
 # Start Here: The Electricity Behind Radio
@@ -11,7 +11,25 @@ description: "Radio is electricity that changes direction millions of times a se
 
 A radio signal is alternating current: the same current that flows in a flashlight, except that it reverses direction millions of times a second and leaves the antenna as a wave. Every idea in amateur radio, from antennas to propagation to the power limits in the regulations, is built on a handful of facts about electricity.
 
-Those foundations live on this site's sister site, **[Exploring Electronics](https://electronics.bradpenney.io/)**, so they're written once and shared rather than repeated here. Read them first, in the order below, and everything on this site will make sense the first time.
+This page is the map of the whole site. The radio topics come first, in the order they're meant to be read; the electricity they rest on follows, as a path to take first if it's new to you.
+
+---
+
+## The Radio Topics, in Order
+
+The Basic Qualification exam is divided into eight sections, numbered B-001 to B-008 in the Innovation, Science and Economic Development Canada (ISED) question bank. The topics on this site follow them:
+
+1. **[Getting Licensed](getting_licensed.md):** the certificate, the exam, call signs, and the regulations (B-001). It needs no electricity, so it's the natural place to begin.
+2. **[Radio Fundamentals](radio_fundamentals.md):** radio waves, decibels, reactance, resonance, modulation, and how transmitters and receivers work (the radio-specific parts of B-005, and the transmitter and receiver questions in B-003).
+3. **[Antennas & Feedlines](antennas_and_feedlines.md):** coax, standing wave ratio (SWR), matching, dipoles, verticals, and beams (B-006).
+4. **[Propagation](propagation.md):** ground wave, line of sight, the ionosphere, skip, and the sun (B-007).
+5. **[On the Air](on_the_air.md):** conduct, repeaters, voice and Morse procedure, emergencies, and logging (B-002).
+6. **[Station & Safety](station_and_safety.md):** setting up a station, working safely around its power, and interference (station topics from B-003, and all of B-008).
+
+Radio Fundamentals is where the electricity matters. If Ohm's law, AC and capacitors are already familiar, go straight to it; if not, take the path below first.
+
+!!! tip "Rusty on electricity? Take this path first"
+    The foundations live on this site's sister site, **[Exploring Electronics](https://electronics.bradpenney.io/)**, so they're written once and shared rather than repeated here. The map shows how its three lines meet at Radio Fundamentals, and the table under it lists every stop in order with the exam topics it covers.
 
 <figure class="transit-map">
 --8<-- "docs/images/start_here/transit_map.svg"
@@ -53,13 +71,14 @@ If you'd rather see the whole picture on one page before diving in, [What Is Ele
 
 ## What Comes Next, and What's Still Being Written
 
-The rest of the Basic syllabus's electronics sections are radio-specific, so they live on this site, in the **Radio Fundamentals** topic, and all four are ready: **[What Is a Radio Wave?](what_is_a_radio_wave.md)** picks up where AC vs DC leaves off, with wavelength, the radio spectrum, phase, and harmonics (B-005-007), **[Decibels](decibels.md)** covers gain, loss, and S-meters (B-005-008), and **[Reactance and Impedance](reactance_and_impedance.md)** puts numbers on how coils and capacitors treat each frequency (B-005-010), and **[Resonance and Tuned Circuits](resonance.md)** shows how a coil and capacitor pick out one frequency (B-005-012). [Radio Fundamentals](radio_fundamentals.md) lists them all.
+After the last stop on the map, the radio line takes over at **[Radio Fundamentals](radio_fundamentals.md)**. Its first article, **[What Is a Radio Wave?](what_is_a_radio_wave.md)**, picks up where AC vs DC leaves off, with wavelength, the radio spectrum, phase, and harmonics (B-005-007). From there the six topics above run in order.
 
-Also ready now:
+Two more pages are worth knowing about from the start:
 
-- **[Getting Licensed](getting_licensed.md):** every regulation on the Basic exam, in six articles, from getting your certificate to putting up an antenna.
 - **[The Amateur's Code](amateurs_code.md):** the two short codes of conduct every operator is expected to follow.
 - **[The ISED Basic Qualification Anki deck](tools/ised_basic_anki_deck.md):** all 984 exam questions as flashcards, organized by syllabus section. Drill each section's cards after reading its articles, not before.
+
+One topic is still to come: **Digital Modes & SDR**, on FT8, APRS, and software-defined radio receivers, which goes beyond the exam and will follow once its articles are written.
 
 ---
 
