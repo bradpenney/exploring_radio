@@ -36,7 +36,7 @@ optional = true
 # genanki: the ISED exam-bank deck (anki/build_deck.py).
 genanki = "^0.13.1"
 # Per-article flashcards: the shared builder, pinned to a release.
-exploring-toolkit = { git = "https://github.com/bradpenney/exploring_toolkit.git", tag = "v0.3.0" }
+exploring-toolkit = { git = "https://github.com/bradpenney/exploring_toolkit.git", tag = "v0.4.0" }
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
